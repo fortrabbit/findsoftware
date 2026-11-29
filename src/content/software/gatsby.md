@@ -40,9 +40,9 @@ licenseModel: open-source
 license: MIT
 currentMajor: "5"
 latestReleaseDate: 2026-02-10
-githubStargazers: 55938
-npmWeeklyDownloads: 154909
-contributors: 4380
+githubStargazers: 55924
+npmWeeklyDownloads: 322026
+contributors: 4381
 pluginCount: 3000
 httpArchiveSites: 9457
 dependentRepos: 112555
@@ -51,95 +51,95 @@ social:
   youtube: https://www.youtube.com/gatsbyjs
 wikidata: Q95972615
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-29
 sources:
   - field: urls
     url: https://github.com/gatsbyjs/gatsby
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://github.com/gatsbyjs/gatsby
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://www.gatsbyjs.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: firstRelease
     url: https://registry.npmjs.org/gatsby
     checkedAt: 2026-10-18
   - field: maintainer
     url: https://www.gatsbyjs.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: maintainerType
     url: https://www.gatsbyjs.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: parent
     url: https://www.netlify.com/press/netlify-acquires-gatsby-inc-to-accelerate-adoption-of-composable-web-architectures/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q95972615
     checkedAt: 2026-10-18
   - field: category
     url: https://www.gatsbyjs.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: basedOn
     url: https://registry.npmjs.org/gatsby/latest
     checkedAt: 2026-10-18
   - field: language
     url: https://github.com/gatsbyjs/gatsby
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtime
     url: https://registry.npmjs.org/gatsby/latest
     checkedAt: 2026-10-18
   - field: runtimeMin
     url: https://registry.npmjs.org/gatsby/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contentStore
     url: https://www.gatsbyjs.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: templating
     url: https://www.gatsbyjs.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: i18n
     url: https://www.gatsbyjs.com/docs/how-to/adding-common-features/localization-i18n/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: renderingModes
     url: https://www.gatsbyjs.com/docs/conceptual/rendering-options/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: installMethod
     url: https://www.gatsbyjs.com/docs/quick-start/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://github.com/gatsbyjs/gatsby
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://registry.npmjs.org/gatsby/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: licenseModel
     url: https://www.netlify.com/press/netlify-acquires-gatsby-inc-to-accelerate-adoption-of-composable-web-architectures/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: currentMajor
     url: https://registry.npmjs.org/gatsby/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: latestReleaseDate
     url: https://github.com/gatsbyjs/gatsby/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: githubStargazers
     url: https://github.com/gatsbyjs/gatsby
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contributors
     url: https://api.github.com/repos/gatsbyjs/gatsby/contributors?anon=true
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/gatsby
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://www.gatsbyjs.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: pluginCount
     url: https://www.gatsbyjs.com/plugins/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runsAs
     url: https://www.gatsbyjs.com/docs/conceptual/rendering-options
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-29
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

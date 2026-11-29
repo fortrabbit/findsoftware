@@ -41,8 +41,8 @@ installMethod: ghost-cli (npm install ghost-cli@latest -g, ghost install), docke
 licenseModel: open-source
 license: MIT
 currentMajor: "6"
-latestReleaseDate: 2026-10-15
-githubStargazers: 55562
+latestReleaseDate: 2026-11-24
+githubStargazers: 55951
 npmWeeklyDownloads: 8768
 contributors: 369
 httpArchiveSites: 2997
@@ -52,92 +52,92 @@ social:
   forum: https://forum.ghost.org
 wikidata: Q16251204
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-29
 sources:
   - field: name
     url: https://ghost.org/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://api.github.com/repos/TryGhost/Ghost
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://api.github.com/repos/TryGhost/Ghost
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://ghost.org/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: maintainer
     url: https://ghost.org/about/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: maintainerType
     url: https://ghost.org/about/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: category
     url: https://ghost.org/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: basedOn
     url: https://registry.npmjs.org/ghost/latest
     checkedAt: 2026-10-18
   - field: language
     url: https://api.github.com/repos/TryGhost/Ghost
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtime
     url: https://docs.ghost.org/hosting/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://registry.npmjs.org/ghost/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://docs.ghost.org/faq/node-versions
     checkedAt: 2026-10-18
   - field: contentStore
     url: https://docs.ghost.org/hosting/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: databases
     url: https://docs.ghost.org/hosting/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: databases
     url: https://registry.npmjs.org/ghost/latest
     checkedAt: 2026-10-18
   - field: adminUi
     url: https://docs.ghost.org/themes/helpers/utility/translate
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: headlessApi
     url: https://docs.ghost.org/content-api
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: templating
     url: https://docs.ghost.org/themes
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: i18n
     url: https://docs.ghost.org/themes/helpers/utility/translate
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: renderingModes
     url: https://docs.ghost.org/themes
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: installMethod
     url: https://docs.ghost.org/install/ubuntu
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://api.github.com/repos/TryGhost/Ghost
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://registry.npmjs.org/ghost/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: licenseModel
     url: https://api.github.com/repos/TryGhost/Ghost
     checkedAt: 2026-10-18
   - field: urls
     url: https://ghost.org/pricing/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: currentMajor
     url: https://api.github.com/repos/TryGhost/Ghost/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: latestReleaseDate
     url: https://api.github.com/repos/TryGhost/Ghost/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: githubStargazers
     url: https://api.github.com/repos/TryGhost/Ghost
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contributors
     url: https://api.github.com/repos/TryGhost/Ghost/contributors
     checkedAt: 2026-10-18
@@ -146,13 +146,13 @@ sources:
     checkedAt: 2026-10-18
   - field: urls
     url: https://ghost.org/integrations/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: wikidata
     url: https://www.wikidata.org/wiki/Special:EntityData/Q16251204.json
     checkedAt: 2026-10-18
   - field: runsAs
     url: https://docs.ghost.org/install/ubuntu
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-29
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

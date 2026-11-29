@@ -32,10 +32,10 @@ installMethod: npm install @11ty/eleventy
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2026-10-15
-githubStargazers: 19974
-npmWeeklyDownloads: 140317
-contributors: 131
+latestReleaseDate: 2026-11-03
+githubStargazers: 20064
+npmWeeklyDownloads: 269619
+contributors: 134
 httpArchiveSites: 198
 dependentRepos: 17987
 dependentPackages: 864
@@ -46,98 +46,98 @@ social:
   youtube: https://www.youtube.com/c/EleventyVideo
 wikidata: Q100979615
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-29
 sources:
   - field: urls
     url: https://registry.npmjs.org/@11ty/eleventy/latest
     checkedAt: 2026-10-18
   - field: urls
     url: https://github.com/11ty/buildawesome
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://github.com/11ty/eleventy
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://www.11ty.dev/docs/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://build.awesome.me/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: firstRelease
     url: https://registry.npmjs.org/@11ty/eleventy
     checkedAt: 2026-10-18
   - field: maintainer
     url: https://www.11ty.dev/blog/eleventy-font-awesome/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: maintainerType
     url: https://www.11ty.dev/blog/eleventy-font-awesome/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: parent
     url: https://www.11ty.dev/blog/eleventy-font-awesome/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q100979615
     checkedAt: 2026-10-18
   - field: category
     url: https://www.11ty.dev/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: language
     url: https://github.com/11ty/buildawesome
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtime
     url: https://www.11ty.dev/docs/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://registry.npmjs.org/@11ty/eleventy/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://www.11ty.dev/docs/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contentStore
     url: https://www.11ty.dev/docs/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: templating
     url: https://www.11ty.dev/docs/languages/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: i18n
     url: https://www.11ty.dev/docs/plugins/i18n/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: renderingModes
     url: https://www.11ty.dev/docs/deployment/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: installMethod
     url: https://www.11ty.dev/docs/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://github.com/11ty/buildawesome
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://registry.npmjs.org/@11ty/eleventy/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: licenseModel
     url: https://www.11ty.dev/blog/eleventy-font-awesome/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: currentMajor
     url: https://registry.npmjs.org/@11ty/eleventy/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: latestReleaseDate
     url: https://github.com/11ty/buildawesome/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: githubStargazers
     url: https://github.com/11ty/buildawesome
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contributors
     url: https://api.github.com/repos/11ty/buildawesome/contributors?anon=true
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@11ty/eleventy
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://www.11ty.dev/docs/plugins/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runsAs
     url: https://www.11ty.dev/docs/deployment/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-29
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

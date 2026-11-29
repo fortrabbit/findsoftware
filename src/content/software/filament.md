@@ -33,9 +33,9 @@ installMethod: composer require filament/filament, php artisan filament:install 
 licenseModel: open-source
 license: MIT
 currentMajor: "5"
-latestReleaseDate: 2026-10-13
-githubStargazers: 32292
-packagistDownloads: 43663141
+latestReleaseDate: 2026-11-28
+githubStargazers: 32603
+packagistDownloads: 53041044
 contributors: 373
 pluginCount: 1156
 packagistMonthlyDownloads: 5616191
@@ -44,86 +44,86 @@ dependentPackages: 763
 social:
   discord: https://filamentphp.com/discord
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-29
 sources:
   - field: name
     url: https://filamentphp.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://github.com/filamentphp/filament
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://github.com/filamentphp/filament
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://filamentphp.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: firstRelease
     url: https://packagist.org/packages/filament/filament
     checkedAt: 2026-10-18
   - field: maintainer
     url: https://filamentphp.com/team
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: maintainerType
     url: https://filamentphp.com/team
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: category
     url: https://filamentphp.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: basedOn
     url: https://filamentphp.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: language
     url: https://github.com/filamentphp/filament
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtime
     url: https://filamentphp.com/docs/5.x/introduction/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://repo.packagist.org/p2/filament/filament.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://filamentphp.com/docs/5.x/introduction/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: adminUi
     url: https://filamentphp.com/docs/5.x/introduction/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: templating
     url: https://filamentphp.com/docs/5.x/introduction/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: renderingModes
     url: https://filamentphp.com/docs/5.x/deployment
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: installMethod
     url: https://filamentphp.com/docs/5.x/introduction/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://github.com/filamentphp/filament
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: licenseModel
     url: https://github.com/filamentphp/filament
     checkedAt: 2026-10-18
   - field: urls
     url: https://filamentphp.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: currentMajor
     url: https://github.com/filamentphp/filament/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: latestReleaseDate
     url: https://github.com/filamentphp/filament/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: githubStargazers
     url: https://github.com/filamentphp/filament
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contributors
     url: https://github.com/filamentphp/filament/graphs/contributors
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: packagistDownloads
     url: https://packagist.org/packages/filament/filament
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://filamentphp.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: pluginCount
     url: https://filamentphp.com/plugins
     checkedAt: 2026-10-18
