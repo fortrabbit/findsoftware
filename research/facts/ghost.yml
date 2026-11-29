@@ -1,45 +1,45 @@
 id: ghost
 name: Ghost
 status: accepted
-checkedAt: 2026-10-18
+checkedAt: 2026-11-29
 description: Open-source publishing platform for websites, email newsletters and paid memberships, with Handlebars themes and a read-only content API.
 facts:
   - field: name
     value: Ghost
     url: https://ghost.org/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: homepage
     value: https://ghost.org
     url: https://api.github.com/repos/TryGhost/Ghost
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: repository
     value: https://github.com/TryGhost/Ghost
     url: https://api.github.com/repos/TryGhost/Ghost
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: docs
     value: https://docs.ghost.org
     url: https://ghost.org/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: maintainer
     value: Ghost Foundation
     url: https://ghost.org/about/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
     quote: Ghost Foundation © 2026
   - field: maintainerType
     value: foundation
     url: https://ghost.org/about/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
     quote: a non-profit organisation
   - field: founded
     value: 2013
     url: https://ghost.org/about/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
     quote: April 2013
   - field: categories
@@ -49,7 +49,7 @@ facts:
       - newsletter
       - membership
     url: https://ghost.org/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
     quote: The best open source blog & newsletter platform
   - field: basedOn
@@ -59,23 +59,23 @@ facts:
     url: https://registry.npmjs.org/ghost/latest
     checkedAt: 2026-10-18
     via: api
-    quote: dependencies express, express-hbs, knex, mysql2
+    quote: '"express":"4.22.3"'
   - field: language
-    value: JavaScript
+    value: TypeScript
     url: https://api.github.com/repos/TryGhost/Ghost
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: runtime
     value: node
     url: https://docs.ghost.org/hosting/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: runtimeMin
-    value: 22.23.1
+    value: 22.23.5
     url: https://registry.npmjs.org/ghost/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
-    quote: "engines.node: ^22.23.1 || ^24.20.0"
+    quote: '"node":"^22.23.5 || ^24.22.3"'
   - field: runtimeMin
     value: "22"
     url: https://docs.ghost.org/faq/node-versions
@@ -86,7 +86,7 @@ facts:
     value:
       - database
     url: https://docs.ghost.org/hosting/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: databases
     value:
@@ -95,7 +95,7 @@ facts:
           - "8.0"
           - "8.4"
     url: https://docs.ghost.org/hosting/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: databases
     value:
@@ -104,44 +104,44 @@ facts:
     url: https://registry.npmjs.org/ghost/latest
     checkedAt: 2026-10-18
     via: api
-    quote: dependencies mysql2; optionalDependencies better-sqlite3
+    quote: '"mysql2":"3.24.6"'
   - field: adminUi
     value: yes, Ghost Admin
     url: https://docs.ghost.org/themes/helpers/utility/translate
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: headlessApi
     value:
       - rest (read-only Content API)
       - rest (Admin API)
     url: https://docs.ghost.org/content-api
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
     quote: RESTful Content API
   - field: templating
     value: handlebars
     url: https://docs.ghost.org/themes
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
     quote: Ghost themes use the Handlebars templating language
   - field: i18n
     value: yes, theme translation via locales files and the site language setting
     url: https://docs.ghost.org/themes/helpers/utility/translate
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
     quote: "{{t}} is a helper to output text in your site language."
   - field: renderingModes
     value:
       - server
     url: https://docs.ghost.org/themes
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: installMethod
     value:
       - ghost-cli (npm install ghost-cli@latest -g, ghost install)
       - docker compose (preview)
     url: https://docs.ghost.org/install/ubuntu
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: serverNeeds
     value:
@@ -152,12 +152,12 @@ facts:
       - at least 1GB memory
       - non-root user
     url: https://docs.ghost.org/hosting/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: docker
     value: official Docker Compose setup in TryGhost/ghost-docker, labeled preview
     url: https://docs.ghost.org/install/docker
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: docker
     value: ghost (Docker Official Image)
@@ -165,19 +165,19 @@ facts:
     checkedAt: 2026-10-18
     via: api
   - field: dockerPulls
-    value: 381501391
+    value: 383535343
     url: https://hub.docker.com/v2/repositories/library/ghost/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: license
     value: MIT
     url: https://api.github.com/repos/TryGhost/Ghost
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: license
     value: MIT
     url: https://registry.npmjs.org/ghost/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: licenseModel
     value: open-source
@@ -205,28 +205,28 @@ facts:
         price: null
         adds: unlimited staff and newsletters, SLA, SSO, dedicated IP
     url: https://ghost.org/pricing/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
-    quote: $18/mo
+    quote: "$ 18 USD / mo"
   - field: pricingPage
     value: https://ghost.org/pricing/
     url: https://ghost.org/pricing/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: hostedOffering
     value: Ghost(Pro)
     url: https://docs.ghost.org/hosting/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: currentMajor
     value: 6
     url: https://api.github.com/repos/TryGhost/Ghost/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: latestReleaseDate
-    value: 2026-10-15
+    value: 2026-11-24
     url: https://api.github.com/repos/TryGhost/Ghost/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: repoCreated
     value: 2013-05-04
@@ -234,9 +234,9 @@ facts:
     checkedAt: 2026-10-18
     via: api
   - field: githubStargazers
-    value: 55562
+    value: 55951
     url: https://api.github.com/repos/TryGhost/Ghost
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: contributors
     value: 369
@@ -253,22 +253,22 @@ facts:
   - field: npmName
     value: ghost
     url: https://registry.npmjs.org/ghost/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: npmName
     value: ghost-cli
     url: https://registry.npmjs.org/ghost-cli/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: api
   - field: pluginDirectory
     value: https://ghost.org/marketplace/
     url: https://ghost.org/integrations/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: integrationsDirectory
     value: https://ghost.org/integrations/
     url: https://ghost.org/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: starters
     value:
@@ -281,24 +281,24 @@ facts:
   - field: forum
     value: https://forum.ghost.org
     url: https://ghost.org/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
     via: page
   - field: wikidata
     value: Q16251204
     url: https://www.wikidata.org/wiki/Special:EntityData/Q16251204.json
     checkedAt: 2026-10-18
     via: api
-    quote: P856 https://ghost.org
+    quote: '"value":"https://ghost.org"'
   - field: runsAs
     value: [always-on]
     url: https://docs.ghost.org/install/ubuntu
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-29
     via: page
     quote: "Set up systemd? (Recommended)"
   - field: repoOwnerType
     value: organization
     url: https://api.github.com/users/TryGhost
-    checkedAt: 2026-10-20
+    checkedAt: 2026-11-29
     via: api
   - field: httpArchiveSites
     value: 2997
