@@ -32,25 +32,25 @@ licenseModel: open-source
 license: MIT
 currentMajor: "8"
 latestReleaseDate: 2026-05-06
-githubStargazers: 41777
-npmWeeklyDownloads: 20113
+githubStargazers: 41783
+npmWeeklyDownloads: 42697
 contributors: 202
-pluginCount: 512
+pluginCount: 515
 httpArchiveSites: 198
 dependentRepos: 21451
 dependentPackages: 368
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-29
 sources:
   - field: urls
     url: https://github.com/hexojs/hexo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://github.com/hexojs/hexo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://hexo.io/docs/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: firstRelease
     url: https://registry.npmjs.org/hexo
     checkedAt: 2026-10-18
@@ -62,67 +62,67 @@ sources:
     checkedAt: 2026-10-18
   - field: category
     url: https://hexo.io/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: language
     url: https://github.com/hexojs/hexo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtime
     url: https://hexo.io/docs/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://registry.npmjs.org/hexo/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://hexo.io/docs/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contentStore
     url: https://hexo.io/docs/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: templating
     url: https://hexo.io/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: i18n
     url: https://hexo.io/docs/internationalization
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: renderingModes
     url: https://hexo.io/docs/one-command-deployment
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: installMethod
     url: https://hexo.io/docs/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://github.com/hexojs/hexo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://registry.npmjs.org/hexo/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: licenseModel
     url: https://github.com/hexojs/hexo
     checkedAt: 2026-10-18
   - field: currentMajor
     url: https://registry.npmjs.org/hexo/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: latestReleaseDate
     url: https://github.com/hexojs/hexo/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: githubStargazers
     url: https://github.com/hexojs/hexo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contributors
     url: https://api.github.com/repos/hexojs/hexo/contributors?anon=true
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/hexo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://hexo.io/plugins/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: pluginCount
     url: https://hexo.io/plugins/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runsAs
     url: https://hexo.io/docs/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-29
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

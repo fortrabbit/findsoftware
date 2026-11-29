@@ -29,86 +29,86 @@ installMethod: prebuilt binary, snap, homebrew, linux distribution packages, go 
 licenseModel: open-source
 license: Apache-2.0
 currentMajor: "0"
-latestReleaseDate: 2026-10-13
-githubStargazers: 90146
-contributors: 933
+latestReleaseDate: 2026-11-17
+githubStargazers: 90587
+contributors: 943
 httpArchiveSites: 6148
 social:
   mastodon: https://fosstodon.org/@gohugoio
   forum: https://discourse.gohugo.io/
 wikidata: Q24415127
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-29
 sources:
   - field: urls
     url: https://github.com/gohugoio/hugo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://github.com/gohugoio/hugo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://gohugo.io/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: firstRelease
     url: https://www.wikidata.org/wiki/Q24415127
     checkedAt: 2026-10-18
   - field: maintainer
     url: https://gohugo.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-11-29
   - field: maintainerType
     url: https://gohugo.io/about/introduction/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q24415127
     checkedAt: 2026-10-18
   - field: category
     url: https://gohugo.io/about/introduction/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: language
     url: https://github.com/gohugoio/hugo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtime
     url: https://gohugo.io/installation/linux/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contentStore
     url: https://gohugo.io/content-management/formats/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: templating
     url: https://gohugo.io/templates/introduction/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: i18n
     url: https://gohugo.io/content-management/multilingual/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: renderingModes
     url: https://gohugo.io/about/introduction/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: installMethod
     url: https://gohugo.io/installation/linux/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://github.com/gohugoio/hugo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://gohugo.io/about/license/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: licenseModel
     url: https://gohugo.io/about/license/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: currentMajor
     url: https://github.com/gohugoio/hugo/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: latestReleaseDate
     url: https://github.com/gohugoio/hugo/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: githubStargazers
     url: https://github.com/gohugoio/hugo
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contributors
     url: https://api.github.com/repos/gohugoio/hugo/contributors?anon=true
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runsAs
     url: https://gohugo.io/getting-started/usage/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-29
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

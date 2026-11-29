@@ -36,10 +36,10 @@ installMethod: zip download, composer create-project getgrav/grav, git clone, do
 licenseModel: open-source
 license: MIT
 currentMajor: "2"
-latestReleaseDate: 2026-10-17
-githubStargazers: 15687
-packagistDownloads: 90772
-contributors: 215
+latestReleaseDate: 2026-11-25
+githubStargazers: 15745
+packagistDownloads: 94438
+contributors: 216
 pluginCount: 531
 packagistMonthlyDownloads: 1477
 httpArchiveSites: 718
@@ -51,104 +51,104 @@ social:
   forum: https://getgrav.org/forum
 wikidata: Q56313389
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-29
 sources:
   - field: name
     url: https://getgrav.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://github.com/getgrav/grav
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://getgrav.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://getgrav.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: firstRelease
     url: https://getgrav.org/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: maintainer
     url: https://getgrav.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-11-29
   - field: maintainerType
     url: https://getgrav.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q56313389
     checkedAt: 2026-10-18
   - field: category
     url: https://getgrav.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: basedOn
     url: https://getgrav.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: language
     url: https://github.com/getgrav/grav
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtime
     url: https://learn.getgrav.org/2/basics/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://learn.getgrav.org/2/basics/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://repo.packagist.org/p2/getgrav/grav.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contentStore
     url: https://getgrav.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: adminUi
     url: https://learn.getgrav.org/2/basics/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: headlessApi
     url: https://getgrav.org/headless
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: headlessApi
     url: https://learn.getgrav.org/20/api
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: templating
     url: https://getgrav.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: i18n
     url: https://learn.getgrav.org/2/content/multi-language
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: installMethod
     url: https://learn.getgrav.org/2/basics/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://github.com/getgrav/grav
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: licenseModel
     url: https://getgrav.org/headless
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://getgrav.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: currentMajor
     url: https://api.github.com/repos/getgrav/grav/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: latestReleaseDate
     url: https://api.github.com/repos/getgrav/grav/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: githubStargazers
     url: https://api.github.com/repos/getgrav/grav
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contributors
     url: https://api.github.com/repos/getgrav/grav/contributors
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: packagistDownloads
     url: https://packagist.org/packages/getgrav/grav.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://getgrav.org/downloads/plugins
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: pluginCount
     url: https://getgrav.org/downloads/plugins
     checkedAt: 2026-10-18
   - field: runsAs
     url: https://learn.getgrav.org/17/basics/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-29
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
