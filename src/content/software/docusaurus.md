@@ -35,9 +35,9 @@ licenseModel: open-source
 license: MIT
 currentMajor: "3"
 latestReleaseDate: 2026-07-10
-githubStargazers: 66517
-npmWeeklyDownloads: 864860
-contributors: 1367
+githubStargazers: 66818
+npmWeeklyDownloads: 1907331
+contributors: 1369
 httpArchiveSites: 1580
 dependentRepos: 16786
 dependentPackages: 229
@@ -47,92 +47,92 @@ social:
   subreddit: https://www.reddit.com/r/docusaurus/
 wikidata: Q126201445
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-29
 sources:
   - field: urls
     url: https://github.com/facebook/docusaurus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://github.com/facebook/docusaurus
     checkedAt: 2026-10-18
   - field: urls
     url: https://docusaurus.io/docs/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: firstRelease
     url: https://registry.npmjs.org/docusaurus
     checkedAt: 2026-10-18
   - field: maintainer
     url: https://docusaurus.io/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: maintainerType
     url: https://docusaurus.io/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q126201445
     checkedAt: 2026-10-18
   - field: category
     url: https://docusaurus.io/docs/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: basedOn
     url: https://registry.npmjs.org/@docusaurus/core/latest
     checkedAt: 2026-10-18
   - field: language
     url: https://github.com/facebook/docusaurus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtime
     url: https://docusaurus.io/docs/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://registry.npmjs.org/@docusaurus/core/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://docusaurus.io/docs/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contentStore
     url: https://docusaurus.io/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: templating
     url: https://docusaurus.io/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: i18n
     url: https://docusaurus.io/docs/i18n/introduction
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: renderingModes
     url: https://docusaurus.io/docs/deployment
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: installMethod
     url: https://docusaurus.io/docs/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://github.com/facebook/docusaurus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://registry.npmjs.org/@docusaurus/core/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: licenseModel
     url: https://github.com/facebook/docusaurus
     checkedAt: 2026-10-18
   - field: currentMajor
     url: https://registry.npmjs.org/@docusaurus/core/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: latestReleaseDate
     url: https://github.com/facebook/docusaurus/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: githubStargazers
     url: https://github.com/facebook/docusaurus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contributors
     url: https://api.github.com/repos/facebook/docusaurus/contributors?anon=true
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@docusaurus/core
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://docusaurus.io/community/resources
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runsAs
     url: https://docusaurus.io/docs/deployment
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-29
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

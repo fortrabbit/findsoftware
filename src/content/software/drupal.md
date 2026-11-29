@@ -42,9 +42,9 @@ installMethod: composer create-project drupal/recommended-project, Drupal CMS de
 licenseModel: open-source
 license: GPL-2.0-or-later, GPL
 currentMajor: "11"
-latestReleaseDate: 2026-10-14
-githubStargazers: 4292
-packagistDownloads: 70956278
+latestReleaseDate: 2026-11-25
+githubStargazers: 4305
+packagistDownloads: 73469619
 pluginCount: 39446
 packagistMonthlyDownloads: 1605073
 httpArchiveSites: 94414
@@ -52,95 +52,95 @@ dependentRepos: 5293
 dependentPackages: 770
 wikidata: Q170855
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-29
 sources:
   - field: name
     url: https://www.drupal.org/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://www.drupal.org/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://api.github.com/repos/drupal/drupal
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://www.drupal.org/docs/getting-started/system-requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: firstRelease
     url: https://www.drupal.org/about/history
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: maintainer
     url: https://www.drupal.org/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: maintainerType
     url: https://www.drupal.org/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q170855
     checkedAt: 2026-10-18
   - field: category
     url: https://new.drupal.org/download
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: basedOn
     url: https://repo.packagist.org/p2/drupal/core.json
     checkedAt: 2026-10-18
   - field: language
     url: https://www.drupal.org/docs/getting-started/system-requirements/php-requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtime
     url: https://www.drupal.org/docs/getting-started/system-requirements/php-requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://repo.packagist.org/p2/drupal/core.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: runtimeMin
     url: https://www.drupal.org/docs/getting-started/system-requirements/php-requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: contentStore
     url: https://www.drupal.org/docs/getting-started/system-requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: databases
     url: https://www.drupal.org/docs/getting-started/system-requirements/database-server-requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: adminUi
     url: https://new.drupal.org/download
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: headlessApi
     url: https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: templating
     url: https://www.drupal.org/docs/develop/theming-drupal
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: i18n
     url: https://www.drupal.org/docs/multilingual-guide
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: renderingModes
     url: https://www.drupal.org/docs/develop/theming-drupal
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: installMethod
     url: https://new.drupal.org/download
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: license
     url: https://packagist.org/packages/drupal/core.json
     checkedAt: 2026-10-18
   - field: license
     url: https://www.drupal.org/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: licenseModel
     url: https://www.drupal.org/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: currentMajor
     url: https://repo.packagist.org/p2/drupal/core.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/drupal/core.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: githubStargazers
     url: https://api.github.com/repos/drupal/drupal
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: packagistDownloads
     url: https://packagist.org/packages/drupal/core.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-29
   - field: urls
     url: https://www.drupal.org/api-d7/node.json?type=project_module&field_project_type=full&limit=1
     checkedAt: 2026-10-18
@@ -149,7 +149,7 @@ sources:
     checkedAt: 2026-10-18
   - field: runsAs
     url: https://www.drupal.org/docs/getting-started/system-requirements
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-29
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
