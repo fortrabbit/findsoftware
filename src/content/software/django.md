@@ -38,9 +38,9 @@ installMethod: python -m pip install Django
 licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "6"
-latestReleaseDate: 2026-10-06
-githubStargazers: 91427
-contributors: 3509
+latestReleaseDate: 2026-11-03
+githubStargazers: 91826
+contributors: 3543
 ecosystemsMonthlyDownloads: 41143691
 httpArchiveSites: 26142
 dependentRepos: 114817
@@ -54,7 +54,7 @@ social:
   subreddit: https://www.reddit.com/r/django/
 wikidata: Q842014
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 sources:
   - field: name
     url: https://pypi.org/pypi/django/json
@@ -70,13 +70,13 @@ sources:
     checkedAt: 2026-10-18
   - field: firstRelease
     url: https://docs.djangoproject.com/en/6.1/faq/general/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainer
     url: https://www.djangoproject.com/foundation/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainerType
     url: https://www.djangoproject.com/foundation/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q842014
     checkedAt: 2026-10-18
@@ -85,61 +85,61 @@ sources:
     checkedAt: 2026-10-18
   - field: language
     url: https://github.com/django/django
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtime
     url: https://docs.djangoproject.com/en/6.1/intro/install/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtimeMin
     url: https://pypi.org/pypi/django/json
     checkedAt: 2026-10-18
   - field: runtimeMin
     url: https://docs.djangoproject.com/en/6.1/faq/install/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contentStore
     url: https://docs.djangoproject.com/en/6.1/ref/databases/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: databases
     url: https://docs.djangoproject.com/en/6.1/ref/databases/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: adminUi
     url: https://docs.djangoproject.com/en/6.1/ref/contrib/admin/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: templating
     url: https://docs.djangoproject.com/en/6.1/topics/templates/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: i18n
     url: https://docs.djangoproject.com/en/6.1/topics/i18n/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: renderingModes
     url: https://docs.djangoproject.com/en/6.1/howto/deployment/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: installMethod
     url: https://docs.djangoproject.com/en/6.1/topics/install/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://github.com/django/django
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: licenseModel
     url: https://github.com/django/django
     checkedAt: 2026-10-18
   - field: currentMajor
     url: https://pypi.org/pypi/django/json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: latestReleaseDate
     url: https://pypi.org/pypi/django/6.1.2/json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: githubStargazers
     url: https://github.com/django/django
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contributors
     url: https://api.github.com/repos/django/django/contributors?anon=true
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://www.djangoproject.com/community/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runsAs
     url: https://docs.djangoproject.com/en/6.1/howto/deployment/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-30
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
