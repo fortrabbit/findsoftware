@@ -1,39 +1,39 @@
 id: directus
 name: Directus
 status: accepted
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 description: Backend that wraps an SQL database with REST and GraphQL APIs and a no-code admin app, used as a headless CMS.
 facts:
   - field: name
     value: Directus
     url: https://directus.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: homepage
     value: https://directus.com
     url: https://api.github.com/repos/directus/directus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: api
   - field: repository
     value: https://github.com/directus/directus
     url: https://api.github.com/repos/directus/directus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: api
   - field: docs
     value: https://directus.com/docs
     url: https://directus.com/docs/self-hosting/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: maintainer
     value: Monospace Inc.
     url: https://directus.com/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
     quote: Copyright © 2026 Monospace Inc.
   - field: maintainerType
     value: company
     url: https://directus.com/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: hqCountry
     value: US
@@ -62,7 +62,7 @@ facts:
   - field: language
     value: TypeScript
     url: https://api.github.com/repos/directus/directus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: api
   - field: runtime
     value: node
@@ -70,16 +70,16 @@ facts:
     checkedAt: 2026-10-18
     via: api
   - field: runtimeMin
-    value: "22"
+    value: "26"
     url: https://registry.npmjs.org/directus/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: api
-    quote: "engines.node: >=22"
+    quote: '"engines":{"node":">=26"}'
   - field: contentStore
     value:
       - database
     url: https://directus.com/docs/self-hosting/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: databases
     value:
@@ -91,13 +91,13 @@ facts:
       - cockroachdb
       - oracle
     url: https://directus.com/docs/self-hosting/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
-    quote: LTS versions of PostgreSQL, MySQL, SQLite, MS SQL Server, MariaDB, CockroachDB, and OracleDB
+    quote: Directus supports the Long-Term Support (LTS) versions of PostgreSQL, MySQL, SQLite, MS SQL Server, MariaDB, CockroachDB, and OracleDB.
   - field: adminUi
     value: yes, Data Studio web app
     url: https://directus.com/docs/getting-started/overview
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
     quote: A web app for your whole team to manage content, files, users, and dashboards
   - field: headlessApi
@@ -106,36 +106,36 @@ facts:
       - graphql
       - realtime (websockets)
     url: https://directus.com/docs/getting-started/overview
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: i18n
     value: yes, content translations and a translatable Data Studio with RTL support
     url: https://directus.com/docs/guides/content/translations
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
     quote: Both content and the data studio can be translated into multiple languages.
   - field: renderingModes
     value:
       - none (api only)
     url: https://directus.com/docs/getting-started/overview
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: installMethod
     value:
       - docker
     url: https://directus.com/docs/self-hosting/deploying
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
     quote: Directus is provided as a Docker image
   - field: docker
     value: directus/directus
     url: https://directus.com/docs/self-hosting/deploying
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: dockerPulls
-    value: 50092116
+    value: 51424189
     url: https://hub.docker.com/v2/repositories/directus/directus/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: api
   - field: serverNeeds
     value:
@@ -144,7 +144,7 @@ facts:
       - storage adapter or mounted volume for files
       - minimum 0.25 vCPU and 512 MB per container
     url: https://directus.com/docs/self-hosting/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
     quote: the recommended minimum is 2x 1 vCPU / 2GB
   - field: hardwareMin
@@ -153,7 +153,7 @@ facts:
       ramMb: 512
       recommended: 2x 1 vCPU / 2GB
     url: https://directus.com/docs/self-hosting/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: license
     value: MSCL-1.0-GPL (Monospace Sustainable Core License 1.0, not SPDX)
@@ -190,28 +190,28 @@ facts:
         price: 0
         adds: no feature limits, for organizations under $5M annual revenue and fewer than 50 employees
     url: https://directus.com/pricing
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
     quote: Organizations under $5M in annual revenue and fewer than 50 employees
   - field: pricingPage
     value: https://directus.com/pricing
     url: https://directus.com/pricing
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: hostedOffering
     value: Directus Cloud, $99 per month add-on to a plan
     url: https://directus.com/pricing
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: currentMajor
     value: 12
     url: https://api.github.com/repos/directus/directus/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: api
   - field: latestReleaseDate
-    value: 2026-10-07
+    value: 2026-11-18
     url: https://api.github.com/repos/directus/directus/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: api
   - field: repoCreated
     value: 2012-12-12
@@ -219,9 +219,9 @@ facts:
     checkedAt: 2026-10-18
     via: api
   - field: githubStargazers
-    value: 38579
+    value: 38756
     url: https://api.github.com/repos/directus/directus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: api
   - field: contributors
     value: 442
@@ -238,49 +238,49 @@ facts:
   - field: npmName
     value: directus
     url: https://registry.npmjs.org/directus/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: api
   - field: totalDownloads
     value: 45 million+ (self-reported)
     url: https://directus.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: pluginDirectory
     value: Marketplace inside the Data Studio project settings
     url: https://directus.com/docs/guides/extensions/marketplace
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
     quote: install extensions in their projects directly the Data Studio
   - field: forum
     value: https://community.directus.com
     url: https://directus.com/docs/community/overview/welcome
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: chat
     value: https://directus.chat/
     url: https://directus.com/docs/community/overview/welcome
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: x
     value: https://x.com/directus
     url: https://directus.com/docs/community/overview/welcome
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: bluesky
     value: https://bsky.app/profile/directus.io
     url: https://directus.com/docs/community/overview/welcome
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
     via: page
   - field: runsAs
     value: [always-on]
     url: https://directus.com/docs/self-hosting/overview
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-30
     via: page
     quote: "Compute (running the Directus instance)"
   - field: repoOwnerType
     value: organization
     url: https://api.github.com/users/directus
-    checkedAt: 2026-10-20
+    checkedAt: 2026-11-30
     via: api
   - field: httpArchiveSites
     value: 14
