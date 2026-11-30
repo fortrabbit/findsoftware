@@ -39,10 +39,10 @@ installMethod: ddev composer create-project craftcms/craft, composer create-proj
 licenseModel: source-available
 license: proprietary, Craft License (custom, not SPDX)
 currentMajor: "5"
-latestReleaseDate: 2026-10-08
-githubStargazers: 3616
-packagistDownloads: 3801890
-contributors: 252
+latestReleaseDate: 2026-11-25
+githubStargazers: 3631
+packagistDownloads: 3930203
+contributors: 259
 pluginCount: 1639
 packagistMonthlyDownloads: 62585
 httpArchiveSites: 10507
@@ -54,26 +54,26 @@ social:
   discord: https://craftcms.com/discord
 wikidata: Q110260868
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 sources:
   - field: name
     url: https://craftcms.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://api.github.com/repos/craftcms/cms
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://packagist.org/packages/craftcms/cms.json
     checkedAt: 2026-10-18
   - field: urls
     url: https://craftcms.com/docs/5.x/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainer
     url: https://craftcms.com/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainerType
     url: https://craftcms.com/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: hqCountry
     url: https://pixelandtonic.com
     checkedAt: 2026-10-18
@@ -85,43 +85,43 @@ sources:
     checkedAt: 2026-10-18
   - field: category
     url: https://craftcms.com/docs/5.x/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: language
     url: https://craftcms.com/docs/5.x/requirements.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtime
     url: https://craftcms.com/docs/5.x/requirements.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtimeMin
     url: https://repo.packagist.org/p2/craftcms/cms.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtimeMin
     url: https://craftcms.com/docs/5.x/requirements.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contentStore
     url: https://craftcms.com/docs/5.x/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: databases
     url: https://craftcms.com/docs/5.x/requirements.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: adminUi
     url: https://craftcms.com/docs/5.x/requirements.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: headlessApi
     url: https://craftcms.com/docs/5.x/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: templating
     url: https://craftcms.com/docs/5.x/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: i18n
     url: https://craftcms.com/pricing
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: renderingModes
     url: https://craftcms.com/docs/5.x/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: installMethod
     url: https://craftcms.com/docs/5.x/install.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://packagist.org/packages/craftcms/cms.json
     checkedAt: 2026-10-18
@@ -133,31 +133,31 @@ sources:
     checkedAt: 2026-10-18
   - field: urls
     url: https://craftcms.com/pricing
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: currentMajor
     url: https://api.github.com/repos/craftcms/cms/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: latestReleaseDate
     url: https://api.github.com/repos/craftcms/cms/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: githubStargazers
     url: https://api.github.com/repos/craftcms/cms
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contributors
     url: https://api.github.com/repos/craftcms/cms/contributors
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: packagistDownloads
     url: https://packagist.org/packages/craftcms/cms.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://craftcms.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: pluginCount
     url: https://api.craftcms.com/v1/plugin-store/plugins?perPage=1
     checkedAt: 2026-10-18
   - field: runsAs
     url: https://craftcms.com/docs/5.x/install.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-30
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

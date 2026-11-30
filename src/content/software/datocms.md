@@ -23,76 +23,76 @@ i18n: field-specific localization, fallback locales, locale-based publishing, tr
 licenseModel: saas
 license: MIT
 githubStargazers: 12
-npmWeeklyDownloads: 79424
-pluginCount: 196
+npmWeeklyDownloads: 139244
+pluginCount: 190
 httpArchiveSites: 2036
 dependentRepos: 23
 dependentPackages: 8
 social:
   forum: https://community.datocms.com
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 sources:
   - field: name
     url: https://www.datocms.com/company/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://api.github.com/orgs/datocms
     checkedAt: 2026-10-18
   - field: urls
     url: https://api.github.com/repos/datocms/js-rest-api-clients
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://www.datocms.com/docs
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainer
     url: https://www.datocms.com/company/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainerType
     url: https://www.datocms.com/company/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: hqCountry
     url: https://api.github.com/orgs/datocms
     checkedAt: 2026-10-18
   - field: category
     url: https://www.datocms.com/docs
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: headlessApi
     url: https://www.datocms.com/docs/content-delivery-api/technical-limits
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: headlessApi
     url: https://www.datocms.com/docs/content-management-api
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: adminUi
     url: https://www.datocms.com/pricing
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: i18n
     url: https://www.datocms.com/docs/general-concepts/localization
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: licenseModel
     url: https://www.datocms.com/pricing
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://api.github.com/repos/datocms/js-rest-api-clients
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://www.datocms.com/pricing
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: language
     url: https://api.github.com/repos/datocms/js-rest-api-clients
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: githubStargazers
     url: https://api.github.com/repos/datocms/js-rest-api-clients
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@datocms/cma-client
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://www.datocms.com/marketplace
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: pluginCount
     url: https://www.datocms.com/marketplace
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

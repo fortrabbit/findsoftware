@@ -20,7 +20,7 @@ runtime:
   - node
 hosting:
   - node
-runtimeMin: node 22
+runtimeMin: node 26
 basedOn:
   - express
   - knex
@@ -47,8 +47,8 @@ installMethod: docker
 licenseModel: source-available
 license: MSCL-1.0-GPL (Monospace Sustainable Core License 1.0, not SPDX), NOASSERTION
 currentMajor: "12"
-latestReleaseDate: 2026-10-07
-githubStargazers: 38579
+latestReleaseDate: 2026-11-18
+githubStargazers: 38756
 npmWeeklyDownloads: 12061
 contributors: 442
 httpArchiveSites: 14
@@ -59,26 +59,26 @@ social:
   bluesky: https://bsky.app/profile/directus.io
   forum: https://community.directus.com
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 sources:
   - field: name
     url: https://directus.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://api.github.com/repos/directus/directus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://api.github.com/repos/directus/directus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://directus.com/docs/self-hosting/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainer
     url: https://directus.com/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainerType
     url: https://directus.com/about
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: hqCountry
     url: https://api.github.com/orgs/directus
     checkedAt: 2026-10-18
@@ -90,34 +90,34 @@ sources:
     checkedAt: 2026-10-18
   - field: language
     url: https://api.github.com/repos/directus/directus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtime
     url: https://registry.npmjs.org/directus/latest
     checkedAt: 2026-10-18
   - field: runtimeMin
     url: https://registry.npmjs.org/directus/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contentStore
     url: https://directus.com/docs/self-hosting/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: databases
     url: https://directus.com/docs/self-hosting/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: adminUi
     url: https://directus.com/docs/getting-started/overview
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: headlessApi
     url: https://directus.com/docs/getting-started/overview
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: i18n
     url: https://directus.com/docs/guides/content/translations
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: renderingModes
     url: https://directus.com/docs/getting-started/overview
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: installMethod
     url: https://directus.com/docs/self-hosting/deploying
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://github.com/directus/directus/blob/main/license
     checkedAt: 2026-10-18
@@ -129,16 +129,16 @@ sources:
     checkedAt: 2026-10-18
   - field: urls
     url: https://directus.com/pricing
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: currentMajor
     url: https://api.github.com/repos/directus/directus/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: latestReleaseDate
     url: https://api.github.com/repos/directus/directus/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: githubStargazers
     url: https://api.github.com/repos/directus/directus
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contributors
     url: https://api.github.com/repos/directus/directus/contributors
     checkedAt: 2026-10-18
@@ -147,10 +147,10 @@ sources:
     checkedAt: 2026-10-18
   - field: urls
     url: https://directus.com/docs/guides/extensions/marketplace
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runsAs
     url: https://directus.com/docs/self-hosting/overview
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-30
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
