@@ -42,10 +42,10 @@ installMethod: composer create-project bolt/project, docker (make docker-install
 licenseModel: open-source
 license: MIT
 currentMajor: "6"
-latestReleaseDate: 2026-10-09
+latestReleaseDate: 2026-10-24
 githubStargazers: 592
-packagistDownloads: 152999
-contributors: 108
+packagistDownloads: 162086
+contributors: 109
 packagistMonthlyDownloads: 3187
 httpArchiveSites: 315
 dependentRepos: 69
@@ -53,29 +53,29 @@ dependentPackages: 50
 social:
   x: https://twitter.com/boltcms
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 sources:
   - field: name
     url: https://boltcms.io
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://github.com/bolt/core
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://boltcms.io/community
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://boltcms.io
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainer
     url: https://boltcms.io/community
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainerType
     url: https://boltcms.io/community
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: hqCountry
     url: https://boltcms.io/community
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: category
     url: https://github.com/bolt/core
     checkedAt: 2026-10-18
@@ -87,64 +87,64 @@ sources:
     checkedAt: 2026-10-18
   - field: language
     url: https://github.com/bolt/core
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtime
     url: https://repo.packagist.org/p2/bolt/core.json
     checkedAt: 2026-10-18
   - field: runtimeMin
     url: https://repo.packagist.org/p2/bolt/core.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contentStore
     url: https://docs.boltcms.io/5.2/getting-started/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: databases
     url: https://docs.boltcms.io/5.2/getting-started/requirements
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: adminUi
     url: https://docs.boltcms.io/5.2/installation/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: headlessApi
     url: https://github.com/bolt/core
     checkedAt: 2026-10-18
   - field: templating
     url: https://boltcms.io
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: i18n
     url: https://github.com/bolt/core
     checkedAt: 2026-10-18
   - field: installMethod
     url: https://docs.boltcms.io/5.2/installation/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://github.com/bolt/core
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: licenseModel
     url: https://github.com/bolt/core
     checkedAt: 2026-10-18
   - field: currentMajor
     url: https://api.github.com/repos/bolt/core/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: latestReleaseDate
     url: https://api.github.com/repos/bolt/core/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: githubStargazers
     url: https://api.github.com/repos/bolt/core
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contributors
     url: https://api.github.com/repos/bolt/core/contributors
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: packagistDownloads
     url: https://packagist.org/packages/bolt/core.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: packagistDownloads
     url: https://packagist.org/packages/bolt/project.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://boltcms.io/extensions
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runsAs
     url: https://docs.boltcms.io/5.2/installation/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-30
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

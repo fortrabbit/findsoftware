@@ -38,10 +38,10 @@ installMethod: npm create astro@latest
 licenseModel: open-source
 license: MIT
 currentMajor: "7"
-latestReleaseDate: 2026-10-15
-githubStargazers: 63303
-npmWeeklyDownloads: 4676006
-contributors: 1250
+latestReleaseDate: 2026-11-18
+githubStargazers: 64332
+npmWeeklyDownloads: 12020872
+contributors: 1278
 httpArchiveSites: 49450
 dependentRepos: 18705
 dependentPackages: 915
@@ -53,98 +53,98 @@ social:
   youtube: https://www.youtube.com/@astrodotbuild
 wikidata: Q114769542
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 sources:
   - field: urls
     url: https://github.com/withastro/astro
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://github.com/withastro/astro
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://docs.astro.build/en/install-and-setup/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: firstRelease
     url: https://registry.npmjs.org/astro
     checkedAt: 2026-10-18
   - field: maintainer
     url: https://astro.build/blog/joining-cloudflare/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainerType
     url: https://astro.build/blog/joining-cloudflare/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: parent
     url: https://astro.build/blog/joining-cloudflare/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q114769542
     checkedAt: 2026-10-18
   - field: category
     url: https://astro.build/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: basedOn
     url: https://registry.npmjs.org/astro/latest
     checkedAt: 2026-10-18
   - field: language
     url: https://github.com/withastro/astro
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtime
     url: https://docs.astro.build/en/install-and-setup/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtimeMin
     url: https://registry.npmjs.org/astro/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtimeMin
     url: https://docs.astro.build/en/install-and-setup/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contentStore
     url: https://docs.astro.build/en/guides/content-collections/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: templating
     url: https://docs.astro.build/en/guides/framework-components/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: i18n
     url: https://docs.astro.build/en/guides/internationalization/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: renderingModes
     url: https://docs.astro.build/en/guides/on-demand-rendering/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: installMethod
     url: https://docs.astro.build/en/install-and-setup/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://github.com/withastro/astro/blob/main/LICENSE
     checkedAt: 2026-10-18
   - field: license
     url: https://registry.npmjs.org/astro/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: licenseModel
     url: https://astro.build/blog/joining-cloudflare/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: currentMajor
     url: https://registry.npmjs.org/astro/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: latestReleaseDate
     url: https://registry.npmjs.org/astro
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: githubStargazers
     url: https://github.com/withastro/astro
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contributors
     url: https://api.github.com/repos/withastro/astro/contributors?anon=true
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/astro
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://astro.build/integrations/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runsAs
     url: https://docs.astro.build/en/guides/deploy/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-30
   - field: runsAs
     url: https://docs.astro.build/en/guides/integrations-guide/node/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-30
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
