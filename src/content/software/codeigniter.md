@@ -33,9 +33,9 @@ installMethod: composer create-project codeigniter4/appstarter, manual download
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2026-10-09
-githubStargazers: 5988
-packagistDownloads: 4729461
+latestReleaseDate: 2026-11-01
+githubStargazers: 6022
+packagistDownloads: 5397490
 packagistMonthlyDownloads: 319920
 httpArchiveSites: 44417
 dependentRepos: 2160
@@ -45,80 +45,80 @@ social:
   forum: https://forum.codeigniter.com
 wikidata: Q339829
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 sources:
   - field: name
     url: https://codeigniter.com
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://github.com/codeigniter4/CodeIgniter4
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://github.com/codeigniter4/CodeIgniter4
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://codeigniter.com/user_guide/intro/requirements.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainer
     url: https://codeigniter.com/user_guide/intro/credits.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainerType
     url: https://codeigniter.com/user_guide/intro/credits.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q339829
     checkedAt: 2026-10-18
   - field: category
     url: https://codeigniter.com
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: language
     url: https://github.com/codeigniter4/CodeIgniter4
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtime
     url: https://codeigniter.com/user_guide/intro/requirements.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtimeMin
     url: https://repo.packagist.org/p2/codeigniter4/framework.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtimeMin
     url: https://codeigniter.com/user_guide/intro/requirements.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: databases
     url: https://codeigniter.com/user_guide/intro/requirements.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: templating
     url: https://codeigniter.com/user_guide/outgoing/view_parser.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: i18n
     url: https://codeigniter.com/user_guide/outgoing/localization.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: renderingModes
     url: https://codeigniter.com
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: installMethod
     url: https://codeigniter.com/user_guide/installation/installing_composer.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://github.com/codeigniter4/CodeIgniter4
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: licenseModel
     url: https://github.com/codeigniter4/CodeIgniter4
     checkedAt: 2026-10-18
   - field: currentMajor
     url: https://github.com/codeigniter4/CodeIgniter4/releases
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: latestReleaseDate
     url: https://github.com/codeigniter4/CodeIgniter4/releases
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: githubStargazers
     url: https://github.com/codeigniter4/CodeIgniter4
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: packagistDownloads
     url: https://packagist.org/packages/codeigniter4/framework.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runsAs
     url: https://codeigniter.com/user_guide/installation/installing_composer.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-30
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

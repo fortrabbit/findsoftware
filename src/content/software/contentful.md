@@ -19,14 +19,14 @@ licenseModel: saas
 license: MIT
 currentMajor: "11"
 latestReleaseDate: 2026-09-09
-githubStargazers: 1296
-npmWeeklyDownloads: 565968
+githubStargazers: 1292
+npmWeeklyDownloads: 1342388
 httpArchiveSites: 9340
 dependentRepos: 15184
 dependentPackages: 350
 wikidata: Q18348837
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 sources:
   - field: name
     url: https://api.github.com/orgs/contentful
@@ -36,49 +36,49 @@ sources:
     checkedAt: 2026-10-18
   - field: urls
     url: https://api.github.com/repos/contentful/contentful.js
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainer
     url: https://api.github.com/orgs/contentful
     checkedAt: 2026-10-18
   - field: maintainerType
     url: https://github.com/contentful/contentful.js
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q18348837
     checkedAt: 2026-10-18
   - field: category
     url: https://github.com/contentful/contentful.js
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: headlessApi
     url: https://github.com/contentful/contentful.js
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: headlessApi
     url: https://github.com/contentful/template-blog-webapp-nextjs
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: adminUi
     url: https://github.com/contentful/contentful.js
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: licenseModel
     url: https://github.com/contentful/contentful.js
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://api.github.com/repos/contentful/contentful.js
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: language
     url: https://api.github.com/repos/contentful/contentful.js
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: currentMajor
     url: https://api.github.com/repos/contentful/contentful.js/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: latestReleaseDate
     url: https://api.github.com/repos/contentful/contentful.js/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: githubStargazers
     url: https://api.github.com/repos/contentful/contentful.js
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/contentful
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

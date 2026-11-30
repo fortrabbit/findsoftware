@@ -34,9 +34,9 @@ installMethod: composer create-project cakephp/app, docker, ddev
 licenseModel: open-source
 license: MIT
 currentMajor: "5"
-latestReleaseDate: 2026-10-03
-githubStargazers: 8788
-packagistDownloads: 21137025
+latestReleaseDate: 2026-11-22
+githubStargazers: 8797
+packagistDownloads: 22049078
 packagistMonthlyDownloads: 526075
 httpArchiveSites: 8049
 dependentRepos: 5525
@@ -48,29 +48,29 @@ social:
   forum: https://discourse.cakephp.org
 wikidata: Q647055
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 sources:
   - field: name
     url: https://cakephp.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://github.com/cakephp/cakephp
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://github.com/cakephp/cakephp
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://github.com/cakephp/app
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://book.cakephp.org/5.x/installation.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainer
     url: https://cakephp.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainerType
     url: https://cakefoundation.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q647055
     checkedAt: 2026-10-18
@@ -79,55 +79,55 @@ sources:
     checkedAt: 2026-10-18
   - field: language
     url: https://github.com/cakephp/cakephp
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtime
     url: https://book.cakephp.org/5.x/installation.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtimeMin
     url: https://repo.packagist.org/p2/cakephp/cakephp.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtimeMin
     url: https://book.cakephp.org/5.x/installation.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: databases
     url: https://book.cakephp.org/5.x/installation.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: templating
     url: https://book.cakephp.org/5.x/views.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: i18n
     url: https://book.cakephp.org/5.x/core-libraries/internationalization-and-localization.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: renderingModes
     url: https://book.cakephp.org/5.x/views.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: installMethod
     url: https://book.cakephp.org/5.x/installation.html
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://github.com/cakephp/cakephp
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: licenseModel
     url: https://github.com/cakephp/cakephp
     checkedAt: 2026-10-18
   - field: currentMajor
     url: https://github.com/cakephp/cakephp/releases
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: latestReleaseDate
     url: https://github.com/cakephp/cakephp/releases
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: githubStargazers
     url: https://github.com/cakephp/cakephp
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: packagistDownloads
     url: https://packagist.org/packages/cakephp/cakephp.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://plugins.cakephp.org
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runsAs
     url: https://book.cakephp.org/5.x/installation.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-30
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

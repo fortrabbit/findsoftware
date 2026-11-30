@@ -42,7 +42,7 @@ licenseModel: open-source
 license: MIT
 currentMajor: "2"
 latestReleaseDate: 2026-07-06
-githubStargazers: 1372
+githubStargazers: 1382
 contributors: 95
 pluginCount: 31
 dependentRepos: 200
@@ -52,7 +52,7 @@ social:
   discord: https://discord.gg/4E6hktQGz4
   forum: https://www.rubyforum.org/tag/bridgetown
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-11-30
 sources:
   - field: urls
     url: https://rubygems.org/api/v1/gems/bridgetown.json
@@ -62,82 +62,82 @@ sources:
     checkedAt: 2026-10-18
   - field: urls
     url: https://www.bridgetownrb.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: firstRelease
     url: https://rubygems.org/api/v1/versions/bridgetown.json
     checkedAt: 2026-10-18
   - field: maintainer
     url: https://github.com/bridgetownrb/bridgetown
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: maintainerType
     url: https://github.com/bridgetownrb/bridgetown
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: category
     url: https://github.com/bridgetownrb/bridgetown
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: basedOn
     url: https://www.bridgetownrb.com/
-    checkedAt: 2026-10-24
+    checkedAt: 2026-11-30
   - field: language
     url: https://github.com/bridgetownrb/bridgetown
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtime
     url: https://www.bridgetownrb.com/docs/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runtimeMin
     url: https://rubygems.org/api/v1/versions/bridgetown.json
     checkedAt: 2026-10-18
   - field: runtimeMin
     url: https://www.bridgetownrb.com/docs/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contentStore
     url: https://github.com/bridgetownrb/bridgetown
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: databases
     url: https://www.bridgetownrb.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: templating
     url: https://www.bridgetownrb.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: i18n
     url: https://www.bridgetownrb.com/docs/internationalization
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: renderingModes
     url: https://www.bridgetownrb.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: installMethod
     url: https://www.bridgetownrb.com/docs
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://github.com/bridgetownrb/bridgetown
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: license
     url: https://rubygems.org/api/v1/gems/bridgetown.json
     checkedAt: 2026-10-18
   - field: licenseModel
     url: https://www.bridgetownrb.com/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: currentMajor
     url: https://rubygems.org/api/v1/gems/bridgetown.json
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: latestReleaseDate
     url: https://github.com/bridgetownrb/bridgetown/releases/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: githubStargazers
     url: https://github.com/bridgetownrb/bridgetown
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: contributors
     url: https://api.github.com/repos/bridgetownrb/bridgetown/contributors?anon=true
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: urls
     url: https://www.bridgetownrb.com/plugins
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: pluginCount
     url: https://www.bridgetownrb.com/plugins
-    checkedAt: 2026-10-18
+    checkedAt: 2026-11-30
   - field: runsAs
     url: https://www.bridgetownrb.com/docs/deployment
-    checkedAt: 2026-10-19
+    checkedAt: 2026-11-30
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/rubygems.org/packages/bridgetown
     checkedAt: 2026-10-25
