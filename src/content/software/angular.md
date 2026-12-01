@@ -31,10 +31,10 @@ installMethod: npm install -g @angular/cli && ng new <project-name>
 licenseModel: open-source
 license: MIT
 currentMajor: "22"
-latestReleaseDate: 2026-10-14
-githubStargazers: 101090
-npmWeeklyDownloads: 3429637
-contributors: 2693
+latestReleaseDate: 2026-11-25
+githubStargazers: 101640
+npmWeeklyDownloads: 8142923
+contributors: 2716
 httpArchiveSites: 118500
 dependentRepos: 768558
 dependentPackages: 26429
@@ -45,80 +45,80 @@ social:
   youtube: https://www.youtube.com/angular
 wikidata: Q28925578
 addedAt: 2026-10-18
-checkedAt: 2026-10-18
+checkedAt: 2026-12-01
 sources:
   - field: urls
     url: https://github.com/angular/angular
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: urls
     url: https://angular.dev/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: urls
     url: https://angular.dev/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: firstRelease
     url: https://registry.npmjs.org/@angular/core
     checkedAt: 2026-10-18
   - field: maintainer
     url: https://angular.dev/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-01
   - field: maintainerType
     url: https://angular.dev/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q28925578
     checkedAt: 2026-10-18
   - field: category
     url: https://angular.dev/
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: language
     url: https://github.com/angular/angular
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: runtime
     url: https://angular.dev/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: runtimeMin
     url: https://registry.npmjs.org/@angular/core/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: runtimeMin
     url: https://angular.dev/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: templating
     url: https://angular.dev/guide/templates
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: i18n
     url: https://angular.dev/guide/i18n
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: renderingModes
     url: https://angular.dev/guide/ssr
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: installMethod
     url: https://angular.dev/installation
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: license
     url: https://github.com/angular/angular
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: licenseModel
     url: https://github.com/angular/angular
     checkedAt: 2026-10-18
   - field: currentMajor
     url: https://registry.npmjs.org/@angular/core/latest
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: latestReleaseDate
-    url: https://github.com/angular/angular/releases/tag/v22.2.3
-    checkedAt: 2026-10-18
+    url: https://github.com/angular/angular/releases/tag/v22.3.1
+    checkedAt: 2026-12-01
   - field: githubStargazers
     url: https://github.com/angular/angular
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: contributors
     url: https://api.github.com/repos/angular/angular/contributors?anon=true
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@angular/core
-    checkedAt: 2026-10-18
+    checkedAt: 2026-12-01
   - field: runsAs
     url: https://angular.dev/guide/ssr
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

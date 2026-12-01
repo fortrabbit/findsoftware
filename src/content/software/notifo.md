@@ -8,7 +8,7 @@ urls:
 category:
   - email
 description: Self-hostable multi-channel notification service that delivers events from an application's API to users by email, SMS, push, messaging and web.
-status: active
+status: stub
 maintainer: Qaisar Ahmad & Sebastian Stehle
 maintainerType: individual
 firstRelease: 2022
