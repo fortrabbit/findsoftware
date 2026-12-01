@@ -29,77 +29,77 @@ installMethod: npx @vendure/create
 licenseModel: open-source
 license: GPL-3.0, GPL-3.0-or-later
 currentMajor: "3"
-latestReleaseDate: 2026-10-12
-githubStargazers: 8526
-npmWeeklyDownloads: 20006
+latestReleaseDate: 2026-11-12
+githubStargazers: 8628
+npmWeeklyDownloads: 47441
 dependentRepos: 72
 dependentPackages: 160
 social:
   x: https://x.com/vendure_io
   discord: https://www.vendure.io/discord
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-01
 sources:
   - field: name
     url: https://www.vendure.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://www.vendure.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://github.com/vendurehq/vendure
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://docs.vendure.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: license
     url: https://github.com/vendurehq/vendure/blob/v3.8.0/LICENSE.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: license
     url: https://registry.npmjs.org/@vendure/core/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: licenseModel
     url: https://github.com/vendurehq/vendure/blob/v3.8.0/LICENSE.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: description
     url: https://docs.vendure.io/llms.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: language
     url: https://github.com/vendurehq/vendure
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runtime
     url: https://github.com/vendurehq/vendure/blob/v3.8.0/package.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runtimeMin
     url: https://docs.vendure.io/current/core/getting-started/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: databases
     url: https://docs.vendure.io/current/core/getting-started/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: headlessApi
     url: https://www.vendure.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: installMethod
     url: https://docs.vendure.io/current/core/getting-started/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://www.vendure.io/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@vendure/core
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: githubStargazers
     url: https://github.com/vendurehq/vendure
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: currentMajor
     url: https://github.com/vendurehq/vendure/releases/tag/v3.8.0
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: latestReleaseDate
-    url: https://github.com/vendurehq/vendure/releases/tag/v3.8.0
-    checkedAt: 2026-10-19
+    url: https://github.com/vendurehq/vendure/releases/tag/v3.8.2
+    checkedAt: 2026-12-01
   - field: runsAs
     url: https://docs.vendure.io/current/core/deployment/server-resource-requirements
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40vendure%2Fcore
     checkedAt: 2026-10-25

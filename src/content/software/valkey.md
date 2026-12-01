@@ -23,64 +23,64 @@ installMethod: docker-image, binary-artifacts, package-managers, build-from-sour
 licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "9"
-latestReleaseDate: 2026-09-01
-githubStargazers: 27461
+latestReleaseDate: 2026-11-26
+githubStargazers: 27941
 social:
   x: https://x.com/valkey_io
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-01
 sources:
   - field: name
     url: https://valkey.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://github.com/valkey-io/valkey
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://github.com/valkey-io/valkey
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://valkey.io/topics/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainer
     url: https://github.com/valkey-io/valkey/blob/unstable/README.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainerType
     url: https://valkey.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: parent
     url: https://github.com/valkey-io/valkey/blob/unstable/README.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: category
     url: https://valkey.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: language
     url: https://github.com/valkey-io/valkey
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runtime
     url: https://valkey.io/download/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: currentMajor
     url: https://github.com/valkey-io/valkey/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: latestReleaseDate
     url: https://github.com/valkey-io/valkey/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: license
     url: https://github.com/valkey-io/valkey
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: licenseModel
     url: https://valkey.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: installMethod
     url: https://valkey.io/download/
     checkedAt: 2026-10-19
   - field: githubStargazers
     url: https://api.github.com/repos/valkey-io/valkey
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runsAs
     url: https://github.com/valkey-io/valkey/blob/unstable/README.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
 ai: authored
 contentStore: null
 databases: null
