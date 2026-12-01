@@ -27,47 +27,47 @@ latestReleaseDate: 2026-09-16
 social:
   mastodon: https://fosstodon.org/@vinyl_cache
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-01
 sources:
   - field: name
     url: https://vinyl-cache.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://vinyl-cache.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://code.vinyl-cache.org/api/v1/repos/vinyl-cache/vinyl-cache
     checkedAt: 2026-10-19
   - field: urls
     url: https://vinyl-cache.org/docs/9.1/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: category
     url: https://vinyl-cache.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: language
     url: https://code.vinyl-cache.org/api/v1/repos/vinyl-cache/vinyl-cache
     checkedAt: 2026-10-19
   - field: runtime
     url: https://vinyl-cache.org/docs/9.1/installation/install_source.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainer
     url: https://vinyl-cache.org/organization/bylaws/bylaws_1.00.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainerType
     url: https://vinyl-cache.org/organization/bylaws/bylaws_1.00.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: hqCountry
     url: https://vinyl-cache.org/organization/bylaws/bylaws_1.00.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: license
     url: https://code.vinyl-cache.org/vinyl-cache/vinyl-cache/raw/branch/main/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: licenseModel
     url: https://code.vinyl-cache.org/vinyl-cache/vinyl-cache/raw/branch/main/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: installMethod
     url: https://vinyl-cache.org/docs/9.1/installation/install.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: currentMajor
     url: https://code.vinyl-cache.org/api/v1/repos/vinyl-cache/vinyl-cache/releases
     checkedAt: 2026-10-19
@@ -76,7 +76,7 @@ sources:
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://vinyl-cache.org/docs/9.1/tutorial/putting_vinyl_on_port_80.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
 ai: authored
 contentStore: null
 databases: null

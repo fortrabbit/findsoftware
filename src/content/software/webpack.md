@@ -21,9 +21,9 @@ installMethod: npm
 licenseModel: open-source
 license: MIT
 currentMajor: "5"
-latestReleaseDate: 2026-10-15
-githubStargazers: 65980
-npmWeeklyDownloads: 31879524
+latestReleaseDate: 2026-11-19
+githubStargazers: 66022
+npmWeeklyDownloads: 69915550
 httpArchiveSites: 703581
 dependentRepos: 3177
 dependentPackages: 216244
@@ -35,7 +35,7 @@ sources:
     checkedAt: 2026-12-01
   - field: urls
     url: https://github.com/webpack/webpack
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://webpack.js.org/guides/getting-started/
     checkedAt: 2026-12-01
@@ -44,7 +44,7 @@ sources:
     checkedAt: 2026-12-01
   - field: language
     url: https://github.com/webpack/webpack
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runtime
     url: https://webpack.js.org/guides/getting-started/
     checkedAt: 2026-12-01
@@ -53,7 +53,7 @@ sources:
     checkedAt: 2026-12-01
   - field: license
     url: https://github.com/webpack/webpack
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: installMethod
     url: https://webpack.js.org/guides/getting-started/
     checkedAt: 2026-12-01
@@ -65,16 +65,16 @@ sources:
     checkedAt: 2026-12-01
   - field: currentMajor
     url: https://registry.npmjs.org/webpack/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: latestReleaseDate
     url: https://github.com/webpack/webpack
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: githubStargazers
     url: https://github.com/webpack/webpack
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/webpack
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runsAs
     url: https://webpack.js.org/guides/getting-started/
     checkedAt: 2026-12-01

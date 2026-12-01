@@ -22,66 +22,66 @@ installMethod: npm create
 licenseModel: open-source
 license: MIT
 currentMajor: "8"
-latestReleaseDate: 2026-10-08
-githubStargazers: 83396
-npmWeeklyDownloads: 118790515
+latestReleaseDate: 2026-11-26
+githubStargazers: 84238
+npmWeeklyDownloads: 268461666
 httpArchiveSites: 108197
 dependentRepos: 363358
 dependentPackages: 31388
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-01
 sources:
   - field: urls
     url: https://vite.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://github.com/vitejs/vite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://vite.dev/guide/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: category
     url: https://vite.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: language
     url: https://github.com/vitejs/vite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runtime
     url: https://vite.dev/guide/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runtimeMin
     url: https://vite.dev/guide/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: license
     url: https://github.com/vitejs/vite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: licenseModel
     url: https://vite.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: installMethod
     url: https://vite.dev/guide/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainer
     url: https://vite.dev/guide/build
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainerType
     url: https://vite.dev/guide/build
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: currentMajor
     url: https://registry.npmjs.org/vite/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: latestReleaseDate
     url: https://registry.npmjs.org/vite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: githubStargazers
     url: https://github.com/vitejs/vite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/vite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runsAs
     url: https://vite.dev/guide/static-deploy.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
