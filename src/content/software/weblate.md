@@ -27,76 +27,76 @@ runsAs:
 installMethod: docker, pip
 licenseModel: open-source
 license: GPL-3.0
-latestReleaseDate: 2026-10-09
-githubStargazers: 6113
-contributors: 2276
+latestReleaseDate: 2026-11-12
+githubStargazers: 6194
+contributors: 2353
 ecosystemsMonthlyDownloads: 26683
 dependentRepos: 2
 social:
   x: https://x.com/WeblateOrg
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-01
 sources:
   - field: urls
     url: https://weblate.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://api.github.com/repos/WeblateOrg/weblate
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://docs.weblate.org/en/latest/admin/install.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainer
     url: https://weblate.org/en/about/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainerType
     url: https://weblate.org/en/about/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: hqCountry
     url: https://weblate.org/en/about/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: category
     url: https://weblate.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: language
     url: https://api.github.com/repos/WeblateOrg/weblate
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runtime
     url: https://pypi.org/pypi/weblate/json
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://docs.weblate.org/en/latest/admin/install.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runtimeMin
     url: https://pypi.org/pypi/weblate/json
     checkedAt: 2026-10-19
   - field: contentStore
     url: https://docs.weblate.org/en/latest/admin/install.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: databases
     url: https://docs.weblate.org/en/latest/admin/install.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: installMethod
     url: https://docs.weblate.org/en/latest/admin/install.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runsAs
     url: https://docs.weblate.org/en/latest/admin/install.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: license
     url: https://api.github.com/repos/WeblateOrg/weblate
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: licenseModel
     url: https://weblate.org/en/about/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: latestReleaseDate
     url: https://api.github.com/repos/WeblateOrg/weblate/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: githubStargazers
     url: https://api.github.com/repos/WeblateOrg/weblate
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: contributors
     url: https://api.github.com/repos/WeblateOrg/weblate/contributors?anon=true
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/pypi.org/packages/weblate
     checkedAt: 2026-10-25

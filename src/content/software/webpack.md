@@ -28,41 +28,41 @@ httpArchiveSites: 703581
 dependentRepos: 3177
 dependentPackages: 216244
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-01
 sources:
   - field: urls
     url: https://webpack.js.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://github.com/webpack/webpack
     checkedAt: 2026-10-19
   - field: urls
     url: https://webpack.js.org/guides/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: category
     url: https://webpack.js.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: language
     url: https://github.com/webpack/webpack
     checkedAt: 2026-10-19
   - field: runtime
     url: https://webpack.js.org/guides/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runtimeMin
     url: https://webpack.js.org/guides/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: license
     url: https://github.com/webpack/webpack
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://webpack.js.org/guides/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainer
     url: https://webpack.js.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainerType
     url: https://webpack.js.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: currentMajor
     url: https://registry.npmjs.org/webpack/latest
     checkedAt: 2026-10-19
@@ -77,7 +77,7 @@ sources:
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://webpack.js.org/guides/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

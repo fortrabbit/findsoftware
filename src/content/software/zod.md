@@ -21,55 +21,55 @@ licenseModel: open-source
 license: MIT
 currentMajor: "4"
 latestReleaseDate: 2026-10-12
-githubStargazers: 44154
-npmWeeklyDownloads: 213499904
+githubStargazers: 44530
+npmWeeklyDownloads: 433687030
 dependentRepos: 122785
 dependentPackages: 6111
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-01
 sources:
   - field: urls
     url: https://github.com/colinhacks/zod
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://github.com/colinhacks/zod
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: urls
     url: https://zod.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainer
     url: https://zod.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: maintainerType
     url: https://zod.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: category
     url: https://zod.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: language
     url: https://github.com/colinhacks/zod
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: runtime
     url: https://zod.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: license
     url: https://github.com/colinhacks/zod
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: currentMajor
     url: https://registry.npmjs.org/zod/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: latestReleaseDate
     url: https://github.com/colinhacks/zod/releases/tag/v4.6.7
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: installMethod
     url: https://zod.dev/v4
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: githubStargazers
     url: https://api.github.com/repos/colinhacks/zod
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/zod
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-01
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/zod
     checkedAt: 2026-10-25
