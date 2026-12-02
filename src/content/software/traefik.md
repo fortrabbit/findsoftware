@@ -24,38 +24,38 @@ installMethod: docker-image, kubernetes-helm-chart
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2026-10-15
-githubStargazers: 65276
+latestReleaseDate: 2026-11-23
+githubStargazers: 65886
 social:
   x: https://twitter.com/traefik
   forum: https://community.traefik.io/
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-02
 sources:
   - field: name
     url: https://traefik.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://github.com/traefik/traefik
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://github.com/traefik/traefik
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://doc.traefik.io/traefik/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: maintainer
     url: https://traefik.io/legal/end-user-license-agreement
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-02
   - field: maintainerType
     url: https://traefik.io/company/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: category
     url: https://traefik.io/pricing/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: language
     url: https://github.com/traefik/traefik
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runtime
     url: https://github.com/traefik/traefik
     checkedAt: 2026-10-19
@@ -64,28 +64,28 @@ sources:
     checkedAt: 2026-10-19
   - field: latestReleaseDate
     url: https://github.com/traefik/traefik/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: license
     url: https://github.com/traefik/traefik
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: licenseModel
     url: https://github.com/traefik/traefik
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://doc.traefik.io/traefik/getting-started/docker/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://traefik.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://traefik.io/pricing/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: githubStargazers
     url: https://api.github.com/repos/traefik/traefik
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runsAs
     url: https://doc.traefik.io/traefik/getting-started/docker/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
 ai: authored
 contentStore: null
 databases: null

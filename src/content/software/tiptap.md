@@ -24,9 +24,9 @@ installMethod: npm
 licenseModel: open-core
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2026-10-13
-githubStargazers: 38775
-npmWeeklyDownloads: 13818734
+latestReleaseDate: 2026-11-27
+githubStargazers: 39187
+npmWeeklyDownloads: 36025616
 contributors: 545
 dependentRepos: 2259
 dependentPackages: 634
@@ -36,68 +36,68 @@ social:
   discord: https://tiptap.dev/discord
   youtube: https://www.youtube.com/@tiptap-editor
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-02
 sources:
   - field: urls
     url: https://tiptap.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://github.com/ueberdosis/tiptap
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://tiptap.dev/docs/editor/getting-started/overview
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: firstRelease
     url: https://registry.npmjs.org/@tiptap/core
     checkedAt: 2026-10-19
   - field: maintainer
     url: https://tiptap.dev/legal-notice
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: maintainerType
     url: https://tiptap.dev/legal-notice
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: hqCountry
     url: https://tiptap.dev/legal-notice
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: basedOn
     url: https://tiptap.dev/docs/editor/getting-started/overview
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: category
     url: https://tiptap.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: language
     url: https://github.com/ueberdosis/tiptap
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: installMethod
     url: https://tiptap.dev/docs/editor/getting-started/install/react
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runsAs
     url: https://tiptap.dev/docs/editor/getting-started/install/react
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: license
     url: https://github.com/ueberdosis/tiptap/blob/main/LICENSE.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: licenseModel
     url: https://tiptap.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://tiptap.dev/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: currentMajor
     url: https://registry.npmjs.org/@tiptap/core/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: latestReleaseDate
-    url: https://github.com/ueberdosis/tiptap/releases/tag/v3.32.0
-    checkedAt: 2026-10-19
+    url: https://github.com/ueberdosis/tiptap/releases/tag/v3.35.1
+    checkedAt: 2026-12-02
   - field: githubStargazers
     url: https://github.com/ueberdosis/tiptap
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: contributors
     url: https://github.com/ueberdosis/tiptap
     checkedAt: 2026-10-19
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@tiptap/core
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40tiptap%2Fcore
     checkedAt: 2026-10-25

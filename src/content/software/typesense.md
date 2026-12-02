@@ -23,58 +23,58 @@ licenseModel: open-source
 license: GPL-3.0
 currentMajor: "30"
 latestReleaseDate: 2026-04-19
-githubStargazers: 27003
+githubStargazers: 27197
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-02
 sources:
   - field: urls
     url: https://typesense.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://github.com/typesense/typesense
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://typesense.org/docs/guide/install-typesense.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: maintainer
     url: https://typesense.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: maintainerType
     url: https://typesense.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: license
     url: https://raw.githubusercontent.com/typesense/typesense/v31/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: license
     url: https://github.com/typesense/typesense
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: licenseModel
     url: https://github.com/typesense/typesense
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/typesense/typesense
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: category
     url: https://typesense.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runtime
     url: https://typesense.org/docs/guide/install-typesense.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: installMethod
     url: https://typesense.org/docs/guide/install-typesense.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: currentMajor
     url: https://api.github.com/repos/typesense/typesense/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: latestReleaseDate
     url: https://api.github.com/repos/typesense/typesense/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: githubStargazers
     url: https://github.com/typesense/typesense
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runsAs
     url: https://typesense.org/docs/guide/install-typesense.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
 ai: authored
 contentStore: null
 databases: null

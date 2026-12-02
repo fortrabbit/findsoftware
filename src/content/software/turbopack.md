@@ -17,21 +17,21 @@ runsAs:
 licenseModel: open-source
 license: MIT
 currentMajor: "16"
-latestReleaseDate: 2026-10-15
-githubStargazers: 143086
-npmWeeklyDownloads: 40841184
+latestReleaseDate: 2026-11-09
+githubStargazers: 143905
+npmWeeklyDownloads: 81903486
 httpArchiveSites: 148112
 dependentRepos: 345645
 dependentPackages: 8463
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-02
 sources:
   - field: urls
     url: https://nextjs.org/docs/app/api-reference/turbopack
     checkedAt: 2026-10-19
   - field: urls
     url: https://github.com/vercel/next.js
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://nextjs.org/docs/app/api-reference/turbopack
     checkedAt: 2026-10-19
@@ -46,22 +46,22 @@ sources:
     checkedAt: 2026-10-19
   - field: license
     url: https://github.com/vercel/next.js
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: currentMajor
     url: https://endoflife.date/api/nextjs.json
     checkedAt: 2026-10-19
   - field: latestReleaseDate
     url: https://github.com/vercel/next.js
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: githubStargazers
     url: https://github.com/vercel/next.js
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/next
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runsAs
     url: https://nextjs.org/docs/app/api-reference/turbopack
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

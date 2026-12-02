@@ -15,50 +15,50 @@ installMethod: npm install
 licenseModel: open-source
 license: MIT
 currentMajor: "5"
-latestReleaseDate: 2026-10-17
-githubStargazers: 50456
-npmWeeklyDownloads: 40627116
+latestReleaseDate: 2026-11-23
+githubStargazers: 50762
+npmWeeklyDownloads: 84027322
 dependentRepos: 21873
 dependentPackages: 1082
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-02
 sources:
   - field: urls
     url: https://github.com/TanStack/query
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://github.com/TanStack/query
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://tanstack.com/query/latest/docs/framework/react/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: maintainer
     url: https://raw.githubusercontent.com/TanStack/query/main/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-02
   - field: category
     url: https://tanstack.com/query
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: language
     url: https://github.com/TanStack/query
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: license
     url: https://github.com/TanStack/query
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: currentMajor
     url: https://registry.npmjs.org/@tanstack/react-query/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: latestReleaseDate
     url: https://registry.npmjs.org/@tanstack/react-query/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: installMethod
     url: https://tanstack.com/query/latest/docs/framework/react/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: githubStargazers
     url: https://api.github.com/repos/TanStack/query
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@tanstack/react-query
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40tanstack%2Freact-query
     checkedAt: 2026-10-25
