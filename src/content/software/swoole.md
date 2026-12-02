@@ -23,65 +23,65 @@ installMethod: pecl-package
 licenseModel: open-source
 license: Apache-2.0, Apache2.0
 currentMajor: "6"
-latestReleaseDate: 2026-09-22
-githubStargazers: 18926
+latestReleaseDate: 2026-11-25
+githubStargazers: 18937
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-02
 sources:
   - field: name
     url: https://www.swoole.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://github.com/swoole/swoole-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://github.com/swoole/swoole-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://wiki.swoole.com/
     checkedAt: 2026-10-19
   - field: maintainer
     url: https://pecl.php.net/package/swoole
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: maintainerType
     url: https://pecl.php.net/package/swoole
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: category
     url: https://pecl.php.net/package/swoole
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: language
     url: https://github.com/swoole/swoole-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runtime
     url: https://pecl.php.net/package/swoole
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runtimeMin
     url: https://pecl.php.net/package/swoole
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: currentMajor
     url: https://github.com/swoole/swoole-src/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: latestReleaseDate
     url: https://github.com/swoole/swoole-src/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: license
     url: https://github.com/swoole/swoole-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: license
     url: https://pecl.php.net/package/swoole
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: licenseModel
     url: https://github.com/swoole/swoole-src
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://pecl.php.net/package/swoole
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: githubStargazers
     url: https://api.github.com/repos/swoole/swoole-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runsAs
     url: https://pecl.php.net/package/swoole
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
 ai: authored
 contentStore: null
 databases: null
