@@ -17,7 +17,7 @@ runtime:
   - node
 hosting:
   - node
-runtimeMin: node 18
+runtimeMin: node 20
 databases:
   - postgres
 runsAs:
@@ -26,70 +26,70 @@ installMethod: source, docker-compose, docker-image, kubernetes-helm
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2026-09-17
-githubStargazers: 39458
+latestReleaseDate: 2026-11-12
+githubStargazers: 40526
 contributors: 438
 httpArchiveSites: 25573
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-02
 sources:
   - field: urls
     url: https://umami.is
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://github.com/umami-software/umami
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://umami.is/docs
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: maintainer
     url: https://umami.is
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: maintainerType
     url: https://umami.is
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: language
     url: https://github.com/umami-software/umami
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runtime
     url: https://umami.is/docs/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: runtimeMin
     url: https://umami.is/docs/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: databases
     url: https://umami.is/docs/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: installMethod
     url: https://umami.is/docs/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: category
     url: https://umami.is
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: license
     url: https://github.com/umami-software/umami
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: licenseModel
     url: https://umami.is
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: urls
     url: https://umami.is/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: currentMajor
     url: https://github.com/umami-software/umami/releases/tag/v3.4.0
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: latestReleaseDate
-    url: https://github.com/umami-software/umami/releases/tag/v3.4.0
-    checkedAt: 2026-10-19
+    url: https://github.com/umami-software/umami/releases/tag/v3.5.0
+    checkedAt: 2026-12-02
   - field: githubStargazers
     url: https://github.com/umami-software/umami
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: contributors
     url: https://github.com/umami-software/umami
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://umami.is/docs/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-02
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
