@@ -25,34 +25,34 @@ installMethod: docker-compose, bash-install-script
 licenseModel: source-available
 license: FSL-1.1-Apache-2.0
 currentMajor: "26"
-latestReleaseDate: 2026-10-16
-githubStargazers: 45600
+latestReleaseDate: 2026-11-15
+githubStargazers: 45921
 contributors: 1101
 httpArchiveSites: 553330
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-03
 sources:
   - field: urls
     url: https://sentry.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://github.com/getsentry/sentry
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://develop.sentry.dev/self-hosted/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: maintainer
     url: https://sentry.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: maintainerType
     url: https://sentry.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: hqCountry
     url: https://sentry.io/about/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: language
     url: https://github.com/getsentry/sentry
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runtime
     url: https://github.com/getsentry/sentry/blob/26.10.0/pyproject.toml
     checkedAt: 2026-10-19
@@ -61,34 +61,34 @@ sources:
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://develop.sentry.dev/self-hosted/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: category
     url: https://sentry.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: license
     url: https://github.com/getsentry/sentry/blob/26.10.0/LICENSE.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: licenseModel
     url: https://github.com/getsentry/sentry/blob/26.10.0/LICENSE.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://sentry.io/pricing/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: currentMajor
     url: https://github.com/getsentry/sentry/releases/tag/26.10.0
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: latestReleaseDate
-    url: https://github.com/getsentry/sentry/releases/tag/26.10.0
-    checkedAt: 2026-10-19
+    url: https://github.com/getsentry/sentry/releases/tag/26.11.0
+    checkedAt: 2026-12-03
   - field: githubStargazers
     url: https://github.com/getsentry/sentry
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: contributors
     url: https://github.com/getsentry/sentry
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://develop.sentry.dev/self-hosted/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

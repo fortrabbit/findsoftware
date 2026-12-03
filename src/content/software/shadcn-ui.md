@@ -19,25 +19,25 @@ installMethod: cli
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2026-10-18
-githubStargazers: 125924
-npmWeeklyDownloads: 7302834
+latestReleaseDate: 2026-11-25
+githubStargazers: 129838
+npmWeeklyDownloads: 17111358
 contributors: 469
 httpArchiveSites: 115715
 social:
   x: https://twitter.com/shadcn
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-03
 sources:
   - field: urls
     url: https://ui.shadcn.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://github.com/shadcn-ui/ui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://ui.shadcn.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: maintainer
     url: https://github.com/shadcn-ui/ui/blob/main/LICENSE.md
     checkedAt: 2026-10-20
@@ -46,40 +46,40 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/shadcn-ui/ui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: category
     url: https://ui.shadcn.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: installMethod
     url: https://ui.shadcn.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runtime
     url: https://registry.npmjs.org/shadcn
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://registry.npmjs.org/shadcn
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: license
     url: https://github.com/shadcn-ui/ui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: licenseModel
     url: https://github.com/shadcn-ui/ui
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/shadcn
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: latestReleaseDate
     url: https://registry.npmjs.org/shadcn
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: githubStargazers
     url: https://github.com/shadcn-ui/ui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: contributors
     url: https://github.com/shadcn-ui/ui
     checkedAt: 2026-10-19
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/shadcn
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

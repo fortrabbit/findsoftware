@@ -28,33 +28,33 @@ installMethod: docker compose from saleor-platform
 licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "3"
-latestReleaseDate: 2026-10-16
-githubStargazers: 23454
+latestReleaseDate: 2026-12-02
+githubStargazers: 23629
 httpArchiveSites: 4
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-03
 sources:
   - field: name
     url: https://saleor.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://saleor.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://github.com/saleor/saleor
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://docs.saleor.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: license
     url: https://github.com/saleor/saleor/blob/3.23.42/pyproject.toml
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: licenseModel
     url: https://saleor.io/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: language
     url: https://github.com/saleor/saleor
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runtime
     url: https://github.com/saleor/saleor/blob/3.23.42/pyproject.toml
     checkedAt: 2026-10-19
@@ -69,25 +69,25 @@ sources:
     checkedAt: 2026-10-19
   - field: headlessApi
     url: https://docs.saleor.io/llms.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: installMethod
     url: https://docs.saleor.io/setup/docker-compose.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://saleor.io/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: githubStargazers
     url: https://github.com/saleor/saleor
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: currentMajor
     url: https://github.com/saleor/saleor/releases/tag/3.23.42
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: latestReleaseDate
-    url: https://github.com/saleor/saleor/releases/tag/3.23.42
-    checkedAt: 2026-10-19
+    url: https://github.com/saleor/saleor/releases/tag/3.23.51
+    checkedAt: 2026-12-03
   - field: runsAs
     url: https://docs.saleor.io/setup/docker-compose.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

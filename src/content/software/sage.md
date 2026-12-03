@@ -25,8 +25,8 @@ licenseModel: open-source
 license: MIT
 currentMajor: "11"
 latestReleaseDate: 2026-04-26
-githubStargazers: 13280
-packagistDownloads: 347235
+githubStargazers: 13289
+packagistDownloads: 349657
 contributors: 211
 packagistMonthlyDownloads: 1215
 dependentRepos: 6
@@ -34,68 +34,68 @@ dependentPackages: 3
 social:
   x: https://x.com/rootswp
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-03
 sources:
   - field: urls
     url: https://roots.io/sage/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://github.com/roots/sage
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://roots.io/sage/docs/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: maintainer
     url: https://github.com/roots/sage/blob/main/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-03
   - field: maintainerType
     url: https://roots.io/sage/docs/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: language
     url: https://github.com/roots/sage
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: category
     url: https://roots.io/sage/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: basedOn
     url: https://roots.io/sage/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: templating
     url: https://roots.io/sage/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runtime
     url: https://repo.packagist.org/p2/roots/sage.json
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://repo.packagist.org/p2/roots/sage.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: installMethod
     url: https://roots.io/sage/docs/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: license
     url: https://github.com/roots/sage
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: licenseModel
     url: https://github.com/roots/sage
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://repo.packagist.org/p2/roots/sage.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/roots/sage.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: githubStargazers
     url: https://github.com/roots/sage
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: contributors
     url: https://github.com/roots/sage
     checkedAt: 2026-10-19
   - field: packagistDownloads
     url: https://packagist.org/packages/roots/sage.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: packagistDownloads
     url: https://packagist.org/packages/roots/sage.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/roots%2Fsage
     checkedAt: 2026-10-25
