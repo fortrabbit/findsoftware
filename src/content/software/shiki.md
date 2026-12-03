@@ -24,29 +24,29 @@ installMethod: npm install -D shiki
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2026-10-01
-githubStargazers: 13875
-npmWeeklyDownloads: 16095079
+latestReleaseDate: 2026-11-02
+githubStargazers: 13961
+npmWeeklyDownloads: 40754247
 contributors: 284
 dependentRepos: 26594
 dependentPackages: 433
 social:
   bluesky: https://bsky.app/profile/shiki.style
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-03
 sources:
   - field: urls
     url: https://shiki.style/
     checkedAt: 2026-10-19
   - field: urls
     url: https://api.github.com/repos/shikijs/shiki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://shiki.style/guide/install
     checkedAt: 2026-10-19
   - field: maintainer
     url: https://shiki.style/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-03
   - field: maintainerType
     url: https://api.github.com/repos/shikijs/shiki
     checkedAt: 2026-10-19
@@ -55,13 +55,13 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://api.github.com/repos/shikijs/shiki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runtime
     url: https://shiki.style/
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://registry.npmjs.org/shiki/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: installMethod
     url: https://shiki.style/guide/install
     checkedAt: 2026-10-19
@@ -73,25 +73,25 @@ sources:
     checkedAt: 2026-10-19
   - field: license
     url: https://api.github.com/repos/shikijs/shiki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: licenseModel
     url: https://api.github.com/repos/shikijs/shiki
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/shiki/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: latestReleaseDate
     url: https://api.github.com/repos/shikijs/shiki/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: githubStargazers
     url: https://api.github.com/repos/shikijs/shiki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: contributors
     url: https://api.github.com/repos/shikijs/shiki/contributors
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/shiki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/shiki
     checkedAt: 2026-10-25

@@ -26,78 +26,78 @@ installMethod: composer require code16/sharp
 licenseModel: open-source
 license: MIT
 currentMajor: "10"
-latestReleaseDate: 2026-10-09
-githubStargazers: 800
-packagistDownloads: 68728
+latestReleaseDate: 2026-11-23
+githubStargazers: 801
+packagistDownloads: 72052
 packagistMonthlyDownloads: 1396
 dependentRepos: 11
 dependentPackages: 1
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-03
 sources:
   - field: name
     url: https://sharp.code16.fr/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://sharp.code16.fr/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://github.com/code16/sharp
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://sharp.code16.fr/docs/10.x/guide/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: license
     url: https://sharp.code16.fr/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: license
     url: https://github.com/code16/sharp
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: licenseModel
     url: https://sharp.code16.fr/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: maintainer
     url: https://sharp.code16.fr/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: maintainerType
     url: https://sharp.code16.fr/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: hqCountry
     url: https://sharp.code16.fr/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: firstRelease
     url: https://github.com/code16/sharp
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/code16/sharp
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runtime
     url: https://repo.packagist.org/p2/code16/sharp.json
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://sharp.code16.fr/docs/10.x/guide/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: basedOn
     url: https://sharp.code16.fr/docs/10.x/guide/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: installMethod
     url: https://sharp.code16.fr/docs/10.x/guide/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: adminUi
     url: https://sharp.code16.fr/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: packagistDownloads
     url: https://packagist.org/packages/code16/sharp
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: githubStargazers
     url: https://github.com/code16/sharp
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: currentMajor
     url: https://github.com/code16/sharp/releases/tag/v10.0.2
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: latestReleaseDate
-    url: https://github.com/code16/sharp/releases/tag/v10.0.2
-    checkedAt: 2026-10-19
+    url: https://github.com/code16/sharp/releases/tag/v10.2.2
+    checkedAt: 2026-12-03
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/code16%2Fsharp
     checkedAt: 2026-10-25

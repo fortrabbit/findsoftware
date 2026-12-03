@@ -22,36 +22,36 @@ installMethod: wordpress plugin directory, zip download
 licenseModel: open-source
 license: GPL-2.0+, GPL-2.0
 currentMajor: "3"
-latestReleaseDate: 2026-10-16
-githubStargazers: 293
+latestReleaseDate: 2026-12-02
+githubStargazers: 295
 wordpressActiveInstalls: 30000
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-03
 sources:
   - field: urls
     url: https://simplystatic.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://github.com/Simply-Static/simply-static
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://simplystatic.com/pricing/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: maintainer
     url: https://simplystatic.com/legal-disclosure/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-03
   - field: license
     url: https://github.com/Simply-Static/simply-static/blob/master/simply-static.php
     checkedAt: 2026-10-19
   - field: license
     url: https://github.com/Simply-Static/simply-static
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: language
     url: https://github.com/Simply-Static/simply-static
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: category
     url: https://simplystatic.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: basedOn
     url: https://github.com/Simply-Static/simply-static/blob/master/readme.txt
     checkedAt: 2026-10-19
@@ -63,16 +63,16 @@ sources:
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://wordpress.org/plugins/simply-static/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: currentMajor
     url: https://api.wordpress.org/plugins/info/1.0/simply-static.json
     checkedAt: 2026-10-19
   - field: latestReleaseDate
     url: https://api.github.com/repos/Simply-Static/simply-static/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: githubStargazers
     url: https://github.com/Simply-Static/simply-static
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: wordpressActiveInstalls
     url: https://api.wordpress.org/plugins/info/1.2/?action=plugin_information&request[slug]=simply-static
     checkedAt: 2026-10-25

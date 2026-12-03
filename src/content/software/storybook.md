@@ -12,28 +12,28 @@ status: active
 language: javascript
 runtime:
   - node
-runtimeMin: node 20
+runtimeMin: node 22
 runsAs:
   - static
 installMethod: npm create
 licenseModel: open-source
 license: MIT
-currentMajor: "10"
-latestReleaseDate: 2026-10-12
-githubStargazers: 91333
-npmWeeklyDownloads: 13560989
+currentMajor: "11"
+latestReleaseDate: 2026-12-02
+githubStargazers: 91860
+npmWeeklyDownloads: 36086174
 httpArchiveSites: 126
 dependentRepos: 12223
 dependentPackages: 9325
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-03
 sources:
   - field: urls
     url: https://storybook.js.org/
     checkedAt: 2026-10-19
   - field: urls
     url: https://github.com/storybookjs/storybook
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://storybook.js.org/docs/get-started/install
     checkedAt: 2026-10-19
@@ -42,7 +42,7 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/storybookjs/storybook
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runtime
     url: https://storybook.js.org/docs/get-started/install
     checkedAt: 2026-10-19
@@ -51,25 +51,25 @@ sources:
     checkedAt: 2026-10-19
   - field: license
     url: https://github.com/storybookjs/storybook
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: installMethod
     url: https://storybook.js.org/docs/get-started/install
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/storybook/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: latestReleaseDate
     url: https://github.com/storybookjs/storybook
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: githubStargazers
     url: https://github.com/storybookjs/storybook
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/storybook
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runsAs
     url: https://storybook.js.org/docs/sharing/publish-storybook
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
