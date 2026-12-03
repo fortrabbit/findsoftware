@@ -21,20 +21,20 @@ installMethod: npm
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2026-10-18
-githubStargazers: 26301
-npmWeeklyDownloads: 75471125
+latestReleaseDate: 2026-12-02
+githubStargazers: 26319
+npmWeeklyDownloads: 159793550
 dependentRepos: 1133301
 dependentPackages: 130345
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-03
 sources:
   - field: urls
     url: https://rollupjs.org/
     checkedAt: 2026-10-19
   - field: urls
     url: https://github.com/rollup/rollup
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://rollupjs.org/introduction/
     checkedAt: 2026-10-19
@@ -43,7 +43,7 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/rollup/rollup
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runtime
     url: https://registry.npmjs.org/rollup/latest
     checkedAt: 2026-10-19
@@ -55,7 +55,7 @@ sources:
     checkedAt: 2026-10-19
   - field: license
     url: https://registry.npmjs.org/rollup/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: installMethod
     url: https://rollupjs.org/introduction/
     checkedAt: 2026-10-19
@@ -64,19 +64,19 @@ sources:
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/rollup/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: latestReleaseDate
     url: https://github.com/rollup/rollup
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: githubStargazers
     url: https://github.com/rollup/rollup
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/rollup
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runsAs
     url: https://rollupjs.org/introduction/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/rollup
     checkedAt: 2026-10-25
