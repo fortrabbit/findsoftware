@@ -24,62 +24,62 @@ installMethod: docker-compose, linux-quick-start-script, manual-installation
 licenseModel: open-source
 license: Apache-2.0
 latestReleaseDate: 2026-10-16
-githubStargazers: 111760
+githubStargazers: 115796
 httpArchiveSites: 237
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-03
 sources:
   - field: name
     url: https://supabase.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://github.com/supabase/supabase
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://github.com/supabase/supabase
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://supabase.com/docs
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: maintainer
     url: https://supabase.com/terms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-03
   - field: maintainerType
     url: https://supabase.com/company
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: category
     url: https://supabase.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: language
     url: https://github.com/supabase/supabase
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: contentStore
     url: https://supabase.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: databases
     url: https://supabase.com/docs/guides/self-hosting/docker
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: latestReleaseDate
     url: https://github.com/supabase/supabase/tree/self-hosted/v0.8.3
     checkedAt: 2026-10-19
   - field: license
     url: https://github.com/supabase/supabase
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: licenseModel
     url: https://supabase.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: installMethod
     url: https://supabase.com/docs/guides/self-hosting/docker
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: urls
     url: https://supabase.com/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: githubStargazers
     url: https://api.github.com/repos/supabase/supabase
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: runsAs
     url: https://supabase.com/docs/guides/self-hosting
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-03
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
