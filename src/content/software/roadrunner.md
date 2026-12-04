@@ -22,62 +22,62 @@ installMethod: pre-built-binary-download, build-from-source-go
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2026-10-09
-githubStargazers: 8512
+latestReleaseDate: 2026-12-03
+githubStargazers: 8524
 httpArchiveSites: 3
 social:
   discord: https://discord.gg/spiralphp
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-04
 sources:
   - field: name
     url: https://roadrunner.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://roadrunner.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/roadrunner-server/roadrunner
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://docs.roadrunner.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: maintainer
     url: https://spiralscout.com/privacy-policy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-04
   - field: maintainerType
     url: https://roadrunner.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: category
     url: https://docs.roadrunner.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: language
     url: https://github.com/roadrunner-server/roadrunner
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtime
     url: https://docs.roadrunner.dev/docs/general/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: currentMajor
     url: https://github.com/roadrunner-server/roadrunner/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: latestReleaseDate
     url: https://github.com/roadrunner-server/roadrunner/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://github.com/roadrunner-server/roadrunner
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: licenseModel
     url: https://github.com/roadrunner-server/roadrunner
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://docs.roadrunner.dev/docs/general/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: githubStargazers
     url: https://api.github.com/repos/roadrunner-server/roadrunner
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runsAs
     url: https://docs.roadrunner.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
