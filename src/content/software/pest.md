@@ -21,63 +21,63 @@ installMethod: composer require
 licenseModel: open-source
 license: MIT
 currentMajor: "5"
-latestReleaseDate: 2026-10-18
-githubStargazers: 11740
+latestReleaseDate: 2026-11-16
+githubStargazers: 11803
 packagistDownloads: 96759211
 packagistMonthlyDownloads: 9274530
 dependentRepos: 6450
 dependentPackages: 6316
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-04
 sources:
   - field: urls
     url: https://github.com/pestphp/pest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/pestphp/pest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://pestphp.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: maintainer
     url: https://pestphp.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-04
   - field: maintainerType
     url: https://pestphp.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: category
     url: https://pestphp.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: language
     url: https://github.com/pestphp/pest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtime
     url: https://pestphp.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtimeMin
     url: https://pestphp.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: installMethod
     url: https://pestphp.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://github.com/pestphp/pest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: currentMajor
     url: https://repo.packagist.org/p2/pestphp/pest.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/pestphp/pest.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: packagistDownloads
     url: https://packagist.org/packages/pestphp/pest.json
     checkedAt: 2026-10-19
   - field: githubStargazers
     url: https://api.github.com/repos/pestphp/pest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runsAs
     url: https://pestphp.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/pestphp%2Fpest
     checkedAt: 2026-10-25

@@ -28,34 +28,34 @@ licenseModel: open-source
 license: Apache-2.0
 currentMajor: "7"
 latestReleaseDate: 2026-10-15
-githubStargazers: 47697
-npmWeeklyDownloads: 11432886
+githubStargazers: 47824
+npmWeeklyDownloads: 24701820
 dependentRepos: 43750
 dependentPackages: 1287
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-04
 sources:
   - field: urls
     url: https://github.com/prisma/orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/prisma/orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://www.prisma.io/docs/getting-started/quickstart
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: maintainer
     url: https://www.prisma.io/privacy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-04
   - field: maintainerType
-    url: https://www.prisma.io
-    checkedAt: 2026-10-19
+    url: https://www.prisma.io/legal/privacy
+    checkedAt: 2026-12-04
   - field: category
     url: https://github.com/prisma/orm
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/prisma/orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtime
     url: https://registry.npmjs.org/prisma/7.10.1
     checkedAt: 2026-10-19
@@ -67,22 +67,22 @@ sources:
     checkedAt: 2026-10-19
   - field: license
     url: https://github.com/prisma/orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: licenseModel
     url: https://www.prisma.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: currentMajor
     url: https://registry.npmjs.org/prisma
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: latestReleaseDate
     url: https://registry.npmjs.org/prisma
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: githubStargazers
     url: https://api.github.com/repos/prisma/orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/prisma
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/prisma
     checkedAt: 2026-10-25

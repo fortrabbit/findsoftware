@@ -23,20 +23,20 @@ licenseModel: open-source
 license: MIT
 currentMajor: "1"
 latestReleaseDate: 2026-10-11
-githubStargazers: 5626
+githubStargazers: 5658
 contributors: 170
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-04
 sources:
   - field: urls
     url: https://remark42.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/umputun/remark42
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://remark42.com/docs/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: maintainer
     url: https://github.com/umputun/remark42
     checkedAt: 2026-10-19
@@ -45,37 +45,37 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/umputun/remark42
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtime
     url: https://remark42.com/docs/getting-started/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: installMethod
     url: https://remark42.com/docs/getting-started/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: category
     url: https://remark42.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://github.com/umputun/remark42
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: licenseModel
     url: https://github.com/umputun/remark42
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://github.com/umputun/remark42/releases/tag/v1.18.0
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: latestReleaseDate
     url: https://github.com/umputun/remark42/releases/tag/v1.18.0
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: githubStargazers
     url: https://github.com/umputun/remark42
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: contributors
     url: https://github.com/umputun/remark42
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://remark42.com/docs/getting-started/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
 ai: authored
 packagistDownloads: null
 npmWeeklyDownloads: null

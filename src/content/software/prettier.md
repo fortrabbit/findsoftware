@@ -18,53 +18,53 @@ runsAs:
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2026-10-10
-githubStargazers: 52383
-npmWeeklyDownloads: 82282633
+latestReleaseDate: 2026-12-03
+githubStargazers: 52492
+npmWeeklyDownloads: 185525695
 dependentRepos: 1703312
 dependentPackages: 231277
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-04
 sources:
   - field: urls
     url: https://prettier.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/prettier/prettier
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://prettier.io/docs/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: category
     url: https://prettier.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: language
     url: https://github.com/prettier/prettier
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtime
     url: https://registry.npmjs.org/prettier/latest
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://registry.npmjs.org/prettier/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://github.com/prettier/prettier
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: currentMajor
     url: https://registry.npmjs.org/prettier/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: latestReleaseDate
     url: https://github.com/prettier/prettier
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: githubStargazers
     url: https://github.com/prettier/prettier
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/prettier
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runsAs
     url: https://prettier.io/docs/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/prettier
     checkedAt: 2026-10-25

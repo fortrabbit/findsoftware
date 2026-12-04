@@ -21,63 +21,63 @@ installMethod: composer require
 licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "13"
-latestReleaseDate: 2026-10-16
-githubStargazers: 20068
+latestReleaseDate: 2026-12-04
+githubStargazers: 20080
 packagistDownloads: 1023790847
 packagistMonthlyDownloads: 24154337
 dependentRepos: 777462
 dependentPackages: 122193
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-04
 sources:
   - field: urls
     url: https://github.com/sebastianbergmann/phpunit
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/sebastianbergmann/phpunit
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://docs.phpunit.de/en/13.4/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: maintainer
     url: https://phpunit.de/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: maintainerType
     url: https://phpunit.de/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: category
     url: https://phpunit.de/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: language
     url: https://github.com/sebastianbergmann/phpunit
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtime
     url: https://docs.phpunit.de/en/13.4/installation.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtimeMin
     url: https://docs.phpunit.de/en/13.4/installation.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: installMethod
     url: https://docs.phpunit.de/en/13.4/installation.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://github.com/sebastianbergmann/phpunit
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: currentMajor
     url: https://repo.packagist.org/p2/phpunit/phpunit.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/phpunit/phpunit.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: packagistDownloads
     url: https://packagist.org/packages/phpunit/phpunit.json
     checkedAt: 2026-10-19
   - field: githubStargazers
     url: https://api.github.com/repos/sebastianbergmann/phpunit
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runsAs
     url: https://docs.phpunit.de/en/13.4/installation.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/phpunit%2Fphpunit
     checkedAt: 2026-10-25

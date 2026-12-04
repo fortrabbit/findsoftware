@@ -22,65 +22,65 @@ installMethod: docker-image, snap, homebrew, rpm, debian-package, source-tarball
 licenseModel: open-source
 license: RSALv2 or SSPLv1 or AGPLv3, BSD-3-Clause
 currentMajor: "8"
-latestReleaseDate: 2026-09-17
-githubStargazers: 77004
+latestReleaseDate: 2026-11-22
+githubStargazers: 77949
 httpArchiveSites: 62913
 social:
   x: https://x.com/Redisinc
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-04
 sources:
   - field: name
     url: https://redis.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/redis/redis
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/redis/redis
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://redis.io/docs/latest/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: maintainer
     url: https://redis.io/legal/licenses/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: maintainerType
     url: https://redis.io/legal/licenses/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: category
     url: https://redis.io/downloads/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: language
     url: https://github.com/redis/redis
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtime
     url: https://redis.io/downloads/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: currentMajor
     url: https://github.com/redis/redis/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: latestReleaseDate
     url: https://github.com/redis/redis/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://github.com/redis/redis/blob/unstable/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://redis.io/legal/licenses/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: licenseModel
     url: https://redis.io/legal/licenses/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: installMethod
     url: https://redis.io/downloads/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: githubStargazers
     url: https://api.github.com/repos/redis/redis
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runsAs
     url: https://redis.io/docs/latest/operate/oss_and_stack/install/archive/install-redis/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

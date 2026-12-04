@@ -25,71 +25,71 @@ installMethod: docker
 licenseModel: open-core
 license: AGPL-3.0, AGPL-3.0-or-later
 currentMajor: "3"
-latestReleaseDate: 2026-05-15
-githubStargazers: 29546
+latestReleaseDate: 2026-11-23
+githubStargazers: 30001
 contributors: 119
 social:
   forum: https://github.com/plausible/analytics/discussions/categories/self-hosted-support
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-04
 sources:
   - field: urls
     url: https://plausible.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/plausible/analytics
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://plausible.io/docs
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: maintainer
     url: https://plausible.io/imprint
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-04
   - field: maintainerType
     url: https://plausible.io/about
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: language
     url: https://github.com/plausible/analytics
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtime
     url: https://github.com/plausible/analytics/blob/v3.2.1/.tool-versions
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: databases
     url: https://github.com/plausible/analytics/blob/v3.2.1/mix.exs
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://github.com/plausible/community-edition
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: category
     url: https://plausible.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://github.com/plausible/analytics
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://plausible.io/docs/self-hosting
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: licenseModel
     url: https://plausible.io/docs/self-hosting
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://plausible.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: currentMajor
     url: https://github.com/plausible/analytics/releases/tag/v3.2.1
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: latestReleaseDate
-    url: https://github.com/plausible/analytics/releases/tag/v3.2.1
-    checkedAt: 2026-10-19
+    url: https://github.com/plausible/analytics/releases/tag/v3.2.2
+    checkedAt: 2026-12-04
   - field: githubStargazers
     url: https://github.com/plausible/analytics
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: contributors
     url: https://github.com/plausible/analytics
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://github.com/plausible/community-edition
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
 ai: authored
 contentStore: null
 adminUi: null

@@ -21,59 +21,59 @@ installMethod: npm init
 licenseModel: open-source
 license: Apache-2.0
 currentMajor: "1"
-latestReleaseDate: 2026-10-14
-githubStargazers: 98050
-npmWeeklyDownloads: 68885977
+latestReleaseDate: 2026-12-01
+githubStargazers: 101734
+npmWeeklyDownloads: 175596392
 dependentRepos: 9850
 dependentPackages: 1947
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-04
 sources:
   - field: urls
     url: https://playwright.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/microsoft/playwright
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://playwright.dev/docs/intro
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: category
     url: https://playwright.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: language
     url: https://github.com/microsoft/playwright
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtime
     url: https://registry.npmjs.org/playwright/latest
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://registry.npmjs.org/playwright/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://github.com/microsoft/playwright
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: installMethod
     url: https://playwright.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: maintainer
     url: https://github.com/microsoft/playwright/blob/main/NOTICE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-04
   - field: currentMajor
     url: https://registry.npmjs.org/playwright/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: latestReleaseDate
     url: https://github.com/microsoft/playwright
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: githubStargazers
     url: https://github.com/microsoft/playwright
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/playwright
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runsAs
     url: https://playwright.dev/docs/intro
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/playwright
     checkedAt: 2026-10-25
