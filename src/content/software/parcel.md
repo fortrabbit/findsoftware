@@ -9,7 +9,7 @@ category:
   - build-tool
 description: Zero-configuration build tool that bundles web applications and libraries from HTML, CSS and JavaScript entry points.
 status: active
-language: javascript
+language: rust
 runtime:
   - node
 runtimeMin: node 16
@@ -19,53 +19,53 @@ licenseModel: open-source
 license: MIT
 currentMajor: "2"
 latestReleaseDate: 2026-02-02
-githubStargazers: 44006
-npmWeeklyDownloads: 206852
+githubStargazers: 44039
+npmWeeklyDownloads: 393633
 httpArchiveSites: 20874
 dependentRepos: 41552
 dependentPackages: 5714
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-04
 sources:
   - field: urls
     url: https://parceljs.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://github.com/parcel-bundler/parcel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: urls
     url: https://parceljs.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: category
     url: https://parceljs.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: language
     url: https://github.com/parcel-bundler/parcel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runtime
     url: https://registry.npmjs.org/parcel/latest
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://registry.npmjs.org/parcel/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: license
     url: https://github.com/parcel-bundler/parcel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: currentMajor
     url: https://registry.npmjs.org/parcel/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: latestReleaseDate
     url: https://github.com/parcel-bundler/parcel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: githubStargazers
     url: https://github.com/parcel-bundler/parcel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/parcel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: runsAs
     url: https://parceljs.org/getting-started/webapp/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-04
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
