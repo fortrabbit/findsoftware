@@ -17,8 +17,8 @@ licenseModel: open-source
 license: MIT
 currentMajor: "1"
 latestReleaseDate: 2026-01-31
-githubStargazers: 5548
-npmWeeklyDownloads: 21491
+githubStargazers: 5594
+npmWeeklyDownloads: 50357
 contributors: 63
 dependentRepos: 273
 dependentPackages: 38
@@ -26,14 +26,14 @@ social:
   x: https://twitter.com/argyleink
   discord: https://discord.gg/AqA4fU886r
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-05
 sources:
   - field: urls
     url: https://open-props.style/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://github.com/argyleink/open-props
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: firstRelease
     url: https://registry.npmjs.org/open-props
     checkedAt: 2026-10-19
@@ -45,34 +45,34 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/argyleink/open-props
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: category
     url: https://open-props.style/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: installMethod
     url: https://open-props.style/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: license
     url: https://github.com/argyleink/open-props
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: licenseModel
     url: https://github.com/argyleink/open-props
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/open-props
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: latestReleaseDate
     url: https://registry.npmjs.org/open-props
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: githubStargazers
     url: https://github.com/argyleink/open-props
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: contributors
     url: https://github.com/argyleink/open-props
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/open-props
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/open-props
     checkedAt: 2026-10-25

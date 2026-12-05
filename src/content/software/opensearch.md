@@ -25,62 +25,62 @@ installMethod: docker compose, docker image, deb package, rpm package, yum repos
 licenseModel: open-source
 license: Apache-2.0
 currentMajor: "3"
-latestReleaseDate: 2026-09-29
-githubStargazers: 13890
+latestReleaseDate: 2026-11-24
+githubStargazers: 14113
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-05
 sources:
   - field: urls
     url: https://opensearch.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://github.com/opensearch-project/OpenSearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://docs.opensearch.org/latest/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: maintainer
     url: https://opensearch.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: maintainerType
     url: https://opensearch.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: parent
     url: https://opensearch.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: license
     url: https://raw.githubusercontent.com/opensearch-project/OpenSearch/main/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: licenseModel
     url: https://github.com/opensearch-project/OpenSearch
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/opensearch-project/OpenSearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: category
     url: https://opensearch.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runtime
     url: https://github.com/opensearch-project/OpenSearch
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://opensearch.org/downloads/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: headlessApi
     url: https://docs.opensearch.org/latest/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: currentMajor
     url: https://endoflife.date/api/opensearch.json
     checkedAt: 2026-10-19
   - field: latestReleaseDate
     url: https://api.github.com/repos/opensearch-project/OpenSearch/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: githubStargazers
     url: https://github.com/opensearch-project/OpenSearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runsAs
     url: https://docs.opensearch.org/latest/install-and-configure/install-opensearch/tar/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
 ai: authored
 contentStore: null
 databases: null
