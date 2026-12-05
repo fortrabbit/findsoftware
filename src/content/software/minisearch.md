@@ -20,22 +20,22 @@ licenseModel: open-source
 license: MIT
 currentMajor: "7"
 latestReleaseDate: 2025-09-16
-githubStargazers: 6172
-npmWeeklyDownloads: 2335603
+githubStargazers: 6220
+npmWeeklyDownloads: 6649752
 dependentRepos: 1063
 dependentPackages: 82
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-05
 sources:
   - field: urls
     url: https://lucaong.github.io/minisearch/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://github.com/lucaong/minisearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://lucaong.github.io/minisearch/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: firstRelease
     url: https://registry.npmjs.org/minisearch
     checkedAt: 2026-10-19
@@ -47,28 +47,28 @@ sources:
     checkedAt: 2026-10-19
   - field: license
     url: https://github.com/lucaong/minisearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: language
     url: https://github.com/lucaong/minisearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: category
     url: https://lucaong.github.io/minisearch/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: installMethod
     url: https://lucaong.github.io/minisearch/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: currentMajor
     url: https://registry.npmjs.org/minisearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: latestReleaseDate
     url: https://registry.npmjs.org/minisearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: githubStargazers
     url: https://github.com/lucaong/minisearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/minisearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runsAs
     url: https://github.com/lucaong/minisearch
     checkedAt: 2026-10-19

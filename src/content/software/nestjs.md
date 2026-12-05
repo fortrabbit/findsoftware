@@ -20,59 +20,59 @@ runsAs:
 licenseModel: open-source
 license: MIT
 currentMajor: "12"
-latestReleaseDate: 2026-10-12
-githubStargazers: 76865
-npmWeeklyDownloads: 9298648
+latestReleaseDate: 2026-11-26
+githubStargazers: 77303
+npmWeeklyDownloads: 25206856
 dependentRepos: 78379
 dependentPackages: 6141
 social:
   x: https://twitter.com/nestframework
   discord: https://discord.com/invite/G7Qnnhy
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-05
 sources:
   - field: name
     url: https://nestjs.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://nestjs.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://github.com/nestjs/nest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: license
-    url: https://github.com/nestjs/nest/blob/master/README.md
-    checkedAt: 2026-10-19
+    url: https://nestjs.com/
+    checkedAt: 2026-12-05
   - field: license
     url: https://github.com/nestjs/nest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: licenseModel
-    url: https://github.com/nestjs/nest/blob/master/README.md
-    checkedAt: 2026-10-19
+    url: https://nestjs.com/
+    checkedAt: 2026-12-05
   - field: language
     url: https://github.com/nestjs/nest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runtime
     url: https://registry.npmjs.org/@nestjs/core/latest
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://registry.npmjs.org/@nestjs/core/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@nestjs/core
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: githubStargazers
     url: https://github.com/nestjs/nest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: currentMajor
     url: https://github.com/nestjs/nest/releases/tag/v12.1.3
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: latestReleaseDate
-    url: https://github.com/nestjs/nest/releases/tag/v12.1.3
-    checkedAt: 2026-10-19
+    url: https://github.com/nestjs/nest/releases/tag/v12.6.3
+    checkedAt: 2026-12-05
   - field: runsAs
     url: https://github.com/nestjs/nest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40nestjs%2Fcore
     checkedAt: 2026-10-25
