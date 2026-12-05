@@ -26,53 +26,53 @@ installMethod: npm, pypi, precompiled binary download, cargo install
 licenseModel: open-source
 license: MIT
 currentMajor: "1"
-latestReleaseDate: 2026-04-12
-githubStargazers: 5519
-npmWeeklyDownloads: 1385578
+latestReleaseDate: 2026-11-01
+githubStargazers: 5599
+npmWeeklyDownloads: 4459719
 dependentRepos: 48
 dependentPackages: 3
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-05
 sources:
   - field: urls
     url: https://pagefind.app/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://github.com/Pagefind/pagefind
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: firstRelease
     url: https://registry.npmjs.org/pagefind
     checkedAt: 2026-10-19
   - field: license
     url: https://github.com/Pagefind/pagefind
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: language
     url: https://github.com/Pagefind/pagefind
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: category
     url: https://pagefind.app/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runtime
     url: https://pagefind.app/docs/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: installMethod
     url: https://pagefind.app/docs/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: currentMajor
     url: https://registry.npmjs.org/pagefind/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: latestReleaseDate
     url: https://api.github.com/repos/Pagefind/pagefind/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: githubStargazers
     url: https://github.com/Pagefind/pagefind
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/pagefind
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runsAs
     url: https://pagefind.app/docs/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/pagefind
     checkedAt: 2026-10-25

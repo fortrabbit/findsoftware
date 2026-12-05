@@ -8,7 +8,7 @@ urls:
 category:
   - ssg
 description: Node.js static site generator that builds optimised websites from Nunjucks or Liquid templates and Markdown posts.
-status: active
+status: stub
 maintainer: Sivasubramanyam A
 maintainerType: individual
 firstRelease: 2018
