@@ -22,61 +22,61 @@ licenseModel: open-source
 license: MIT
 currentMajor: "15"
 latestReleaseDate: 2026-10-16
-githubStargazers: 21986
-npmWeeklyDownloads: 16608434
+githubStargazers: 22083
+npmWeeklyDownloads: 41988190
 dependentRepos: 205037
 dependentPackages: 8475
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-05
 sources:
   - field: urls
     url: https://github.com/markdown-it/markdown-it
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://github.com/markdown-it/markdown-it
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://markdown-it.github.io/markdown-it/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: maintainer
     url: https://github.com/markdown-it/markdown-it
     checkedAt: 2026-10-19
   - field: category
     url: https://github.com/markdown-it/markdown-it/blob/master/README.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: language
     url: https://github.com/markdown-it/markdown-it
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runtime
     url: https://markdown-it.github.io/markdown-it/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runsAs
     url: https://markdown-it.github.io/markdown-it/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: installMethod
     url: https://markdown-it.github.io/markdown-it/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: license
     url: https://github.com/markdown-it/markdown-it
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: license
     url: https://registry.npmjs.org/markdown-it/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: licenseModel
     url: https://github.com/markdown-it/markdown-it
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/markdown-it/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: latestReleaseDate
     url: https://registry.npmjs.org/markdown-it
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/markdown-it
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: githubStargazers
     url: https://github.com/markdown-it/markdown-it
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/markdown-it
     checkedAt: 2026-10-25

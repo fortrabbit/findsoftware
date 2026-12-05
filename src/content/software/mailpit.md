@@ -21,21 +21,21 @@ installMethod: binary-download, homebrew, aur, freebsd-pkg, docker, source-build
 licenseModel: open-source
 license: MIT
 currentMajor: "1"
-latestReleaseDate: 2026-10-15
-githubStargazers: 10690
-contributors: 53
+latestReleaseDate: 2026-11-30
+githubStargazers: 11121
+contributors: 55
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-05
 sources:
   - field: urls
     url: https://mailpit.axllent.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://github.com/axllent/mailpit
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://mailpit.axllent.org/docs/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: maintainer
     url: https://github.com/axllent/mailpit
     checkedAt: 2026-10-19
@@ -44,37 +44,37 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/axllent/mailpit
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runtime
     url: https://mailpit.axllent.org/docs/install/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: installMethod
     url: https://mailpit.axllent.org/docs/install/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: category
     url: https://mailpit.axllent.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: license
     url: https://github.com/axllent/mailpit
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: licenseModel
     url: https://github.com/axllent/mailpit
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://github.com/axllent/mailpit/releases/tag/v1.31.6
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: latestReleaseDate
-    url: https://github.com/axllent/mailpit/releases/tag/v1.31.6
-    checkedAt: 2026-10-19
+    url: https://github.com/axllent/mailpit/releases/tag/v1.34.1
+    checkedAt: 2026-12-05
   - field: githubStargazers
     url: https://github.com/axllent/mailpit
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: contributors
     url: https://github.com/axllent/mailpit
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runsAs
     url: https://mailpit.axllent.org/docs/install/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
 ai: authored
 contentStore: null
 databases: null

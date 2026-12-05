@@ -25,66 +25,66 @@ installMethod: curl install script, homebrew, docker, apt, binary download, comp
 licenseModel: open-core
 license: MIT, BUSL-1.1 (Enterprise Edition parts only)
 currentMajor: "1"
-latestReleaseDate: 2026-10-12
-githubStargazers: 59604
+latestReleaseDate: 2026-11-30
+githubStargazers: 60117
 httpArchiveSites: 324
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-05
 sources:
   - field: urls
     url: https://www.meilisearch.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://github.com/meilisearch/meilisearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://www.meilisearch.com/docs/resources/self_hosting/getting_started/install_locally
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: maintainer
     url: https://raw.githubusercontent.com/meilisearch/meilisearch/main/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: maintainerType
     url: https://raw.githubusercontent.com/meilisearch/meilisearch/main/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: license
     url: https://www.meilisearch.com/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: license
     url: https://raw.githubusercontent.com/meilisearch/meilisearch/main/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: licenseModel
     url: https://raw.githubusercontent.com/meilisearch/meilisearch/main/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: language
     url: https://github.com/meilisearch/meilisearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: category
     url: https://www.meilisearch.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runtime
     url: https://www.meilisearch.com/docs/resources/self_hosting/getting_started/install_locally
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: installMethod
     url: https://www.meilisearch.com/docs/resources/self_hosting/getting_started/install_locally
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: contentStore
     url: https://www.meilisearch.com/docs/resources/self_hosting/getting_started/install_locally
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: urls
     url: https://www.meilisearch.com/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: currentMajor
     url: https://api.github.com/repos/meilisearch/meilisearch/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: latestReleaseDate
     url: https://api.github.com/repos/meilisearch/meilisearch/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: githubStargazers
     url: https://github.com/meilisearch/meilisearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: runsAs
     url: https://www.meilisearch.com/docs/resources/self_hosting/getting_started/install_locally
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-05
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
