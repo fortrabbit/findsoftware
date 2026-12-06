@@ -20,24 +20,24 @@ installMethod: npm, yarn, script tag
 licenseModel: source-available
 license: Standard "No Charge" GSAP License
 currentMajor: "3"
-latestReleaseDate: 2026-04-13
-githubStargazers: 29473
-npmWeeklyDownloads: 3743066
+latestReleaseDate: 2026-11-04
+githubStargazers: 31880
+npmWeeklyDownloads: 9050915
 httpArchiveSites: 765541
 dependentRepos: 20997
 dependentPackages: 1664
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-06
 sources:
   - field: urls
     url: https://gsap.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://github.com/greensock/GSAP
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://gsap.com/docs/v3/Installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: maintainer
     url: https://gsap.com/standard-license
     checkedAt: 2026-10-19
@@ -49,16 +49,16 @@ sources:
     checkedAt: 2026-10-19
   - field: category
     url: https://gsap.com/docs/v3/Installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: language
     url: https://github.com/greensock/GSAP
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runsAs
     url: https://gsap.com/docs/v3/Installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: installMethod
     url: https://gsap.com/docs/v3/Installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: license
     url: https://gsap.com/standard-license
     checkedAt: 2026-10-19
@@ -70,16 +70,16 @@ sources:
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/gsap/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: latestReleaseDate
     url: https://registry.npmjs.org/gsap
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/gsap
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: githubStargazers
     url: https://github.com/greensock/GSAP
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
