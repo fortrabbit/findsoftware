@@ -30,9 +30,9 @@ installMethod: npm create hono@latest my-app
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2026-10-04
-githubStargazers: 32592
-npmWeeklyDownloads: 44776538
+latestReleaseDate: 2026-11-26
+githubStargazers: 33344
+npmWeeklyDownloads: 121971815
 httpArchiveSites: 60
 dependentRepos: 668
 dependentPackages: 210
@@ -41,23 +41,23 @@ social:
   bluesky: https://bsky.app/profile/hono.dev
   discord: https://discord.gg/KMh2eNSdxV
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-06
 sources:
   - field: name
     url: https://hono.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://hono.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://github.com/honojs/hono
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://hono.dev/docs/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: license
     url: https://github.com/honojs/hono/blob/v4.13.13/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: licenseModel
     url: https://github.com/honojs/hono/blob/v4.13.13/LICENSE
     checkedAt: 2026-10-19
@@ -66,37 +66,37 @@ sources:
     checkedAt: 2026-10-20
   - field: maintainerType
     url: https://github.com/honojs/hono/blob/v4.13.13/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: language
     url: https://github.com/honojs/hono
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runtime
     url: https://hono.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runtimeMin
     url: https://registry.npmjs.org/hono/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runtimeMin
     url: https://hono.dev/docs/getting-started/nodejs
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: installMethod
     url: https://hono.dev/docs/getting-started/nodejs
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/hono
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: githubStargazers
     url: https://github.com/honojs/hono
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: currentMajor
     url: https://registry.npmjs.org/hono/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: latestReleaseDate
     url: https://registry.npmjs.org/hono
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runsAs
     url: https://hono.dev/docs/helpers/ssg
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

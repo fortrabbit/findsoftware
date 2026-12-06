@@ -18,63 +18,63 @@ licenseModel: open-source
 license: MIT
 currentMajor: "2"
 latestReleaseDate: 2026-04-07
-githubStargazers: 28782
-npmWeeklyDownloads: 4194542
+githubStargazers: 28849
+npmWeeklyDownloads: 10294381
 contributors: 74
 httpArchiveSites: 21730
 dependentRepos: 45352
 dependentPackages: 1967
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-06
 sources:
   - field: urls
     url: https://headlessui.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://github.com/tailwindlabs/headlessui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://headlessui.com/react/menu
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: firstRelease
     url: https://registry.npmjs.org/@headlessui/react
     checkedAt: 2026-10-19
   - field: maintainer
     url: https://headlessui.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: maintainerType
     url: https://headlessui.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: language
     url: https://github.com/tailwindlabs/headlessui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: category
     url: https://headlessui.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: installMethod
     url: https://headlessui.com/react/menu
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: license
     url: https://github.com/tailwindlabs/headlessui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: licenseModel
     url: https://github.com/tailwindlabs/headlessui
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/@headlessui/react
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: latestReleaseDate
     url: https://github.com/tailwindlabs/headlessui/releases/tag/@headlessui/react@v2.2.10
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: githubStargazers
     url: https://github.com/tailwindlabs/headlessui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: contributors
     url: https://github.com/tailwindlabs/headlessui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@headlessui/react
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

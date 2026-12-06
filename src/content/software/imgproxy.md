@@ -23,66 +23,66 @@ installMethod: docker, linux-package-build-script, aws-cloudformation-template
 licenseModel: open-core
 license: Apache-2.0, MIT
 currentMajor: "4"
-latestReleaseDate: 2026-10-14
-githubStargazers: 11129
+latestReleaseDate: 2026-11-30
+githubStargazers: 11231
 contributors: 119
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-06
 sources:
   - field: urls
     url: https://imgproxy.net
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://github.com/imgproxy/imgproxy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://docs.imgproxy.net
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: maintainer
     url: https://docs.imgproxy.net
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: maintainerType
     url: https://docs.imgproxy.net
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: language
     url: https://github.com/imgproxy/imgproxy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runtime
     url: https://github.com/imgproxy/imgproxy/blob/v4.0.18/go.mod
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://docs.imgproxy.net/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: category
     url: https://imgproxy.net
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: license
     url: https://github.com/imgproxy/imgproxy/blob/v4.0.18/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: license
     url: https://docs.imgproxy.net
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: licenseModel
     url: https://imgproxy.net
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://imgproxy.net/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: currentMajor
     url: https://github.com/imgproxy/imgproxy/releases/tag/v4.0.18
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: latestReleaseDate
-    url: https://github.com/imgproxy/imgproxy/releases/tag/v4.0.18
-    checkedAt: 2026-10-19
+    url: https://github.com/imgproxy/imgproxy/releases/tag/v4.0.26
+    checkedAt: 2026-12-06
   - field: githubStargazers
     url: https://github.com/imgproxy/imgproxy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: contributors
     url: https://github.com/imgproxy/imgproxy
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://docs.imgproxy.net/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
 ai: authored
 contentStore: null
 databases: null
