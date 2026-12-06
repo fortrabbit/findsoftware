@@ -15,57 +15,57 @@ language: javascript
 licenseModel: open-source
 license: ISC, MIT
 currentMajor: "1"
-latestReleaseDate: 2026-10-17
-githubStargazers: 25145
-npmWeeklyDownloads: 1000443
-contributors: 426
+latestReleaseDate: 2026-12-05
+githubStargazers: 26307
+npmWeeklyDownloads: 2763532
+contributors: 463
 dependentRepos: 69
 dependentPackages: 17
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-06
 sources:
   - field: urls
     url: https://lucide.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://github.com/lucide-icons/lucide
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://lucide.dev/guide/packages/lucide
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: license
     url: https://lucide.dev/license
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: license
     url: https://lucide.dev/license
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: licenseModel
     url: https://lucide.dev/license
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: category
     url: https://lucide.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: language
     url: https://github.com/lucide-icons/lucide
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: maintainer
     url: https://lucide.dev/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-06
   - field: currentMajor
     url: https://registry.npmjs.org/lucide/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: latestReleaseDate
     url: https://github.com/lucide-icons/lucide/releases
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: githubStargazers
     url: https://github.com/lucide-icons/lucide
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: contributors
     url: https://github.com/lucide-icons/lucide
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/lucide
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/lucide
     checkedAt: 2026-10-25
