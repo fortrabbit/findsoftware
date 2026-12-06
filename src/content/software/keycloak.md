@@ -21,56 +21,56 @@ installMethod: docker, zip download with OpenJDK
 licenseModel: open-source
 license: Apache-2.0
 currentMajor: "26"
-latestReleaseDate: 2026-10-13
-githubStargazers: 37427
+latestReleaseDate: 2026-11-05
+githubStargazers: 38246
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-06
 sources:
   - field: name
     url: https://www.keycloak.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://www.keycloak.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://github.com/keycloak/keycloak
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://www.keycloak.org/documentation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: license
     url: https://github.com/keycloak/keycloak
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: licenseModel
     url: https://github.com/keycloak/keycloak
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/keycloak/keycloak
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runtime
     url: https://www.keycloak.org/getting-started/getting-started-zip
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runtimeMin
     url: https://www.keycloak.org/docs/latest/release_notes/index.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: installMethod
     url: https://www.keycloak.org/getting-started/getting-started-docker
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: installMethod
     url: https://www.keycloak.org/getting-started/getting-started-zip
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: currentMajor
     url: https://github.com/keycloak/keycloak/releases/tag/26.8.1
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: latestReleaseDate
-    url: https://github.com/keycloak/keycloak/releases/tag/26.8.1
-    checkedAt: 2026-10-19
+    url: https://github.com/keycloak/keycloak/releases/tag/26.8.2
+    checkedAt: 2026-12-06
   - field: githubStargazers
     url: https://github.com/keycloak/keycloak
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runsAs
     url: https://www.keycloak.org/getting-started/getting-started-docker
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
 ai: authored
 contentStore: null
 databases: null

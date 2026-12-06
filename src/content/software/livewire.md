@@ -21,61 +21,61 @@ installMethod: composer require livewire/livewire
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2026-09-28
-githubStargazers: 23586
-packagistDownloads: 114059202
+latestReleaseDate: 2026-12-02
+githubStargazers: 23590
+packagistDownloads: 133818784
 packagistMonthlyDownloads: 9404623
 httpArchiveSites: 22403
 dependentRepos: 18041
 dependentPackages: 1034
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-06
 sources:
   - field: name
     url: https://livewire.laravel.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://livewire.laravel.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://github.com/livewire/livewire
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://livewire.laravel.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: license
     url: https://github.com/livewire/livewire
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: licenseModel
     url: https://github.com/livewire/livewire
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/livewire/livewire
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runtime
     url: https://repo.packagist.org/p2/livewire/livewire.json
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://livewire.laravel.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: basedOn
     url: https://repo.packagist.org/p2/livewire/livewire.json
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://livewire.laravel.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: packagistDownloads
     url: https://packagist.org/packages/livewire/livewire
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: githubStargazers
     url: https://github.com/livewire/livewire
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: currentMajor
     url: https://github.com/livewire/livewire/releases/tag/v4.4.7
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: latestReleaseDate
-    url: https://github.com/livewire/livewire/releases/tag/v4.4.7
-    checkedAt: 2026-10-19
+    url: https://github.com/livewire/livewire/releases/tag/v4.4.11
+    checkedAt: 2026-12-06
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

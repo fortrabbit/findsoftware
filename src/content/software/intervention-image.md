@@ -21,24 +21,24 @@ installMethod: composer require
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2026-10-17
-githubStargazers: 14378
+latestReleaseDate: 2026-12-03
+githubStargazers: 14386
 packagistDownloads: 232455341
 packagistMonthlyDownloads: 8362991
 dependentRepos: 53975
 dependentPackages: 2117
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-06
 sources:
   - field: urls
     url: https://github.com/Intervention/image
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://github.com/Intervention/image
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://image.intervention.io/v4/getting-started/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: maintainer
     url: https://github.com/Intervention/image/blob/main/LICENSE
     checkedAt: 2026-10-20
@@ -47,34 +47,34 @@ sources:
     checkedAt: 2026-10-19
   - field: category
     url: https://image.intervention.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: language
     url: https://github.com/Intervention/image
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runtime
     url: https://image.intervention.io/v4/getting-started/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runtimeMin
     url: https://repo.packagist.org/p2/intervention/image.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: installMethod
     url: https://image.intervention.io/v4/getting-started/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: license
     url: https://github.com/Intervention/image
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: currentMajor
     url: https://repo.packagist.org/p2/intervention/image.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/intervention/image.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: packagistDownloads
     url: https://packagist.org/packages/intervention/image.json
     checkedAt: 2026-10-19
   - field: githubStargazers
     url: https://api.github.com/repos/Intervention/image
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/intervention%2Fimage
     checkedAt: 2026-10-25

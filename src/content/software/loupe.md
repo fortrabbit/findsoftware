@@ -24,63 +24,63 @@ installMethod: composer require
 licenseModel: open-source
 license: MIT
 currentMajor: "1"
-latestReleaseDate: 2026-10-17
-githubStargazers: 530
-packagistDownloads: 371477
+latestReleaseDate: 2026-11-13
+githubStargazers: 536
+packagistDownloads: 483435
 packagistMonthlyDownloads: 46824
 dependentRepos: 1
 dependentPackages: 2
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-06
 sources:
   - field: urls
     url: https://loupe-php.github.io/loupe/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://github.com/loupe-php/loupe
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: urls
     url: https://loupe-php.github.io/loupe/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: firstRelease
     url: https://packagist.org/packages/loupe/loupe.json
     checkedAt: 2026-10-19
   - field: license
     url: https://github.com/loupe-php/loupe
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: language
     url: https://github.com/loupe-php/loupe
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: category
     url: https://loupe-php.github.io/loupe/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: runtime
     url: https://repo.packagist.org/p2/loupe/loupe.json
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://repo.packagist.org/p2/loupe/loupe.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: databases
     url: https://loupe-php.github.io/loupe/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: contentStore
     url: https://loupe-php.github.io/loupe/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: installMethod
     url: https://loupe-php.github.io/loupe/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: currentMajor
     url: https://repo.packagist.org/p2/loupe/loupe.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: latestReleaseDate
     url: https://api.github.com/repos/loupe-php/loupe/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: githubStargazers
     url: https://github.com/loupe-php/loupe
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: packagistDownloads
     url: https://packagist.org/packages/loupe/loupe.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-06
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/loupe%2Floupe
     checkedAt: 2026-10-25
