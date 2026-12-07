@@ -27,17 +27,17 @@ currentMajor: "6"
 latestReleaseDate: 2026-08-07
 contributors: 39
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-07
 sources:
   - field: urls
     url: https://glitchtip.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://gitlab.com/glitchtip/glitchtip-backend
     checkedAt: 2026-10-19
   - field: urls
     url: https://glitchtip.com/documentation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: language
     url: https://gitlab.com/glitchtip/glitchtip-backend
     checkedAt: 2026-10-19
@@ -49,22 +49,22 @@ sources:
     checkedAt: 2026-10-19
   - field: databases
     url: https://glitchtip.com/documentation/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: installMethod
     url: https://glitchtip.com/documentation/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: category
     url: https://glitchtip.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: license
     url: https://gitlab.com/glitchtip/glitchtip-backend/-/blob/v6.2.6/LICENSE
     checkedAt: 2026-10-19
   - field: licenseModel
     url: https://glitchtip.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://glitchtip.com/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: currentMajor
     url: https://gitlab.com/glitchtip/glitchtip-backend/-/tags/v6.2.6
     checkedAt: 2026-10-19
@@ -76,7 +76,7 @@ sources:
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://glitchtip.com/documentation/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
 ai: authored
 contentStore: null
 adminUi: null

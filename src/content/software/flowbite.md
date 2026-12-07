@@ -23,10 +23,10 @@ runsAs:
 installMethod: npm
 licenseModel: open-source
 license: MIT
-currentMajor: "4"
-latestReleaseDate: 2026-05-13
-githubStargazers: 9365
-npmWeeklyDownloads: 340667
+currentMajor: "5"
+latestReleaseDate: 2026-12-05
+githubStargazers: 9410
+npmWeeklyDownloads: 884777
 contributors: 92
 httpArchiveSites: 1213
 dependentRepos: 12099
@@ -35,17 +35,17 @@ social:
   x: https://x.com/flowbite_ui
   discord: https://discord.gg/4eeurUVvTy
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-07
 sources:
   - field: urls
     url: https://flowbite.com/
     checkedAt: 2026-10-19
   - field: urls
     url: https://github.com/themesberg/flowbite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://flowbite.com/docs/getting-started/quickstart/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: firstRelease
     url: https://registry.npmjs.org/flowbite
     checkedAt: 2026-10-19
@@ -57,43 +57,43 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/themesberg/flowbite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: category
     url: https://flowbite.com/docs/getting-started/quickstart/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: basedOn
     url: https://flowbite.com/docs/getting-started/quickstart/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: runtime
     url: https://flowbite.com/docs/getting-started/quickstart/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: installMethod
     url: https://flowbite.com/docs/getting-started/quickstart/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: license
     url: https://github.com/themesberg/flowbite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: licenseModel
     url: https://github.com/themesberg/flowbite
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/flowbite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: latestReleaseDate
-    url: https://github.com/themesberg/flowbite/releases/tag/v4.0.2
-    checkedAt: 2026-10-19
+    url: https://github.com/themesberg/flowbite/releases/tag/v5.0.0
+    checkedAt: 2026-12-07
   - field: githubStargazers
     url: https://github.com/themesberg/flowbite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: contributors
     url: https://github.com/themesberg/flowbite
     checkedAt: 2026-10-19
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/flowbite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: runsAs
     url: https://flowbite.com/docs/getting-started/quickstart/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

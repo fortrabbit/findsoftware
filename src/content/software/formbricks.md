@@ -27,33 +27,33 @@ installMethod: docker-compose, kubernetes-helm
 licenseModel: open-core
 license: AGPL-3.0, MIT
 currentMajor: "6"
-latestReleaseDate: 2026-10-01
-githubStargazers: 13123
+latestReleaseDate: 2026-11-30
+githubStargazers: 13345
 contributors: 321
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-07
 sources:
   - field: urls
     url: https://formbricks.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://github.com/formbricks/formbricks
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://formbricks.com/docs
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: maintainer
     url: https://formbricks.com/about
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: maintainerType
     url: https://formbricks.com/about
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: hqCountry
     url: https://formbricks.com/about
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: language
     url: https://github.com/formbricks/formbricks
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: runtime
     url: https://github.com/formbricks/formbricks/blob/6.0.2/package.json
     checkedAt: 2026-10-19
@@ -62,13 +62,13 @@ sources:
     checkedAt: 2026-10-19
   - field: databases
     url: https://formbricks.com/docs/self-hosting/overview
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: installMethod
     url: https://formbricks.com/docs/self-hosting/overview
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: category
     url: https://formbricks.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: license
     url: https://github.com/formbricks/formbricks
     checkedAt: 2026-10-19
@@ -80,22 +80,22 @@ sources:
     checkedAt: 2026-10-19
   - field: urls
     url: https://formbricks.com/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: currentMajor
     url: https://github.com/formbricks/formbricks/releases/tag/6.0.2
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: latestReleaseDate
-    url: https://github.com/formbricks/formbricks/releases/tag/6.0.2
-    checkedAt: 2026-10-19
+    url: https://github.com/formbricks/formbricks/releases/tag/6.2.4
+    checkedAt: 2026-12-07
   - field: githubStargazers
     url: https://github.com/formbricks/formbricks
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: contributors
     url: https://github.com/formbricks/formbricks
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://formbricks.com/docs/self-hosting/setup/docker
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
 ai: authored
 contentStore: null
 adminUi: null

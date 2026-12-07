@@ -27,68 +27,68 @@ installMethod: install-script-sh, install-script-powershell, homebrew, docker-im
 licenseModel: open-source
 license: MIT
 currentMajor: "1"
-latestReleaseDate: 2026-10-16
-githubStargazers: 11404
+latestReleaseDate: 2026-12-03
+githubStargazers: 11580
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-07
 sources:
   - field: name
     url: https://frankenphp.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://github.com/php/frankenphp
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://github.com/php/frankenphp
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://frankenphp.dev/docs/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: maintainer
     url: https://frankenphp.dev/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-07
   - field: maintainerType
     url: https://frankenphp.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: category
     url: https://frankenphp.dev/docs/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: basedOn
     url: https://frankenphp.dev/docs/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: language
     url: https://github.com/php/frankenphp
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: runtime
     url: https://frankenphp.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: runtimeMin
     url: https://frankenphp.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: currentMajor
     url: https://github.com/php/frankenphp/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: latestReleaseDate
     url: https://github.com/php/frankenphp/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: license
     url: https://github.com/php/frankenphp
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: licenseModel
     url: https://github.com/php/frankenphp
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://frankenphp.dev/docs/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: renderingModes
     url: https://frankenphp.dev/docs/worker/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: githubStargazers
     url: https://api.github.com/repos/php/frankenphp
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: runsAs
     url: https://frankenphp.dev/docs/docker/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
 ai: authored
 contentStore: null
 databases: null
