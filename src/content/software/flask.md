@@ -25,7 +25,7 @@ licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "3"
 latestReleaseDate: 2026-02-19
-githubStargazers: 74962
+githubStargazers: 74800
 ecosystemsMonthlyDownloads: 136480505
 httpArchiveSites: 613
 dependentRepos: 119058
@@ -33,23 +33,23 @@ dependentPackages: 2451
 social:
   discord: https://discord.gg/pallets
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-07
 sources:
   - field: name
     url: https://flask.palletsprojects.com/en/stable/quickstart/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://flask.palletsprojects.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://github.com/pallets/flask
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://flask.palletsprojects.com/en/stable/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: license
     url: https://github.com/pallets/flask
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: licenseModel
     url: https://github.com/pallets/flask
     checkedAt: 2026-10-19
@@ -58,25 +58,25 @@ sources:
     checkedAt: 2026-10-20
   - field: maintainerType
     url: https://palletsprojects.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: language
     url: https://github.com/pallets/flask
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: runtime
     url: https://pypi.org/pypi/flask/json
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://flask.palletsprojects.com/en/stable/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: installMethod
     url: https://flask.palletsprojects.com/en/stable/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: templating
     url: https://flask.palletsprojects.com/en/stable/quickstart/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: githubStargazers
     url: https://github.com/pallets/flask
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: currentMajor
     url: https://github.com/pallets/flask/releases/tag/3.1.3
     checkedAt: 2026-10-19
@@ -85,7 +85,7 @@ sources:
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://flask.palletsprojects.com/en/stable/deploying/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

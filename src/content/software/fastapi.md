@@ -24,7 +24,7 @@ licenseModel: open-source
 license: MIT
 currentMajor: "0"
 latestReleaseDate: 2026-10-18
-githubStargazers: 103242
+githubStargazers: 105338
 ecosystemsMonthlyDownloads: 381578963
 dependentRepos: 43608
 dependentPackages: 2920
@@ -32,35 +32,35 @@ social:
   bluesky: https://bsky.app/profile/fastapi.tiangolo.com
   discord: https://discord.com/invite/VQjSZaeJmf
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-07
 sources:
   - field: name
     url: https://fastapi.tiangolo.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://fastapi.tiangolo.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://github.com/fastapi/fastapi
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://fastapi.tiangolo.com/tutorial/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: license
     url: https://github.com/fastapi/fastapi
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: licenseModel
     url: https://github.com/fastapi/fastapi
     checkedAt: 2026-10-19
   - field: maintainer
     url: https://fastapi.tiangolo.com/help-fastapi/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: maintainerType
     url: https://fastapi.tiangolo.com/help-fastapi/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: language
     url: https://github.com/fastapi/fastapi
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: runtime
     url: https://pypi.org/pypi/fastapi/json
     checkedAt: 2026-10-19
@@ -69,10 +69,10 @@ sources:
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://fastapi.tiangolo.com/fastapi-cli/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: githubStargazers
     url: https://github.com/fastapi/fastapi
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: currentMajor
     url: https://github.com/fastapi/fastapi/releases/tag/0.146.0
     checkedAt: 2026-10-19
@@ -81,7 +81,7 @@ sources:
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://fastapi.tiangolo.com/fastapi-cli/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/pypi.org/packages/fastapi
     checkedAt: 2026-10-25

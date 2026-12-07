@@ -19,52 +19,52 @@ licenseModel: open-source
 license: MIT
 currentMajor: "0"
 latestReleaseDate: 2026-08-08
-githubStargazers: 40099
-npmWeeklyDownloads: 183109275
+githubStargazers: 40296
+npmWeeklyDownloads: 460183322
 dependentRepos: 491246
 dependentPackages: 15949
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-07
 sources:
   - field: urls
     url: https://esbuild.github.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://github.com/evanw/esbuild
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: urls
     url: https://esbuild.github.io/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: category
     url: https://esbuild.github.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: language
     url: https://github.com/evanw/esbuild
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: runtimeMin
     url: https://registry.npmjs.org/esbuild/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: license
     url: https://github.com/evanw/esbuild
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: installMethod
     url: https://esbuild.github.io/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: currentMajor
     url: https://registry.npmjs.org/esbuild/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: latestReleaseDate
     url: https://github.com/evanw/esbuild
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: githubStargazers
     url: https://github.com/evanw/esbuild
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/esbuild
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: runsAs
     url: https://esbuild.github.io/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-07
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/esbuild
     checkedAt: 2026-10-25
