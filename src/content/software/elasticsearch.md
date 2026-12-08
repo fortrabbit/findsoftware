@@ -24,63 +24,63 @@ installMethod: tar.gz archive, deb package, rpm package, docker image, docker co
 licenseModel: open-core
 license: AGPL-3.0-only OR SSPL-1.0 OR Elastic-2.0 (triple license, default for the repository), Elastic License 2.0 (x-pack folder only)
 currentMajor: "9"
-latestReleaseDate: 2026-10-06
-githubStargazers: 78317
+latestReleaseDate: 2026-12-07
+githubStargazers: 78997
 httpArchiveSites: 10700
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-08
 sources:
   - field: urls
     url: https://www.elastic.co/elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://github.com/elastic/elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: maintainer
     url: https://www.elastic.co/legal/privacy-statement
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-08
   - field: maintainerType
     url: https://www.elastic.co/elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: license
     url: https://raw.githubusercontent.com/elastic/elasticsearch/main/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: license
     url: https://raw.githubusercontent.com/elastic/elasticsearch/main/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: licenseModel
     url: https://raw.githubusercontent.com/elastic/elasticsearch/main/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: language
     url: https://github.com/elastic/elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: category
     url: https://www.elastic.co/elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runtime
     url: https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: installMethod
     url: https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: headlessApi
     url: https://www.elastic.co/elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: currentMajor
     url: https://endoflife.date/api/elasticsearch.json
     checkedAt: 2026-10-19
   - field: latestReleaseDate
     url: https://api.github.com/repos/elastic/elasticsearch/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: githubStargazers
     url: https://github.com/elastic/elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runsAs
     url: https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

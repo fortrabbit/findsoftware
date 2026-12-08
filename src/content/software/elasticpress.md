@@ -23,48 +23,48 @@ licenseModel: open-source
 license: GPL-2.0, GPL v2 or later
 currentMajor: "5"
 latestReleaseDate: 2026-09-10
-githubStargazers: 1302
+githubStargazers: 1298
 httpArchiveSites: 725
 wordpressActiveInstalls: 8000
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-08
 sources:
   - field: urls
     url: https://www.elasticpress.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://github.com/10up/ElasticPress
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: maintainer
     url: https://www.elasticpress.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-08
   - field: maintainerType
     url: https://wordpress.org/plugins/elasticpress/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: license
     url: https://github.com/10up/ElasticPress
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: license
     url: https://raw.githubusercontent.com/10up/ElasticPress/develop/elasticpress.php
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: language
     url: https://github.com/10up/ElasticPress
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: category
     url: https://raw.githubusercontent.com/10up/ElasticPress/develop/elasticpress.php
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: basedOn
     url: https://raw.githubusercontent.com/10up/ElasticPress/develop/elasticpress.php
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runtime
     url: https://raw.githubusercontent.com/10up/ElasticPress/develop/elasticpress.php
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runtimeMin
     url: https://api.wordpress.org/plugins/info/1.0/elasticpress.json
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://wordpress.org/plugins/elasticpress/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: currentMajor
     url: https://api.wordpress.org/plugins/info/1.0/elasticpress.json
     checkedAt: 2026-10-19
@@ -73,7 +73,7 @@ sources:
     checkedAt: 2026-10-19
   - field: githubStargazers
     url: https://github.com/10up/ElasticPress
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

@@ -20,23 +20,23 @@ licenseModel: open-source
 license: MIT
 currentMajor: "8"
 latestReleaseDate: 2025-04-04
-githubStargazers: 8452
-npmWeeklyDownloads: 18690908
+githubStargazers: 8542
+npmWeeklyDownloads: 32071955
 contributors: 63
 dependentRepos: 1228
 dependentPackages: 30
 addedAt: 2026-10-28
-checkedAt: 2026-10-19
+checkedAt: 2026-12-08
 sources:
   - field: urls
     url: https://www.embla-carousel.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://api.github.com/repos/davidjerleke/embla-carousel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://www.embla-carousel.com/docs/get-started
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: maintainer
     url: https://api.github.com/repos/davidjerleke/embla-carousel
     checkedAt: 2026-10-19
@@ -45,43 +45,43 @@ sources:
     checkedAt: 2026-10-19
   - field: category
     url: https://www.embla-carousel.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: language
     url: https://api.github.com/repos/davidjerleke/embla-carousel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: installMethod
     url: https://www.embla-carousel.com/docs/get-started/module
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: installMethod
     url: https://www.embla-carousel.com/docs/get-started/cdn
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runsAs
     url: https://www.embla-carousel.com/docs/get-started/module
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: license
     url: https://api.github.com/repos/davidjerleke/embla-carousel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: licenseModel
     url: https://api.github.com/repos/davidjerleke/embla-carousel
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/embla-carousel/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: latestReleaseDate
     url: https://github.com/davidjerleke/embla-carousel/releases/tag/v8.6.0
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: githubStargazers
     url: https://api.github.com/repos/davidjerleke/embla-carousel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: contributors
     url: https://api.github.com/repos/davidjerleke/embla-carousel/contributors
     checkedAt: 2026-10-19
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/embla-carousel
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://www.embla-carousel.com/docs/plugins
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/embla-carousel
     checkedAt: 2026-10-25

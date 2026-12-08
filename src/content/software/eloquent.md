@@ -25,57 +25,57 @@ databases:
 licenseModel: open-source
 license: MIT
 currentMajor: "13"
-latestReleaseDate: 2026-10-15
-githubStargazers: 2774
+latestReleaseDate: 2026-12-01
+githubStargazers: 2772
 packagistDownloads: 58612233
 packagistMonthlyDownloads: 1301340
 dependentRepos: 29173
 dependentPackages: 7980
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-08
 sources:
   - field: urls
     url: https://github.com/illuminate/database
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://laravel.com/framework/docs/eloquent
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: maintainer
     url: https://github.com/illuminate/database
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: basedOn
     url: https://github.com/illuminate/database
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: category
     url: https://github.com/illuminate/database
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: language
     url: https://github.com/illuminate/database
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runtime
     url: https://repo.packagist.org/p2/illuminate/database.json
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://repo.packagist.org/p2/illuminate/database.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: databases
     url: https://github.com/illuminate/database
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: license
     url: https://repo.packagist.org/p2/illuminate/database.json
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://repo.packagist.org/p2/illuminate/database.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/illuminate/database.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: packagistDownloads
     url: https://packagist.org/packages/illuminate/database.json
     checkedAt: 2026-10-19
   - field: githubStargazers
     url: https://api.github.com/repos/illuminate/database
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/illuminate%2Fdatabase
     checkedAt: 2026-10-25
