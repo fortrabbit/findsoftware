@@ -17,52 +17,52 @@ licenseModel: open-source
 license: Apache-2.0
 currentMajor: "0"
 latestReleaseDate: 2026-10-08
-githubStargazers: 36083
-npmWeeklyDownloads: 17780040
+githubStargazers: 36627
+npmWeeklyDownloads: 52978055
 dependentRepos: 2870
 dependentPackages: 111
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-08
 sources:
   - field: urls
     url: https://github.com/drizzle-team/drizzle-orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://github.com/drizzle-team/drizzle-orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://orm.drizzle.team/docs/get-started
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: maintainer
     url: https://github.com/drizzle-team/drizzle-orm
     checkedAt: 2026-10-19
   - field: category
     url: https://orm.drizzle.team
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: language
     url: https://github.com/drizzle-team/drizzle-orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: license
     url: https://github.com/drizzle-team/drizzle-orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: licenseModel
     url: https://orm.drizzle.team
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: currentMajor
     url: https://registry.npmjs.org/drizzle-orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: latestReleaseDate
     url: https://registry.npmjs.org/drizzle-orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: installMethod
     url: https://orm.drizzle.team/docs/get-started
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: githubStargazers
     url: https://api.github.com/repos/drizzle-team/drizzle-orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/drizzle-orm
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/drizzle-orm
     checkedAt: 2026-10-25

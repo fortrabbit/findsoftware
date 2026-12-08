@@ -22,78 +22,78 @@ licenseModel: open-source
 license: MIT
 currentMajor: "8"
 latestReleaseDate: 2026-05-18
-githubStargazers: 11115
-packagistDownloads: 29661128
+githubStargazers: 11126
+packagistDownloads: 31389440
 contributors: 479
 packagistMonthlyDownloads: 848377
 dependentRepos: 912
 dependentPackages: 189
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-08
 sources:
   - field: urls
     url: https://deployer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://api.github.com/repos/deployphp/deployer
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://deployer.org/docs/8.x/getting-started
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: maintainer
     url: https://github.com/deployphp/deployer/blob/HEAD/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-08
   - field: maintainerType
     url: https://api.github.com/repos/deployphp/deployer
     checkedAt: 2026-10-19
   - field: category
     url: https://deployer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: language
     url: https://api.github.com/repos/deployphp/deployer
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runtime
     url: https://repo.packagist.org/p2/deployer/deployer.json
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://repo.packagist.org/p2/deployer/deployer.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: installMethod
     url: https://deployer.org/docs/8.x/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: installMethod
     url: https://deployer.org/docs/8.x/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: installMethod
     url: https://deployer.org/docs/8.x/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runsAs
     url: https://deployer.org/docs/8.x/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: license
     url: https://api.github.com/repos/deployphp/deployer
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: licenseModel
     url: https://api.github.com/repos/deployphp/deployer
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://repo.packagist.org/p2/deployer/deployer.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: latestReleaseDate
     url: https://api.github.com/repos/deployphp/deployer/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: githubStargazers
     url: https://api.github.com/repos/deployphp/deployer
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: contributors
     url: https://api.github.com/repos/deployphp/deployer/contributors
     checkedAt: 2026-10-19
   - field: packagistDownloads
     url: https://packagist.org/packages/deployer/deployer.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: packagistDownloads
     url: https://packagist.org/packages/deployer/deployer.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/deployer%2Fdeployer
     checkedAt: 2026-10-25

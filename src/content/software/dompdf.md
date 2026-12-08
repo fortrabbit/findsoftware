@@ -24,72 +24,72 @@ licenseModel: open-source
 license: LGPL-2.1
 currentMajor: "3"
 latestReleaseDate: 2026-07-20
-githubStargazers: 11198
-packagistDownloads: 218979915
+githubStargazers: 11225
+packagistDownloads: 245557184
 contributors: 176
 packagistMonthlyDownloads: 11395011
 dependentRepos: 22012
 dependentPackages: 555
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-08
 sources:
   - field: urls
     url: https://dompdf.github.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://api.github.com/repos/dompdf/dompdf
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://github.com/dompdf/dompdf/blob/v3.1.6/README.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: maintainer
     url: https://dompdf.github.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: maintainerType
     url: https://api.github.com/repos/dompdf/dompdf
     checkedAt: 2026-10-19
   - field: category
     url: https://dompdf.github.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: language
     url: https://api.github.com/repos/dompdf/dompdf
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runtime
     url: https://dompdf.github.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runtimeMin
     url: https://repo.packagist.org/p2/dompdf/dompdf.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: installMethod
     url: https://github.com/dompdf/dompdf/blob/v3.1.6/README.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runsAs
     url: https://github.com/dompdf/dompdf/blob/v3.1.6/README.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: license
     url: https://api.github.com/repos/dompdf/dompdf
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: licenseModel
     url: https://api.github.com/repos/dompdf/dompdf
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://repo.packagist.org/p2/dompdf/dompdf.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: latestReleaseDate
     url: https://api.github.com/repos/dompdf/dompdf/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: githubStargazers
     url: https://api.github.com/repos/dompdf/dompdf
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: contributors
     url: https://api.github.com/repos/dompdf/dompdf/contributors
     checkedAt: 2026-10-19
   - field: packagistDownloads
     url: https://packagist.org/packages/dompdf/dompdf.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: packagistDownloads
     url: https://packagist.org/packages/dompdf/dompdf.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/dompdf%2Fdompdf
     checkedAt: 2026-10-25

@@ -22,9 +22,9 @@ installMethod: npm, pnpm, yarn, bun, deno
 licenseModel: open-source
 license: MIT
 currentMajor: "5"
-latestReleaseDate: 2026-10-13
-githubStargazers: 42625
-npmWeeklyDownloads: 667604
+latestReleaseDate: 2026-11-26
+githubStargazers: 43140
+npmWeeklyDownloads: 1538463
 contributors: 308
 httpArchiveSites: 212
 dependentRepos: 15629
@@ -32,17 +32,17 @@ dependentPackages: 422
 social:
   discord: https://daisyui.com/discord/
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-08
 sources:
   - field: urls
     url: https://daisyui.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://github.com/saadeghi/daisyui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: urls
     url: https://daisyui.com/docs/install/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: firstRelease
     url: https://registry.npmjs.org/daisyui
     checkedAt: 2026-10-19
@@ -54,40 +54,40 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/saadeghi/daisyui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: category
     url: https://daisyui.com/docs/install/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: basedOn
     url: https://daisyui.com/docs/install/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: runtime
     url: https://daisyui.com/docs/install/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: installMethod
     url: https://daisyui.com/docs/install/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: license
     url: https://github.com/saadeghi/daisyui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: licenseModel
     url: https://github.com/saadeghi/daisyui
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/daisyui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: latestReleaseDate
-    url: https://github.com/saadeghi/daisyui/releases/tag/v5.7.50
-    checkedAt: 2026-10-19
+    url: https://github.com/saadeghi/daisyui/releases/tag/v5.8.3
+    checkedAt: 2026-12-08
   - field: githubStargazers
     url: https://github.com/saadeghi/daisyui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: contributors
     url: https://github.com/saadeghi/daisyui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/daisyui
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-08
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
