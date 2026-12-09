@@ -19,57 +19,57 @@ installMethod: Hugo Module, NPM package, Git submodule or clone
 licenseModel: open-source
 license: Apache-2.0
 currentMajor: "0"
-latestReleaseDate: 2026-10-08
-githubStargazers: 2975
+latestReleaseDate: 2026-11-01
+githubStargazers: 2977
 contributors: 190
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-09
 sources:
   - field: urls
     url: https://docsy.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://github.com/docsy/docsy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://www.docsy.dev/docs/get-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainer
     url: https://docsy.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainerType
     url: https://docsy.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: parent
     url: https://docsy.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: language
     url: https://github.com/docsy/docsy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: category
     url: https://docsy.dev/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: basedOn
     url: https://www.docsy.dev/docs/get-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: installMethod
     url: https://www.docsy.dev/docs/get-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: license
     url: https://github.com/docsy/docsy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: licenseModel
     url: https://github.com/docsy/docsy
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://github.com/docsy/docsy/releases/tag/v0.18.0
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: latestReleaseDate
-    url: https://github.com/docsy/docsy/releases/tag/v0.18.0
-    checkedAt: 2026-10-19
+    url: https://github.com/docsy/docsy/releases/tag/v0.18.1
+    checkedAt: 2026-12-09
   - field: githubStargazers
     url: https://github.com/docsy/docsy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: contributors
     url: https://github.com/docsy/docsy
     checkedAt: 2026-10-19
