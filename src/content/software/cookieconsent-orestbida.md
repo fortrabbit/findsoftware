@@ -21,63 +21,63 @@ installMethod: npm, yarn, cdn
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2025-02-04
-githubStargazers: 5713
-npmWeeklyDownloads: 298382
-contributors: 29
+latestReleaseDate: 2026-12-05
+githubStargazers: 5802
+npmWeeklyDownloads: 857388
+contributors: 33
 dependentRepos: 82
 dependentPackages: 16
 addedAt: 2026-10-28
-checkedAt: 2026-10-19
+checkedAt: 2026-12-09
 sources:
   - field: urls
     url: https://cookieconsent.orestbida.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://api.github.com/repos/orestbida/cookieconsent
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://cookieconsent.orestbida.com/essential/getting-started.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainer
     url: https://cookieconsent.orestbida.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainerType
     url: https://cookieconsent.orestbida.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: category
     url: https://cookieconsent.orestbida.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: language
     url: https://api.github.com/repos/orestbida/cookieconsent
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: installMethod
     url: https://cookieconsent.orestbida.com/essential/getting-started.html
     checkedAt: 2026-10-19
   - field: runsAs
     url: https://cookieconsent.orestbida.com/essential/getting-started.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: license
     url: https://api.github.com/repos/orestbida/cookieconsent
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: licenseModel
     url: https://cookieconsent.orestbida.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: currentMajor
     url: https://cookieconsent.orestbida.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: latestReleaseDate
     url: https://registry.npmjs.org/vanilla-cookieconsent
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: githubStargazers
     url: https://api.github.com/repos/orestbida/cookieconsent
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: contributors
     url: https://api.github.com/repos/orestbida/cookieconsent/contributors?anon=true
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/vanilla-cookieconsent
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/vanilla-cookieconsent
     checkedAt: 2026-10-25

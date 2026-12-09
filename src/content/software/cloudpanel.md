@@ -18,55 +18,55 @@ licenseModel: commercial
 license: MGT-COMMERCE License Terms (proprietary)
 currentMajor: "2"
 latestReleaseDate: 2026-07-01
-githubStargazers: 1880
+githubStargazers: 1922
 social:
   x: https://twitter.com/cloudpanel_io
   discord: https://discord.cloudpanel.io
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-09
 sources:
   - field: urls
     url: https://www.cloudpanel.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://github.com/cloudpanel-io/cloudpanel-ce
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://www.cloudpanel.io/docs/v2/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainer
     url: https://www.cloudpanel.io/imprint/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainerType
     url: https://www.cloudpanel.io/imprint/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: hqCountry
     url: https://www.cloudpanel.io/license-terms/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: category
     url: https://www.cloudpanel.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: installMethod
     url: https://www.cloudpanel.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: license
     url: https://www.cloudpanel.io/license-terms/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: licenseModel
     url: https://www.cloudpanel.io/license-terms/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://www.cloudpanel.io/pricing/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: currentMajor
     url: https://www.cloudpanel.io/docs/v2/changelog/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: latestReleaseDate
     url: https://github.com/cloudpanel-io/cloudpanel-ce/releases/tag/v2.5.4
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: githubStargazers
     url: https://github.com/cloudpanel-io/cloudpanel-ce
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
 ai: authored
 contentStore: null
 databases: null

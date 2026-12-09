@@ -23,36 +23,36 @@ installMethod: snap, pip, docker
 licenseModel: open-source
 license: Apache-2.0
 currentMajor: "5"
-latestReleaseDate: 2026-09-01
-githubStargazers: 33278
-contributors: 560
+latestReleaseDate: 2026-12-09
+githubStargazers: 33373
+contributors: 571
 ecosystemsMonthlyDownloads: 451623
 dependentRepos: 470
 dependentPackages: 111
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-09
 sources:
   - field: urls
     url: https://certbot.eff.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://api.github.com/repos/certbot/certbot
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://eff-certbot.readthedocs.io/en/stable/install.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainer
     url: https://www.eff.org/about
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainerType
     url: https://www.eff.org/about
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: category
     url: https://certbot.eff.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: language
     url: https://api.github.com/repos/certbot/certbot
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: runtime
     url: https://pypi.org/pypi/certbot/json
     checkedAt: 2026-10-19
@@ -61,28 +61,28 @@ sources:
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://eff-certbot.readthedocs.io/en/stable/install.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: license
     url: https://raw.githubusercontent.com/certbot/certbot/main/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: licenseModel
     url: https://raw.githubusercontent.com/certbot/certbot/main/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: currentMajor
     url: https://api.github.com/repos/certbot/certbot/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: latestReleaseDate
     url: https://api.github.com/repos/certbot/certbot/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: githubStargazers
     url: https://api.github.com/repos/certbot/certbot
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: contributors
     url: https://api.github.com/repos/certbot/certbot/contributors?anon=true
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: runsAs
     url: https://eff-certbot.readthedocs.io/en/stable/using.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-09
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/pypi.org/packages/certbot
     checkedAt: 2026-10-25

@@ -21,57 +21,57 @@ installMethod: binary download, docker
 licenseModel: open-source
 license: Apache-2.0
 currentMajor: "6"
-latestReleaseDate: 2026-09-29
-githubStargazers: 10888
+latestReleaseDate: 2026-12-06
+githubStargazers: 11083
 contributors: 53
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-09
 sources:
   - field: urls
     url: https://centrifugal.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://github.com/centrifugal/centrifugo
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://centrifugal.dev/docs/getting-started/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: license
     url: https://github.com/centrifugal/centrifugo
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: licenseModel
     url: https://centrifugal.dev/docs/getting-started/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: category
     url: https://centrifugal.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: language
     url: https://github.com/centrifugal/centrifugo
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: runtime
     url: https://centrifugal.dev/docs/getting-started/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: installMethod
     url: https://centrifugal.dev/docs/getting-started/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: runsAs
     url: https://centrifugal.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainer
     url: https://centrifugal.dev/docs/getting-started/introduction
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: currentMajor
     url: https://github.com/centrifugal/centrifugo/releases
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: latestReleaseDate
     url: https://github.com/centrifugal/centrifugo/releases
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: githubStargazers
     url: https://github.com/centrifugal/centrifugo
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: contributors
     url: https://github.com/centrifugal/centrifugo
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
 ai: authored
 packagistDownloads: null
 npmWeeklyDownloads: null
