@@ -19,54 +19,54 @@ installMethod: docker, manual
 licenseModel: open-source
 license: MIT
 currentMajor: "2"
-latestReleaseDate: 2026-10-06
-githubStargazers: 7805
+latestReleaseDate: 2026-10-29
+githubStargazers: 7959
 contributors: 242
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-09
 sources:
   - field: urls
     url: https://btcpayserver.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://github.com/btcpayserver/btcpayserver
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://docs.btcpayserver.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: license
     url: https://github.com/btcpayserver/btcpayserver
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: licenseModel
     url: https://docs.btcpayserver.org/Deployment/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: category
     url: https://btcpayserver.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: language
     url: https://github.com/btcpayserver/btcpayserver
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: installMethod
     url: https://docs.btcpayserver.org/Deployment/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: databases
     url: https://docs.btcpayserver.org/Docker/architecture/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: runsAs
     url: https://docs.btcpayserver.org/Docker/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainer
     url: https://github.com/btcpayserver/btcpayserver
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://github.com/btcpayserver/btcpayserver/releases
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: latestReleaseDate
     url: https://github.com/btcpayserver/btcpayserver/releases
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: githubStargazers
     url: https://github.com/btcpayserver/btcpayserver
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: contributors
     url: https://github.com/btcpayserver/btcpayserver
     checkedAt: 2026-10-19

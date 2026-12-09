@@ -23,66 +23,66 @@ installMethod: debian-ubuntu-packages, docker-image, homebrew, freebsd-port, bui
 licenseModel: open-source
 license: Apache-2.0
 currentMajor: "2"
-latestReleaseDate: 2026-10-03
-githubStargazers: 78141
+latestReleaseDate: 2026-11-05
+githubStargazers: 80140
 httpArchiveSites: 11777
 social:
   x: https://twitter.com/caddyserver
   forum: https://caddy.community
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-09
 sources:
   - field: name
     url: https://caddyserver.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://github.com/caddyserver/caddy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://github.com/caddyserver/caddy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://caddyserver.com/docs/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainer
     url: https://caddyserver.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: maintainerType
     url: https://caddyserver.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: category
     url: https://caddyserver.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: language
     url: https://github.com/caddyserver/caddy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: runtime
     url: https://caddyserver.com/docs/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: currentMajor
     url: https://endoflife.date/api/caddy.json
     checkedAt: 2026-10-19
   - field: latestReleaseDate
     url: https://github.com/caddyserver/caddy/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: license
     url: https://github.com/caddyserver/caddy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: licenseModel
     url: https://caddyserver.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: installMethod
     url: https://caddyserver.com/docs/install
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://caddyserver.com/docs/modules
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: githubStargazers
     url: https://api.github.com/repos/caddyserver/caddy
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: runsAs
     url: https://caddyserver.com/docs/getting-started
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

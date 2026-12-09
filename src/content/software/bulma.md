@@ -18,8 +18,8 @@ licenseModel: open-source
 license: MIT
 currentMajor: "1"
 latestReleaseDate: 2025-04-19
-githubStargazers: 50038
-npmWeeklyDownloads: 171571
+githubStargazers: 50022
+npmWeeklyDownloads: 600700
 contributors: 382
 httpArchiveSites: 2241
 dependentRepos: 64999
@@ -27,17 +27,17 @@ dependentPackages: 1694
 social:
   x: https://twitter.com/bulmaio
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-09
 sources:
   - field: urls
     url: https://bulma.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://github.com/jgthms/bulma
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://bulma.io/documentation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: firstRelease
     url: https://registry.npmjs.org/bulma
     checkedAt: 2026-10-19
@@ -49,34 +49,34 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/jgthms/bulma
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: category
     url: https://bulma.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: installMethod
     url: https://bulma.io/documentation/start/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: license
     url: https://github.com/jgthms/bulma
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: licenseModel
     url: https://github.com/jgthms/bulma
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/bulma
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: latestReleaseDate
     url: https://github.com/jgthms/bulma/releases/tag/1.0.4
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: githubStargazers
     url: https://github.com/jgthms/bulma
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: contributors
     url: https://github.com/jgthms/bulma
     checkedAt: 2026-10-19
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/bulma
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

@@ -18,32 +18,32 @@ installMethod: npm
 licenseModel: open-source
 license: Apache-2.0
 currentMajor: "11"
-latestReleaseDate: 2026-10-07
-githubStargazers: 9558
-npmWeeklyDownloads: 84207
+latestReleaseDate: 2026-12-03
+githubStargazers: 9682
+npmWeeklyDownloads: 200839
 contributors: 377
 dependentRepos: 102
 dependentPackages: 164
 social:
   x: https://x.com/_carbondesign
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-09
 sources:
   - field: urls
     url: https://github.com/carbon-design-system/carbon
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://github.com/carbon-design-system/carbon
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: urls
     url: https://carbondesignsystem.com/developing/frameworks/react/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: firstRelease
     url: https://registry.npmjs.org/@carbon/react
     checkedAt: 2026-10-19
   - field: maintainer
     url: https://www.ibm.com/legal
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-09
   - field: maintainerType
     url: https://github.com/carbon-design-system/carbon
     checkedAt: 2026-10-19
@@ -52,34 +52,34 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/carbon-design-system/carbon
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: category
     url: https://carbondesignsystem.com/developing/get-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: installMethod
     url: https://carbondesignsystem.com/developing/frameworks/react/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: license
     url: https://github.com/carbon-design-system/carbon
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: licenseModel
     url: https://github.com/carbon-design-system/carbon
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://carbondesignsystem.com/developing/get-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: latestReleaseDate
-    url: https://github.com/carbon-design-system/carbon/releases/tag/v11.118.0
-    checkedAt: 2026-10-19
+    url: https://github.com/carbon-design-system/carbon/releases/tag/v11.122.1
+    checkedAt: 2026-12-09
   - field: githubStargazers
     url: https://github.com/carbon-design-system/carbon
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: contributors
     url: https://github.com/carbon-design-system/carbon
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@carbon/react
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-09
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40carbon%2Freact
     checkedAt: 2026-10-25
