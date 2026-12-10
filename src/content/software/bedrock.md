@@ -25,66 +25,66 @@ installMethod: composer create-project, git clone
 licenseModel: open-source
 license: MIT
 currentMajor: "1"
-latestReleaseDate: 2026-10-06
-githubStargazers: 6577
-packagistDownloads: 492954
+latestReleaseDate: 2026-11-18
+githubStargazers: 6587
+packagistDownloads: 507746
 packagistMonthlyDownloads: 8796
 dependentRepos: 8
 dependentPackages: 3
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-10
 sources:
   - field: urls
     url: https://roots.io/bedrock/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://github.com/roots/bedrock
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://roots.io/bedrock/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: maintainer
     url: https://github.com/roots/bedrock/blob/HEAD/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-10
   - field: maintainerType
     url: https://roots.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: license
     url: https://github.com/roots/bedrock
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: language
     url: https://github.com/roots/bedrock
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: category
     url: https://roots.io/bedrock/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: basedOn
     url: https://roots.io/bedrock/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runtime
     url: https://repo.packagist.org/p2/roots/bedrock.json
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://repo.packagist.org/p2/roots/bedrock.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: installMethod
     url: https://roots.io/bedrock/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: currentMajor
     url: https://repo.packagist.org/p2/roots/bedrock.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: latestReleaseDate
     url: https://api.github.com/repos/roots/bedrock/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: githubStargazers
     url: https://github.com/roots/bedrock
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: packagistDownloads
     url: https://packagist.org/packages/roots/bedrock.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runsAs
     url: https://roots.io/bedrock/docs/installation/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/roots%2Fbedrock
     checkedAt: 2026-10-25

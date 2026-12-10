@@ -34,10 +34,10 @@ installMethod: composer create-project bagisto/bagisto; git clone with composer 
 licenseModel: open-source
 license: MIT
 currentMajor: "2"
-latestReleaseDate: 2026-10-06
-githubStargazers: 28255
-packagistDownloads: 180984
-contributors: 268
+latestReleaseDate: 2026-11-18
+githubStargazers: 28511
+packagistDownloads: 5970
+contributors: 330
 packagistMonthlyDownloads: 2661
 dependentRepos: 6
 dependentPackages: 4
@@ -47,23 +47,23 @@ social:
   youtube: https://www.youtube.com/c/Bagisto/
   facebook: https://www.facebook.com/groups/bagisto/
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-10
 sources:
   - field: urls
     url: https://api.github.com/repos/bagisto/bagisto
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://api.github.com/repos/bagisto/bagisto
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://github.com/bagisto/bagisto
     checkedAt: 2026-10-19
   - field: maintainer
     url: https://webkul.com/about/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-10
   - field: maintainerType
     url: https://bagisto.com/en/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: category
     url: https://github.com/bagisto/bagisto
     checkedAt: 2026-10-19
@@ -72,49 +72,49 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://api.github.com/repos/bagisto/bagisto
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runtime
     url: https://devdocs.bagisto.com/getting-started/installation.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runtimeMin
     url: https://repo.packagist.org/p2/bagisto/bagisto.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: databases
     url: https://devdocs.bagisto.com/getting-started/installation.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: installMethod
     url: https://devdocs.bagisto.com/getting-started/installation.html
     checkedAt: 2026-10-19
   - field: adminUi
     url: https://bagisto.com/en/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: license
     url: https://api.github.com/repos/bagisto/bagisto
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: licenseModel
     url: https://github.com/bagisto/bagisto
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://api.github.com/repos/bagisto/bagisto/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: latestReleaseDate
     url: https://api.github.com/repos/bagisto/bagisto/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: githubStargazers
     url: https://api.github.com/repos/bagisto/bagisto
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: contributors
     url: https://api.github.com/repos/bagisto/bagisto/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-22
+    checkedAt: 2026-12-10
   - field: packagistDownloads
     url: https://packagist.org/packages/bagisto/bagisto.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://bagisto.com/en/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runsAs
     url: https://devdocs.bagisto.com/getting-started/installation.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/bagisto%2Fbagisto
     checkedAt: 2026-10-25
