@@ -23,32 +23,32 @@ runsAs:
 installMethod: docker compose, kubernetes
 licenseModel: open-core
 license: MIT
-latestReleaseDate: 2026-10-14
-githubStargazers: 26005
+latestReleaseDate: 2026-12-03
+githubStargazers: 26628
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-10
 sources:
   - field: name
     url: https://goauthentik.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://goauthentik.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://github.com/goauthentik/authentik
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://docs.goauthentik.io/install-config/install/docker-compose/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: license
     url: https://github.com/goauthentik/authentik/blob/version/2026.8.4/LICENSE
     checkedAt: 2026-10-19
   - field: licenseModel
     url: https://goauthentik.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: language
     url: https://github.com/goauthentik/authentik
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runtime
     url: https://github.com/goauthentik/authentik/blob/version/2026.8.4/pyproject.toml
     checkedAt: 2026-10-19
@@ -57,28 +57,28 @@ sources:
     checkedAt: 2026-10-19
   - field: installMethod
     url: https://docs.goauthentik.io/install-config/install/docker-compose/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: installMethod
     url: https://docs.goauthentik.io/install-config/install/docker-compose/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: maintainer
     url: https://goauthentik.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: maintainerType
     url: https://goauthentik.io
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://goauthentik.io/pricing/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: latestReleaseDate
-    url: https://github.com/goauthentik/authentik/releases/tag/version/2026.8.4
-    checkedAt: 2026-10-19
+    url: https://github.com/goauthentik/authentik/releases/tag/version/2026.11.0
+    checkedAt: 2026-12-10
   - field: githubStargazers
     url: https://github.com/goauthentik/authentik
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runsAs
     url: https://docs.goauthentik.io/install-config/install/docker-compose/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
 ai: authored
 contentStore: null
 databases: null

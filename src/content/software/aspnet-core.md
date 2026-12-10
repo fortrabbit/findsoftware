@@ -24,10 +24,10 @@ installMethod: dotnet new
 licenseModel: open-source
 license: MIT
 currentMajor: "10"
-latestReleaseDate: 2026-10-13
-githubStargazers: 38475
+latestReleaseDate: 2026-12-08
+githubStargazers: 38564
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-10
 sources:
   - field: name
     url: https://asp.net
@@ -37,49 +37,49 @@ sources:
     checkedAt: 2026-10-19
   - field: urls
     url: https://github.com/dotnet/aspnetcore
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://learn.microsoft.com/en-us/aspnet/core/introduction-to-aspnet-core
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: license
     url: https://github.com/dotnet/aspnetcore
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: license
     url: https://github.com/dotnet/aspnetcore/blob/v10.0.13/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: licenseModel
     url: https://asp.net
     checkedAt: 2026-10-19
   - field: maintainer
     url: https://github.com/dotnet/aspnetcore/blob/v10.0.13/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: maintainerType
     url: https://github.com/dotnet/aspnetcore/blob/v10.0.13/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: language
     url: https://github.com/dotnet/aspnetcore
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runtime
     url: https://learn.microsoft.com/en-us/aspnet/core/release-notes/aspnetcore-10.0
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runtimeMin
     url: https://learn.microsoft.com/en-us/aspnet/core/release-notes/aspnetcore-10.0
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: installMethod
     url: https://learn.microsoft.com/en-us/aspnet/core/getting-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: templating
     url: https://asp.net
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://github.com/dotnet/aspnetcore/releases/tag/v10.0.13
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: latestReleaseDate
-    url: https://github.com/dotnet/aspnetcore/releases/tag/v10.0.13
-    checkedAt: 2026-10-19
+    url: https://github.com/dotnet/aspnetcore/releases/tag/v10.0.16
+    checkedAt: 2026-12-10
   - field: githubStargazers
     url: https://github.com/dotnet/aspnetcore
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runsAs
     url: https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/
     checkedAt: 2026-10-19

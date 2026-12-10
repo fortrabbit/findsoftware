@@ -22,52 +22,52 @@ licenseModel: open-source
 license: GPL-2.0, GPL-2.0-or-later
 currentMajor: "1"
 latestReleaseDate: 2026-10-14
-githubStargazers: 1051
+githubStargazers: 1054
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-10
 sources:
   - field: urls
     url: https://backdropcms.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://github.com/backdrop/backdrop
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://docs.backdropcms.org/documentation/system-requirements
     checkedAt: 2026-10-19
   - field: license
     url: https://raw.githubusercontent.com/backdrop/backdrop/1.x/LICENSE.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: license
     url: https://raw.githubusercontent.com/backdrop/backdrop/1.x/README.md
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: language
     url: https://github.com/backdrop/backdrop
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: category
     url: https://backdropcms.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runtime
     url: https://raw.githubusercontent.com/backdrop/backdrop/1.x/core/includes/bootstrap.inc
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runtimeMin
     url: https://raw.githubusercontent.com/backdrop/backdrop/1.x/core/includes/bootstrap.inc
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: installMethod
     url: https://backdropcms.org/download
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: currentMajor
     url: https://api.github.com/repos/backdrop/backdrop/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: latestReleaseDate
     url: https://api.github.com/repos/backdrop/backdrop/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: githubStargazers
     url: https://github.com/backdrop/backdrop
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runsAs
     url: https://backdropcms.org/download
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
 ai: authored
 npmWeeklyDownloads: null
 ---

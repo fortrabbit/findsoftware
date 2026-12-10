@@ -33,77 +33,77 @@ licenseModel: open-source
 license: GPL-3.0-or-later, GPL-3.0
 currentMajor: "1"
 latestReleaseDate: 2026-08-07
-githubStargazers: 732
+githubStargazers: 743
 contributors: 52
 social:
   x: https://x.com/Azuriom
   discord: https://azuriom.com/discord
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-10
 sources:
   - field: urls
     url: https://api.github.com/repos/Azuriom/Azuriom
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://api.github.com/repos/Azuriom/Azuriom
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://azuriom.com/docs
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: installMethod
     url: https://azuriom.com/docs/installation
     checkedAt: 2026-10-19
   - field: maintainer
     url: https://azuriom.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: category
     url: https://azuriom.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: basedOn
     url: https://api.github.com/repos/Azuriom/Azuriom/contents/composer.json?ref=v1.2.13
     checkedAt: 2026-10-19
   - field: language
     url: https://api.github.com/repos/Azuriom/Azuriom
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runtime
     url: https://azuriom.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runtimeMin
     url: https://api.github.com/repos/Azuriom/Azuriom/contents/composer.json?ref=v1.2.13
     checkedAt: 2026-10-19
   - field: databases
     url: https://azuriom.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: adminUi
     url: https://azuriom.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://azuriom.com/docs
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: license
     url: https://api.github.com/repos/Azuriom/Azuriom/contents/composer.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: license
     url: https://api.github.com/repos/Azuriom/Azuriom
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: licenseModel
     url: https://azuriom.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: currentMajor
     url: https://api.github.com/repos/Azuriom/Azuriom/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: latestReleaseDate
     url: https://api.github.com/repos/Azuriom/Azuriom/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: githubStargazers
     url: https://api.github.com/repos/Azuriom/Azuriom
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: contributors
     url: https://api.github.com/repos/Azuriom/Azuriom/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: runsAs
     url: https://azuriom.com/docs/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
 ai: authored
 npmWeeklyDownloads: null
 ---
