@@ -20,22 +20,22 @@ licenseModel: open-source
 license: MIT
 currentMajor: "5"
 latestReleaseDate: 2025-09-11
-githubStargazers: 14748
-npmWeeklyDownloads: 51033
+githubStargazers: 14750
+npmWeeklyDownloads: 77626
 contributors: 91
 dependentRepos: 11027
 dependentPackages: 178
 social:
   x: https://twitter.com/bootswatch
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-10
 sources:
   - field: urls
     url: https://bootswatch.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: urls
     url: https://github.com/thomaspark/bootswatch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: firstRelease
     url: https://registry.npmjs.org/bootswatch
     checkedAt: 2026-10-19
@@ -47,37 +47,37 @@ sources:
     checkedAt: 2026-10-19
   - field: language
     url: https://github.com/thomaspark/bootswatch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: category
     url: https://bootswatch.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: basedOn
     url: https://bootswatch.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: installMethod
     url: https://bootswatch.com/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: license
     url: https://github.com/thomaspark/bootswatch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: licenseModel
     url: https://github.com/thomaspark/bootswatch
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/bootswatch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: latestReleaseDate
     url: https://registry.npmjs.org/bootswatch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: githubStargazers
     url: https://github.com/thomaspark/bootswatch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: contributors
     url: https://github.com/thomaspark/bootswatch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/bootswatch
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-10
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/bootswatch
     checkedAt: 2026-10-25
