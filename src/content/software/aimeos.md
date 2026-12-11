@@ -23,70 +23,70 @@ runsAs:
 installMethod: composer create-project, laravel package
 licenseModel: open-source
 license: MIT, LGPL-3.0-or-later
-latestReleaseDate: 2026-10-05
-githubStargazers: 5463
-packagistDownloads: 109968
+latestReleaseDate: 2026-12-08
+githubStargazers: 5483
+packagistDownloads: 110558
 packagistMonthlyDownloads: 217
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-11
 sources:
   - field: urls
     url: https://api.github.com/repos/aimeos/aimeos-core
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://github.com/aimeos/aimeos
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://github.com/aimeos/aimeos-core
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://aimeos.org/docs/latest/laravel/setup/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: license
     url: https://raw.githubusercontent.com/aimeos/aimeos/master/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: license
     url: https://raw.githubusercontent.com/aimeos/aimeos-core/master/LICENSE
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: language
     url: https://github.com/aimeos/aimeos-core
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: language
     url: https://github.com/aimeos/aimeos
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: category
     url: https://raw.githubusercontent.com/aimeos/aimeos/master/composer.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: basedOn
     url: https://raw.githubusercontent.com/aimeos/aimeos/master/composer.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runtime
     url: https://aimeos.org/docs/latest/laravel/setup/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runtimeMin
     url: https://aimeos.org/docs/latest/laravel/setup/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: installMethod
     url: https://aimeos.org/docs/latest/laravel/setup/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/aimeos/aimeos.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: githubStargazers
     url: https://github.com/aimeos/aimeos
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: githubStargazers
     url: https://github.com/aimeos/aimeos-core
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: packagistDownloads
     url: https://packagist.org/packages/aimeos/aimeos.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: packagistDownloads
     url: https://packagist.org/packages/aimeos/aimeos-core.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runsAs
     url: https://aimeos.org/docs/latest/laravel/setup/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: packagistMonthlyDownloads
     url: https://packagist.org/packages/aimeos/aimeos/stats.json
     checkedAt: 2026-10-25

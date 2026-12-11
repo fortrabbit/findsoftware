@@ -17,7 +17,7 @@ runtime:
 hosting:
   - node
   - static
-runtimeMin: node 14
+runtimeMin: node 22
 templating: nunjucks
 i18n: inbuilt localization
 runsAs:
@@ -26,75 +26,75 @@ installMethod: npx create-amagaki (new project); npm install --save @amagaki/ama
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2025-11-20
+latestReleaseDate: 2026-12-02
 githubStargazers: 36
-npmWeeklyDownloads: 123
-contributors: 8
+npmWeeklyDownloads: 556
+contributors: 9
 dependentRepos: 11
 dependentPackages: 9
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-11
 sources:
   - field: urls
     url: https://api.github.com/repos/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://api.github.com/repos/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://amagaki.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: maintainer
     url: https://blinkk.com/terms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: maintainerType
     url: https://amagaki.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: category
     url: https://github.com/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: language
     url: https://api.github.com/repos/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runtime
     url: https://github.com/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runtimeMin
     url: https://registry.npmjs.org/@amagaki/amagaki/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: templating
     url: https://github.com/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: installMethod
     url: https://github.com/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: i18n
     url: https://github.com/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: license
     url: https://api.github.com/repos/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: licenseModel
     url: https://amagaki.dev
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: currentMajor
     url: https://registry.npmjs.org/@amagaki/amagaki/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: latestReleaseDate
     url: https://api.github.com/repos/blinkk/amagaki/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: githubStargazers
     url: https://api.github.com/repos/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: contributors
     url: https://api.github.com/repos/blinkk/amagaki/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@amagaki/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runsAs
     url: https://github.com/blinkk/amagaki
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40amagaki%2Famagaki
     checkedAt: 2026-10-25

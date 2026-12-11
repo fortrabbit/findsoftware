@@ -30,21 +30,21 @@ installMethod: single PHP file download
 licenseModel: open-source
 license: Apache-2.0, GPL-2.0-only
 currentMajor: "6"
-latestReleaseDate: 2026-10-10
-githubStargazers: 7919
-packagistDownloads: 3061779
+latestReleaseDate: 2026-12-04
+githubStargazers: 7985
+packagistDownloads: 3107667
 packagistMonthlyDownloads: 21595
 dependentRepos: 94
 dependentPackages: 14
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-11
 sources:
   - field: urls
     url: https://www.adminer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://github.com/vrana/adminer
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: maintainer
     url: https://repo.packagist.org/p2/vrana/adminer.json
     checkedAt: 2026-10-19
@@ -53,52 +53,52 @@ sources:
     checkedAt: 2026-10-19
   - field: category
     url: https://www.adminer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: language
     url: https://github.com/vrana/adminer
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runtime
     url: https://www.adminer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runtimeMin
     url: https://repo.packagist.org/p2/vrana/adminer.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runsAs
     url: https://www.adminer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: installMethod
     url: https://www.adminer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: adminUi
     url: https://www.adminer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: databases
     url: https://www.adminer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: license
     url: https://www.adminer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: license
     url: https://repo.packagist.org/p2/vrana/adminer.json
     checkedAt: 2026-10-19
   - field: licenseModel
     url: https://www.adminer.org/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: currentMajor
     url: https://github.com/vrana/adminer/releases/tag/v6.1.2
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: latestReleaseDate
-    url: https://github.com/vrana/adminer/releases/tag/v6.1.2
-    checkedAt: 2026-10-19
+    url: https://github.com/vrana/adminer/releases/tag/v6.3.2
+    checkedAt: 2026-12-11
   - field: packagistDownloads
     url: https://packagist.org/packages/vrana/adminer.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: packagistDownloads
     url: https://packagist.org/packages/vrana/adminer.json
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: githubStargazers
     url: https://github.com/vrana/adminer
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/vrana%2Fadminer
     checkedAt: 2026-10-25
