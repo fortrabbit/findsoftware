@@ -17,7 +17,7 @@ runtime:
   - php
 hosting:
   - php
-runtimeMin: php 8.3
+runtimeMin: php 8.2
 databases:
   - mysql
 adminUi: true
@@ -34,68 +34,68 @@ contributors: 6
 social:
   forum: https://zenar.io/forums
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-11
 sources:
   - field: urls
     url: https://zenar.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: urls
     url: https://api.github.com/repos/TribalSystems/Zenario
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: urls
     url: https://github.com/TribalSystems/Zenario/blob/latest-public-release/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: maintainer
     url: https://zenar.io/privacy-policy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: maintainerType
     url: https://zenar.io/privacy-policy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: hqCountry
     url: https://zenar.io/privacy-policy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: category
     url: https://github.com/TribalSystems/Zenario/blob/latest-public-release/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: language
     url: https://api.github.com/repos/TribalSystems/Zenario
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: runtime
     url: https://zenar.io/self-host-zenario/get-zenario/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: runtimeMin
     url: https://zenar.io/self-host-zenario/get-zenario/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: databases
     url: https://zenar.io/self-host-zenario/get-zenario/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: installMethod
     url: https://zenar.io/self-host-zenario/get-zenario/how-to-install-zenario/download-zenario/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: runsAs
     url: https://zenar.io/self-host-zenario/get-zenario/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: adminUi
     url: https://github.com/TribalSystems/Zenario/blob/latest-public-release/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: i18n
     url: https://github.com/TribalSystems/Zenario/blob/latest-public-release/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: license
     url: https://api.github.com/repos/TribalSystems/Zenario
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: currentMajor
     url: https://api.github.com/repos/TribalSystems/Zenario/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: latestReleaseDate
     url: https://api.github.com/repos/TribalSystems/Zenario/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: githubStargazers
     url: https://api.github.com/repos/TribalSystems/Zenario
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: contributors
     url: https://api.github.com/repos/TribalSystems/Zenario/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
 ai: authored
 npmWeeklyDownloads: null
 ---

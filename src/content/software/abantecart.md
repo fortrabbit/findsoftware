@@ -29,73 +29,73 @@ licenseModel: open-source
 license: OSL-3.0
 currentMajor: "1"
 latestReleaseDate: 2026-05-08
-githubStargazers: 150
+githubStargazers: 151
 contributors: 27
 social:
   forum: https://forum.abantecart.com
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-11
 sources:
   - field: urls
     url: https://api.github.com/repos/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://api.github.com/repos/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://github.com/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://github.com/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: maintainer
     url: https://www.abantecart.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: maintainerType
     url: https://www.abantecart.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: category
     url: https://www.abantecart.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: language
     url: https://api.github.com/repos/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runtime
     url: https://github.com/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runtimeMin
     url: https://github.com/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: databases
     url: https://github.com/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: installMethod
     url: https://github.com/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: adminUi
     url: https://github.com/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: license
     url: https://api.github.com/repos/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: licenseModel
     url: https://www.abantecart.com
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: currentMajor
     url: https://api.github.com/repos/abantecart/abantecart-src/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: latestReleaseDate
     url: https://api.github.com/repos/abantecart/abantecart-src/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: githubStargazers
     url: https://api.github.com/repos/abantecart/abantecart-src
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: contributors
     url: https://api.github.com/repos/abantecart/abantecart-src/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runsAs
     url: https://github.com/abantecart/abantecart-src/blob/master/install.txt
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
 ai: authored
 npmWeeklyDownloads: null
 ---
