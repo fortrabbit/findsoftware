@@ -21,59 +21,59 @@ installMethod: docker-run-installer, docker-compose, helm-chart
 licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "2"
-latestReleaseDate: 2026-10-13
-githubStargazers: 57727
+latestReleaseDate: 2026-12-08
+githubStargazers: 58921
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-11
 sources:
   - field: name
     url: https://appwrite.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://github.com/appwrite/appwrite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://github.com/appwrite/appwrite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://appwrite.io/docs
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: maintainer
     url: https://appwrite.io/privacy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-11
   - field: maintainerType
     url: https://appwrite.io/company
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: category
     url: https://appwrite.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: language
     url: https://github.com/appwrite/appwrite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: currentMajor
     url: https://appwrite.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: latestReleaseDate
     url: https://github.com/appwrite/appwrite/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: license
     url: https://github.com/appwrite/appwrite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: licenseModel
     url: https://appwrite.io/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: installMethod
     url: https://appwrite.io/docs/advanced/self-hosting/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://appwrite.io/pricing
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: githubStargazers
     url: https://api.github.com/repos/appwrite/appwrite
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runsAs
     url: https://appwrite.io/docs/advanced/self-hosting/installation
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
 ai: authored
 packagistDownloads: null
 ---
