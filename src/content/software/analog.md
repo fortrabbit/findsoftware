@@ -25,72 +25,72 @@ renderingModes:
 installMethod: npm create analog@latest (also yarn, pnpm, bun create analog; Nx scaffolding)
 licenseModel: open-source
 license: MIT
-currentMajor: "2"
-latestReleaseDate: 2026-10-14
-githubStargazers: 3194
-npmWeeklyDownloads: 17824
-contributors: 191
+currentMajor: "3"
+latestReleaseDate: 2026-12-09
+githubStargazers: 3221
+npmWeeklyDownloads: 50529
+contributors: 219
 dependentRepos: 16
 dependentPackages: 3
 social:
   discord: https://chat.analogjs.org
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-11
 sources:
   - field: urls
     url: https://api.github.com/repos/analogjs/analog
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://api.github.com/repos/analogjs/analog
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: urls
     url: https://analogjs.org/docs/getting-started
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: category
     url: https://github.com/analogjs/analog
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: basedOn
     url: https://github.com/analogjs/analog
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: language
     url: https://api.github.com/repos/analogjs/analog
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runtime
     url: https://analogjs.org/docs/getting-started
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runtimeMin
     url: https://analogjs.org/docs/getting-started
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: installMethod
     url: https://analogjs.org/docs/getting-started
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: renderingModes
     url: https://github.com/analogjs/analog
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: license
     url: https://api.github.com/repos/analogjs/analog
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: licenseModel
     url: https://analogjs.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: currentMajor
     url: https://registry.npmjs.org/@analogjs/platform/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: latestReleaseDate
     url: https://api.github.com/repos/analogjs/analog/releases/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: githubStargazers
     url: https://api.github.com/repos/analogjs/analog
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: contributors
     url: https://api.github.com/repos/analogjs/analog/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-22
+    checkedAt: 2026-12-11
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@analogjs/platform
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: runsAs
     url: https://analogjs.org/docs/features/deployment/overview
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-11
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40analogjs%2Fplatform
     checkedAt: 2026-10-25
