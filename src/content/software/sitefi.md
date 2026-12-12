@@ -7,7 +7,7 @@ urls:
 category:
   - ssg
 description: F# static blog generator that builds HTML pages from Markdown articles with WebSharper.
-status: active
+status: stub
 maintainer: Adam Granicz, IntelliFactory
 maintainerType: individual
 language: fsharp

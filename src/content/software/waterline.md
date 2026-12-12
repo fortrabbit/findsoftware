@@ -8,7 +8,7 @@ urls:
 category:
   - library
 description: Adapter-based ORM for Node.js that gives one query API across databases such as MySQL, MongoDB and Postgres.
-status: active
+status: stub
 maintainer: Mike McNeil & The Sails Company
 firstRelease: 2012
 language: javascript

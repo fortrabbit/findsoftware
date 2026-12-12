@@ -8,7 +8,7 @@ urls:
 category:
   - search
 description: JavaScript library that filters a list or table already rendered in the page by generating one CSS rule from the search term.
-status: active
+status: stub
 maintainer: Denis Lukov
 maintainerType: individual
 firstRelease: 2015

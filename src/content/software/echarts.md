@@ -21,65 +21,65 @@ licenseModel: open-source
 license: Apache-2.0
 currentMajor: "6"
 latestReleaseDate: 2026-05-19
-githubStargazers: 67546
-npmWeeklyDownloads: 3626008
+githubStargazers: 67929
+npmWeeklyDownloads: 11869127
 contributors: 337
 dependentRepos: 39314
 dependentPackages: 6855
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-12
 sources:
   - field: urls
     url: https://echarts.apache.org/en/index.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: urls
     url: https://github.com/apache/echarts
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: urls
     url: https://echarts.apache.org/handbook/en/get-started/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: firstRelease
     url: https://registry.npmjs.org/echarts
     checkedAt: 2026-10-19
   - field: maintainer
     url: https://echarts.apache.org/en/index.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: maintainerType
     url: https://echarts.apache.org/en/index.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: category
     url: https://echarts.apache.org/en/index.html
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: language
     url: https://github.com/apache/echarts
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: installMethod
     url: https://echarts.apache.org/handbook/en/basics/download/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: runsAs
     url: https://echarts.apache.org/handbook/en/get-started/
     checkedAt: 2026-10-19
   - field: license
     url: https://github.com/apache/echarts
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: licenseModel
     url: https://github.com/apache/echarts
     checkedAt: 2026-10-19
   - field: currentMajor
     url: https://registry.npmjs.org/echarts/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: latestReleaseDate
     url: https://github.com/apache/echarts/releases/tag/6.1.0
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: githubStargazers
     url: https://github.com/apache/echarts
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: contributors
     url: https://github.com/apache/echarts
     checkedAt: 2026-10-19
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/echarts
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/echarts
     checkedAt: 2026-10-25
