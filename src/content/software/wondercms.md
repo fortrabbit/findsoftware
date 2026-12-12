@@ -24,64 +24,64 @@ installMethod: zip download, git clone, docker image, cPanel installer
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2025-12-31
-githubStargazers: 741
+latestReleaseDate: 2026-11-01
+githubStargazers: 750
 social:
   x: https://twitter.com/wondercms
   discord: https://discord.gg/2MVubVBCry
   forum: https://www.wondercms.com/community
   subreddit: https://reddit.com/r/WonderCMS
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-12
 sources:
   - field: urls
     url: https://github.com/WonderCMS/wondercms/blob/main/.github/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://github.com/WonderCMS/wondercms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://github.com/WonderCMS/wondercms/blob/main/.github/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: maintainer
     url: https://github.com/WonderCMS/wondercms/blob/main/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: category
     url: https://github.com/WonderCMS/wondercms/blob/main/.github/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: language
     url: https://github.com/WonderCMS/wondercms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runtime
     url: https://github.com/WonderCMS/wondercms/blob/main/.github/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runtimeMin
     url: https://github.com/WonderCMS/wondercms/blob/main/.github/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: installMethod
     url: https://github.com/WonderCMS/wondercms/blob/main/.github/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: contentStore
     url: https://github.com/WonderCMS/wondercms/blob/main/.github/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: adminUi
     url: https://github.com/WonderCMS/wondercms/blob/main/.github/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: license
     url: https://github.com/WonderCMS/wondercms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: license
     url: https://github.com/WonderCMS/wondercms/blob/main/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: currentMajor
     url: https://github.com/WonderCMS/wondercms/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: latestReleaseDate
     url: https://github.com/WonderCMS/wondercms/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: githubStargazers
     url: https://github.com/WonderCMS/wondercms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
 ai: authored
 npmWeeklyDownloads: null
 ---
