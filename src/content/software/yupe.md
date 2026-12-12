@@ -33,76 +33,76 @@ license: BSD-3-Clause, BSD
 currentMajor: "1"
 latestReleaseDate: 2021-09-02
 githubStargazers: 591
-packagistDownloads: 5546
+packagistDownloads: 5547
 dependentRepos: 4
 social:
   x: https://twitter.com/#!/YupeCms
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-12
 sources:
   - field: urls
     url: https://yupe.ru/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://github.com/yupe/yupe
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: maintainer
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: category
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: basedOn
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: language
     url: https://github.com/yupe/yupe
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runtime
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runtimeMin
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runsAs
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: installMethod
     url: https://brain.yupe.ru/books/yupe-web/page/ustanovka-i-zapusk-yupi
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: contentStore
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: databases
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: adminUi
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: license
     url: https://packagist.org/packages/yupe/yupe
     checkedAt: 2026-10-20
   - field: license
     url: https://github.com/yupe/yupe/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: license
     url: https://github.com/yupe/yupe/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: currentMajor
     url: https://github.com/yupe/yupe/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: latestReleaseDate
     url: https://github.com/yupe/yupe/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: packagistDownloads
     url: https://packagist.org/packages/yupe/yupe
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: githubStargazers
     url: https://github.com/yupe/yupe
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/yupe%2Fyupe
     checkedAt: 2026-10-25

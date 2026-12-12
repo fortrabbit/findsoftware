@@ -29,78 +29,78 @@ licenseModel: open-source
 license: GPL-2.0-only, GPL-2.0
 currentMajor: "2"
 latestReleaseDate: 2026-04-04
-githubStargazers: 426
-contributors: 62
+githubStargazers: 429
+contributors: 63
 pluginCount: 2000
 httpArchiveSites: 519
 social:
   forum: https://www.zen-cart.com/forum.php
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-12
 sources:
   - field: urls
     url: https://www.zen-cart.com
     checkedAt: 2026-10-20
   - field: urls
     url: https://api.github.com/repos/zencart/zencart
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://github.com/zencart/zencart/blob/v2.2.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://www.zen-cart.com/plugins
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: pluginCount
     url: https://www.zen-cart.com
     checkedAt: 2026-10-20
   - field: maintainer
     url: https://github.com/zencart/zencart/blob/v2.2.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: maintainerType
     url: https://www.zen-cart.com/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: category
     url: https://www.zen-cart.com/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: language
     url: https://api.github.com/repos/zencart/zencart
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runtime
     url: https://github.com/zencart/zencart/blob/v2.2.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runtimeMin
     url: https://docs.zen-cart.com/user/first_steps/server_requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: databases
     url: https://github.com/zencart/zencart/blob/v2.2.2/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: installMethod
     url: https://github.com/zencart/zencart/blob/v2.2.2/install.txt
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runsAs
     url: https://github.com/zencart/zencart/blob/v2.2.2/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: adminUi
     url: https://docs.zen-cart.com/user/first_steps/server_requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: license
     url: https://github.com/zencart/zencart/blob/v2.2.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: license
     url: https://www.zen-cart.com/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: currentMajor
     url: https://api.github.com/repos/zencart/zencart/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: latestReleaseDate
     url: https://api.github.com/repos/zencart/zencart/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: githubStargazers
     url: https://api.github.com/repos/zencart/zencart
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: contributors
     url: https://api.github.com/repos/zencart/zencart/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

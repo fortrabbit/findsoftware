@@ -31,74 +31,74 @@ installMethod: upload the program files, then the web installation wizard
 licenseModel: open-source
 license: MIT
 currentMajor: "1"
-latestReleaseDate: 2026-09-20
-githubStargazers: 878
-contributors: 27
+latestReleaseDate: 2026-12-04
+githubStargazers: 880
+contributors: 28
 social:
   forum: https://bbs.zblogcn.com
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-12
 sources:
   - field: urls
     url: https://www.zblogcn.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://api.github.com/repos/zblogcn/zblogphp
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://github.com/zblogcn/zblogphp/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://app.zblogcn.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: maintainer
     url: https://github.com/zblogcn/zblogphp/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: maintainerType
     url: https://github.com/zblogcn/zblogphp/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: firstRelease
     url: https://github.com/zblogcn/zblogphp/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: category
     url: https://www.zblogcn.com/zblogphp/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: language
     url: https://api.github.com/repos/zblogcn/zblogphp
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runtime
     url: https://github.com/zblogcn/zblogphp/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runtimeMin
     url: https://github.com/zblogcn/zblogphp/blob/v1.8.0.4020/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: databases
     url: https://github.com/zblogcn/zblogphp/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: installMethod
     url: https://github.com/zblogcn/zblogphp/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runsAs
     url: https://github.com/zblogcn/zblogphp/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: adminUi
     url: https://www.zblogcn.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: license
     url: https://api.github.com/repos/zblogcn/zblogphp
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: currentMajor
     url: https://api.github.com/repos/zblogcn/zblogphp/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: latestReleaseDate
     url: https://api.github.com/repos/zblogcn/zblogphp/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: githubStargazers
     url: https://api.github.com/repos/zblogcn/zblogphp
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: contributors
     url: https://api.github.com/repos/zblogcn/zblogphp/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
 ai: authored
 npmWeeklyDownloads: null
 ---

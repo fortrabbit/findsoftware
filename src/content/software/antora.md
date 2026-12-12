@@ -24,7 +24,7 @@ licenseModel: open-source
 license: MPL-2.0
 currentMajor: "3"
 latestReleaseDate: 2026-10-01
-npmWeeklyDownloads: 24295
+npmWeeklyDownloads: 60251
 contributors: 37
 dependentRepos: 534
 dependentPackages: 12
@@ -32,7 +32,7 @@ social:
   x: https://twitter.com/antoraproject
   forum: https://antora.zulipchat.com
 addedAt: 2026-10-19
-checkedAt: 2026-10-19
+checkedAt: 2026-12-12
 sources:
   - field: urls
     url: https://gitlab.com/api/v4/projects/antora%2Fantora
@@ -42,37 +42,37 @@ sources:
     checkedAt: 2026-10-19
   - field: urls
     url: https://antora.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: maintainer
     url: https://antora.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: maintainerType
     url: https://antora.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: category
     url: https://antora.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: runtime
     url: https://gitlab.com/antora/antora
     checkedAt: 2026-10-19
   - field: runtimeMin
     url: https://registry.npmjs.org/@antora/cli/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: installMethod
     url: https://docs.antora.org/antora/latest/install/install-antora/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: license
     url: https://registry.npmjs.org/@antora/cli/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: license
     url: https://gitlab.com/antora/antora/-/blob/main/LICENSE
     checkedAt: 2026-10-19
   - field: licenseModel
     url: https://antora.org
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: currentMajor
     url: https://registry.npmjs.org/@antora/cli/latest
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: latestReleaseDate
     url: https://gitlab.com/api/v4/projects/antora%2Fantora/repository/tags?per_page=3&order_by=updated
     checkedAt: 2026-10-19
@@ -81,10 +81,10 @@ sources:
     checkedAt: 2026-10-19
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@antora/cli
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: runsAs
     url: https://docs.antora.org/antora/latest/publish-to-github-pages/
-    checkedAt: 2026-10-19
+    checkedAt: 2026-12-12
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40antora%2Fcli
     checkedAt: 2026-10-25

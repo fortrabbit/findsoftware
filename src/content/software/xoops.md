@@ -30,74 +30,74 @@ installMethod: archive upload
 licenseModel: open-source
 license: GPL-2.0, GPL version 2
 currentMajor: "2"
-latestReleaseDate: 2026-10-17
+latestReleaseDate: 2026-12-11
 httpArchiveSites: 688
 social:
   x: https://twitter.com/XoopsProject
   forum: https://xoops.org/modules/newbb/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-12
 sources:
   - field: urls
     url: https://xoops.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://github.com/XOOPS/XoopsCore27
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://xoops.gitbook.io/xoops-install-upgrade/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: maintainer
     url: https://xoops.gitbook.io/xoops-install-upgrade/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: category
     url: https://xoops.gitbook.io/xoops-install-upgrade/introduction
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: language
     url: https://github.com/XOOPS/XoopsCore27
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runtime
     url: https://xoops.gitbook.io/xoops-install-upgrade/installation/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runtimeMin
     url: https://xoops.gitbook.io/xoops-install-upgrade/installation/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: runsAs
     url: https://xoops.gitbook.io/xoops-install-upgrade/installation/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: installMethod
     url: https://xoops.gitbook.io/xoops-install-upgrade/installation/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: contentStore
     url: https://xoops.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: databases
     url: https://xoops.gitbook.io/xoops-install-upgrade/installation/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: databases
     url: https://xoops.gitbook.io/xoops-install-upgrade/installation/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: templating
     url: https://xoops.gitbook.io/xoops-install-upgrade/installation/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: i18n
     url: https://xoops.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: license
     url: https://github.com/XOOPS/XoopsCore27
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: license
     url: https://xoops.gitbook.io/xoops-install-upgrade/introduction
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: currentMajor
     url: https://github.com/XOOPS/XoopsCore27/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: latestReleaseDate
     url: https://github.com/XOOPS/XoopsCore27/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: urls
     url: https://xoops.gitbook.io/xoops-install-upgrade/introduction
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-12
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
