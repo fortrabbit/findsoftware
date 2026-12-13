@@ -29,52 +29,52 @@ installMethod: download archive, git clone, docker
 licenseModel: open-core
 license: MIT, commercial, MAKER and BUSINESS licenses for plugins and themes
 currentMajor: "2"
-latestReleaseDate: 2026-09-20
-githubStargazers: 619
+latestReleaseDate: 2026-12-09
+githubStargazers: 626
 contributors: 19
 social:
   bluesky: https://bsky.app/profile/typemill.bsky.social
   mastodon: https://mastodon.social/@typemill
   forum: https://github.com/typemill/typemill/discussions
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-13
 sources:
   - field: urls
     url: https://typemill.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://github.com/typemill/typemill
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://docs.typemill.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainer
     url: https://typemill.net/info/imprint
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainerType
     url: https://typemill.net/info/imprint
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: language
     url: https://raw.githubusercontent.com/typemill/typemill/v2.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: category
     url: https://typemill.net/license/license-agreement
     checkedAt: 2026-10-20
   - field: category
     url: https://typemill.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtime
     url: https://docs.typemill.net/getting-started/installation/php
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://raw.githubusercontent.com/typemill/typemill/v2.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contentStore
     url: https://raw.githubusercontent.com/typemill/typemill/v2.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: adminUi
     url: https://typemill.net/starter-guide/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: installMethod
     url: https://typemill.net/starter-guide/installation
     checkedAt: 2026-10-20
@@ -83,25 +83,25 @@ sources:
     checkedAt: 2026-10-20
   - field: currentMajor
     url: https://api.github.com/repos/typemill/typemill/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: latestReleaseDate
     url: https://api.github.com/repos/typemill/typemill/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: githubStargazers
     url: https://github.com/typemill/typemill
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contributors
     url: https://api.github.com/repos/typemill/typemill/contributors
     checkedAt: 2026-10-20
   - field: urls
     url: https://typemill.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://typemill.net/license/buy
     checkedAt: 2026-10-20
   - field: license
     url: https://raw.githubusercontent.com/typemill/typemill/v2.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: license
     url: https://typemill.net/license/license-agreement
     checkedAt: 2026-10-20

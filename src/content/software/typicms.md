@@ -30,76 +30,76 @@ installMethod: composer create-project
 licenseModel: open-source
 license: MIT
 currentMajor: "17"
-latestReleaseDate: 2026-10-02
-githubStargazers: 1621
-packagistDownloads: 230
+latestReleaseDate: 2026-12-08
+githubStargazers: 1619
+packagistDownloads: 56
 contributors: 15
 packagistMonthlyDownloads: 22
 social:
   bluesky: https://typicms.bsky.social
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-13
 sources:
   - field: urls
     url: https://typicms.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://api.github.com/repos/typicms/typicms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainer
     url: https://github.com/typicms/typicms/blob/main/LICENCE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainerType
     url: https://github.com/typicms/typicms/blob/main/LICENCE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: category
     url: https://github.com/typicms/typicms/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: basedOn
     url: https://github.com/typicms/typicms/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: language
     url: https://api.github.com/repos/typicms/typicms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtime
     url: https://github.com/typicms/typicms/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtimeMin
     url: https://github.com/typicms/typicms/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: databases
     url: https://github.com/typicms/typicms/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contentStore
     url: https://github.com/typicms/typicms/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: adminUi
     url: https://github.com/typicms/typicms/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: i18n
     url: https://github.com/typicms/typicms/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: installMethod
     url: https://github.com/typicms/typicms/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: license
     url: https://api.github.com/repos/typicms/typicms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: currentMajor
     url: https://repo.packagist.org/p2/typicms/typicms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: latestReleaseDate
     url: https://api.github.com/repos/typicms/typicms/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: githubStargazers
     url: https://api.github.com/repos/typicms/typicms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contributors
     url: https://api.github.com/repos/typicms/typicms/contributors?per_page=100&anon=true
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: packagistDownloads
     url: https://packagist.org/packages/typicms/typicms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: packagistMonthlyDownloads
     url: https://packagist.org/packages/typicms/typicms/stats.json
     checkedAt: 2026-10-25

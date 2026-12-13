@@ -30,63 +30,63 @@ licenseModel: open-source
 license: GPL-2.0
 currentMajor: "1"
 latestReleaseDate: 2026-01-20
-githubStargazers: 12449
+githubStargazers: 12469
 contributors: 89
 httpArchiveSites: 125
 social:
   x: https://twitter.com/typecho
   forum: https://forum.typecho.org
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-13
 sources:
   - field: urls
     url: https://typecho.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://github.com/typecho/typecho
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://docs.typecho.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainer
     url: https://typecho.org/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainerType
     url: https://typecho.org/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: language
     url: https://github.com/typecho/typecho
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: category
     url: https://docs.typecho.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtime
     url: https://docs.typecho.org/guide/getting-started/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtimeMin
     url: https://docs.typecho.org/guide/getting-started/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: databases
     url: https://docs.typecho.org/guide/getting-started/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: adminUi
     url: https://docs.typecho.org/guide/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: installMethod
     url: https://docs.typecho.org/guide/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runsAs
     url: https://docs.typecho.org/guide/getting-started/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: currentMajor
     url: https://api.github.com/repos/typecho/typecho/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: latestReleaseDate
     url: https://api.github.com/repos/typecho/typecho/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: githubStargazers
     url: https://github.com/typecho/typecho
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contributors
     url: https://api.github.com/repos/typecho/typecho/contributors
     checkedAt: 2026-10-20
@@ -95,7 +95,7 @@ sources:
     checkedAt: 2026-10-20
   - field: license
     url: https://docs.typecho.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

@@ -30,9 +30,9 @@ installMethod: composer create-project
 licenseModel: open-source
 license: GPL-2.0, GPL-2.0-or-later
 currentMajor: "8"
-latestReleaseDate: 2026-10-13
+latestReleaseDate: 2026-11-12
 githubStargazers: 51
-packagistDownloads: 688618
+packagistDownloads: 7559
 contributors: 23
 packagistMonthlyDownloads: 9165
 dependentRepos: 10
@@ -40,17 +40,17 @@ dependentPackages: 4
 social:
   x: https://twitter.com/ThunderCoreTeam
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-13
 sources:
   - field: urls
     url: https://www.thunder.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://github.com/thunder/thunder-distribution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://raw.githubusercontent.com/thunder/thunder-distribution/8.4.x/docs/developer-guide/setup.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainer
     url: https://thunder.org/node/231
     checkedAt: 2026-10-20
@@ -62,55 +62,55 @@ sources:
     checkedAt: 2026-10-20
   - field: basedOn
     url: https://www.thunder.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: language
     url: https://github.com/thunder/thunder-distribution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: category
     url: https://www.thunder.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: category
     url: https://raw.githubusercontent.com/thunder/thunder-distribution/8.4.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtime
     url: https://raw.githubusercontent.com/thunder/thunder-distribution/8.4.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtimeMin
     url: https://raw.githubusercontent.com/thunder/thunder-distribution/8.4.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: databases
     url: https://raw.githubusercontent.com/thunder/thunder-distribution/8.4.x/docs/developer-guide/setup.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: installMethod
     url: https://raw.githubusercontent.com/thunder/thunder-distribution/8.4.x/docs/developer-guide/setup.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: headlessApi
     url: https://raw.githubusercontent.com/thunder/thunder-distribution/8.4.x/docs/developer-guide/headless.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: adminUi
     url: https://www.thunder.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: currentMajor
     url: https://repo.packagist.org/p2/thunder/thunder-distribution.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/thunder/thunder-distribution.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: githubStargazers
     url: https://github.com/thunder/thunder-distribution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contributors
     url: https://api.github.com/repos/thunder/thunder-distribution/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/thunder/thunder-distribution.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: license
     url: https://raw.githubusercontent.com/thunder/thunder-distribution/8.4.x/LICENSE.txt
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: license
     url: https://raw.githubusercontent.com/thunder/thunder-distribution/8.4.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/thunder%2Fthunder-distribution
     checkedAt: 2026-10-25

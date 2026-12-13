@@ -26,61 +26,61 @@ licenseModel: open-source
 license: GPL-2.0
 currentMajor: "5"
 latestReleaseDate: 2017-08-12
-githubStargazers: 232
+githubStargazers: 234
 contributors: 28
 social:
   forum: https://www.typesettercms.com/Forum
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-13
 sources:
   - field: urls
     url: https://github.com/Typesetter/Typesetter/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://api.github.com/repos/Typesetter/Typesetter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://github.com/Typesetter/Typesetter/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainer
     url: https://github.com/Typesetter/Typesetter/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: category
     url: https://github.com/Typesetter/Typesetter/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: language
     url: https://api.github.com/repos/Typesetter/Typesetter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtime
     url: https://github.com/Typesetter/Typesetter/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtimeMin
     url: https://github.com/Typesetter/Typesetter/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contentStore
     url: https://github.com/Typesetter/Typesetter/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: adminUi
     url: https://github.com/Typesetter/Typesetter/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: installMethod
     url: https://github.com/Typesetter/Typesetter/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runsAs
     url: https://github.com/Typesetter/Typesetter/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: license
     url: https://github.com/Typesetter/Typesetter/blob/master/gpl.txt
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: currentMajor
     url: https://api.github.com/repos/Typesetter/Typesetter/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: latestReleaseDate
     url: https://api.github.com/repos/Typesetter/Typesetter/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: githubStargazers
     url: https://api.github.com/repos/Typesetter/Typesetter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contributors
     url: https://api.github.com/repos/Typesetter/Typesetter/contributors?per_page=100&anon=true
     checkedAt: 2026-10-20
