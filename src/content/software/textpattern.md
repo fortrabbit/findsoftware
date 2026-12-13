@@ -31,90 +31,90 @@ installMethod: download and upload to a web server, then browser setup
 licenseModel: open-source
 license: GPL-2.0, GPLv2
 currentMajor: "4"
-latestReleaseDate: 2026-02-14
-githubStargazers: 885
+latestReleaseDate: 2026-11-29
+githubStargazers: 884
 contributors: 41
 social:
   x: https://twitter.com/textpattern
   forum: https://forum.textpattern.com/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-13
 sources:
   - field: name
     url: https://textpattern.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://textpattern.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://github.com/textpattern/textpattern
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://textpattern.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainer
     url: https://textpattern.com/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainerType
     url: https://textpattern.com/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: category
     url: https://github.com/textpattern/textpattern
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/textpattern/textpattern
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtime
     url: https://textpattern.com/about/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtimeMin
     url: https://textpattern.com/about/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contentStore
     url: https://docs.textpattern.com/setup/installing-the-software
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: databases
     url: https://textpattern.com/about/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: adminUi
     url: https://textpattern.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: templating
     url: https://textpattern.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: i18n
     url: https://textpattern.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: installMethod
     url: https://docs.textpattern.com/setup/installing-the-software
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runsAs
     url: https://docs.textpattern.com/setup/installing-the-software
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: license
     url: https://api.github.com/repos/textpattern/textpattern
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: license
     url: https://textpattern.com/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: licenseModel
     url: https://textpattern.com/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: currentMajor
     url: https://textpattern.com/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: latestReleaseDate
     url: https://api.github.com/repos/textpattern/textpattern/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: githubStargazers
     url: https://api.github.com/repos/textpattern/textpattern
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contributors
     url: https://api.github.com/repos/textpattern/textpattern/contributors
     checkedAt: 2026-10-20
   - field: urls
     url: https://textpattern.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
 ai: authored
 npmWeeklyDownloads: null
 ---

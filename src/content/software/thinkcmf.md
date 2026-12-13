@@ -32,13 +32,13 @@ licenseModel: open-source
 license: MIT
 currentMajor: "8"
 latestReleaseDate: 2024-09-30
-githubStargazers: 2159
-packagistDownloads: 19950
+githubStargazers: 2157
+packagistDownloads: 57
 contributors: 41
 packagistMonthlyDownloads: 85
 dependentRepos: 1
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-13
 sources:
   - field: name
     url: https://www.thinkcmf.com
@@ -48,25 +48,25 @@ sources:
     checkedAt: 2026-10-20
   - field: urls
     url: https://github.com/thinkcmf/thinkcmf/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://www.thinkcmf.com/download.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainer
     url: https://www.thinkcmf.com/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainerType
     url: https://www.thinkcmf.com/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: hqCountry
     url: https://www.thinkcmf.com/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: category
     url: https://github.com/thinkcmf/thinkcmf
     checkedAt: 2026-10-20
   - field: basedOn
     url: https://www.thinkcmf.com/download.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: language
     url: https://github.com/thinkcmf/thinkcmf
     checkedAt: 2026-10-20
@@ -75,40 +75,40 @@ sources:
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/thinkcmf/thinkcmf.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: databases
     url: https://github.com/thinkcmf/thinkcmf/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: adminUi
     url: https://www.thinkcmf.com/download.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: installMethod
     url: https://www.thinkcmf.com/download.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runsAs
     url: https://github.com/thinkcmf/thinkcmf
     checkedAt: 2026-10-20
   - field: license
     url: https://github.com/thinkcmf/thinkcmf
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: licenseModel
     url: https://github.com/thinkcmf/thinkcmf/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: currentMajor
     url: https://repo.packagist.org/p2/thinkcmf/thinkcmf.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: latestReleaseDate
     url: https://github.com/thinkcmf/thinkcmf/releases/tag/v8.0.1
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: githubStargazers
     url: https://api.github.com/repos/thinkcmf/thinkcmf
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contributors
     url: https://api.github.com/repos/thinkcmf/thinkcmf/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/thinkcmf/thinkcmf.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/thinkcmf%2Fthinkcmf
     checkedAt: 2026-10-25

@@ -36,9 +36,9 @@ installMethod: composer create-project thelia/thelia-project
 licenseModel: open-source
 license: GPL-3.0
 currentMajor: "3"
-latestReleaseDate: 2026-10-18
-githubStargazers: 881
-packagistDownloads: 5744
+latestReleaseDate: 2026-12-11
+githubStargazers: 884
+packagistDownloads: 10156
 contributors: 151
 pluginCount: 300
 packagistMonthlyDownloads: 1027
@@ -48,7 +48,7 @@ social:
   discord: https://discord.gg/YgwpYEE3y3
   forum: https://forum.thelia.net/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-13
 sources:
   - field: name
     url: https://thelia.net
@@ -58,19 +58,19 @@ sources:
     checkedAt: 2026-10-20
   - field: urls
     url: https://github.com/thelia/thelia
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://thelia.net
     checkedAt: 2026-10-20
   - field: maintainer
-    url: https://thelia.net/mentions-legales.html
-    checkedAt: 2026-10-20
+    url: https://thelia.net/informations-legales/mentions-legales
+    checkedAt: 2026-12-13
   - field: maintainerType
-    url: https://thelia.net/mentions-legales.html
-    checkedAt: 2026-10-20
+    url: https://thelia.net/informations-legales/mentions-legales
+    checkedAt: 2026-12-13
   - field: hqCountry
-    url: https://thelia.net/mentions-legales.html
-    checkedAt: 2026-10-20
+    url: https://thelia.net/informations-legales/mentions-legales
+    checkedAt: 2026-12-13
   - field: category
     url: https://github.com/thelia/thelia
     checkedAt: 2026-10-20
@@ -79,13 +79,13 @@ sources:
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/thelia/thelia
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtime
     url: https://repo.packagist.org/p2/thelia/thelia.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/thelia/thelia.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: databases
     url: https://github.com/thelia/thelia
     checkedAt: 2026-10-20
@@ -106,28 +106,28 @@ sources:
     checkedAt: 2026-10-20
   - field: license
     url: https://github.com/thelia/thelia
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: licenseModel
     url: https://github.com/thelia/thelia
     checkedAt: 2026-10-20
   - field: currentMajor
     url: https://repo.packagist.org/p2/thelia/thelia.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: latestReleaseDate
     url: https://api.github.com/repos/thelia/thelia/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: githubStargazers
     url: https://api.github.com/repos/thelia/thelia
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contributors
     url: https://api.github.com/repos/thelia/thelia/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/thelia/thelia.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: packagistDownloads
     url: https://packagist.org/packages/thelia/thelia.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: pluginCount
     url: https://thelia.net
     checkedAt: 2026-10-20

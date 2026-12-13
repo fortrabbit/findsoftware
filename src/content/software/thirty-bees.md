@@ -38,14 +38,14 @@ social:
   forum: https://forum.thirtybees.com/
   subreddit: https://www.reddit.com/r/thirtybees/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-13
 sources:
   - field: urls
     url: https://thirtybees.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://github.com/thirtybees/thirtybees
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://docs.thirtybees.com/
     checkedAt: 2026-10-20
@@ -57,52 +57,52 @@ sources:
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/thirtybees/thirtybees
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: category
     url: https://thirtybees.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtime
     url: https://thirtybees.com/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtimeMin
     url: https://thirtybees.com/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: databases
     url: https://raw.githubusercontent.com/thirtybees/thirtybees/1.7.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: templating
     url: https://thirtybees.com/about/the-idea/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: adminUi
     url: https://thirtybees.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: i18n
     url: https://thirtybees.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: installMethod
     url: https://thirtybees.com/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runsAs
     url: https://raw.githubusercontent.com/thirtybees/thirtybees/1.7.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: currentMajor
     url: https://api.github.com/repos/thirtybees/thirtybees/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: latestReleaseDate
     url: https://api.github.com/repos/thirtybees/thirtybees/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: githubStargazers
     url: https://api.github.com/repos/thirtybees/thirtybees
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contributors
     url: https://api.github.com/repos/thirtybees/thirtybees/contributors
     checkedAt: 2026-10-20
   - field: license
     url: https://raw.githubusercontent.com/thirtybees/thirtybees/1.7.0/index.php
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: license
     url: https://raw.githubusercontent.com/thirtybees/thirtybees/1.7.0/LICENSES
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
 ai: authored
 npmWeeklyDownloads: null
 ---
