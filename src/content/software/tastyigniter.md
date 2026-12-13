@@ -38,101 +38,101 @@ installMethod: setup wizard, composer create-project tastyigniter/tastyigniter, 
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2026-10-12
-githubStargazers: 3803
-packagistDownloads: 47725
+latestReleaseDate: 2026-12-12
+githubStargazers: 3907
+packagistDownloads: 60678
 contributors: 33
 packagistMonthlyDownloads: 6130
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-13
 sources:
   - field: name
     url: https://tastyigniter.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://tastyigniter.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://github.com/tastyigniter/TastyIgniter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://tastyigniter.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainer
     url: https://tastyigniter.com/terms-and-conditions
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: maintainerType
     url: https://tastyigniter.com/terms-and-conditions
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: hqCountry
     url: https://tastyigniter.com/terms-and-conditions
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: category
     url: https://github.com/tastyigniter/TastyIgniter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: basedOn
     url: https://tastyigniter.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: language
     url: https://github.com/tastyigniter/TastyIgniter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runtime
     url: https://repo.packagist.org/p2/tastyigniter/tastyigniter.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/tastyigniter/tastyigniter.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contentStore
     url: https://tastyigniter.com/docs/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: databases
     url: https://tastyigniter.com/docs/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: databases
     url: https://tastyigniter.com/docs/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: adminUi
     url: https://tastyigniter.com/docs/customize/permissions
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: headlessApi
     url: https://tastyigniter.com/docs/extensions/api
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: templating
     url: https://tastyigniter.com/docs/customize/markup-guide
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: installMethod
     url: https://tastyigniter.com/docs/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runsAs
     url: https://tastyigniter.com/docs/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: runsAs
     url: https://tastyigniter.com/docs/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: license
     url: https://github.com/tastyigniter/TastyIgniter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: currentMajor
     url: https://repo.packagist.org/p2/tastyigniter/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: latestReleaseDate
     url: https://api.github.com/repos/tastyigniter/TastyIgniter/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: githubStargazers
     url: https://api.github.com/repos/tastyigniter/TastyIgniter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: contributors
     url: https://api.github.com/repos/tastyigniter/TastyIgniter/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/tastyigniter/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: packagistDownloads
     url: https://packagist.org/packages/tastyigniter/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: urls
     url: https://tastyigniter.com/marketplace
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-13
   - field: packagistMonthlyDownloads
     url: https://packagist.org/packages/tastyigniter/core/stats.json
     checkedAt: 2026-10-25
