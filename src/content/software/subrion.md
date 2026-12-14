@@ -28,76 +28,76 @@ license: GPL-3.0, GPL v3
 currentMajor: "4"
 latestReleaseDate: 2018-06-14
 githubStargazers: 284
-packagistDownloads: 130
+packagistDownloads: 139
 contributors: 15
 httpArchiveSites: 23
 dependentRepos: 4
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-14
 sources:
   - field: urls
     url: https://subrion.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://github.com/intelliants/subrion
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: maintainer
     url: https://subrion.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: category
     url: https://raw.githubusercontent.com/intelliants/subrion/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: language
     url: https://api.github.com/repos/intelliants/subrion
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtime
     url: https://subrion.org/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtimeMin
     url: https://raw.githubusercontent.com/intelliants/subrion/v4.2.1/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: databases
     url: https://subrion.org/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: adminUi
     url: https://subrion.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: i18n
     url: https://subrion.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runsAs
     url: https://subrion.org/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://subrion.org/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://subrion.org/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://api.github.com/repos/intelliants/subrion
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://raw.githubusercontent.com/intelliants/subrion/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://raw.githubusercontent.com/intelliants/subrion/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: currentMajor
     url: https://repo.packagist.org/p2/intelliants/subrion.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: latestReleaseDate
     url: https://api.github.com/repos/intelliants/subrion/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: githubStargazers
     url: https://api.github.com/repos/intelliants/subrion
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contributors
     url: https://api.github.com/repos/intelliants/subrion/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: packagistDownloads
     url: https://packagist.org/packages/intelliants/subrion.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

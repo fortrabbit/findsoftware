@@ -31,9 +31,9 @@ installMethod: composer
 licenseModel: open-source
 license: MIT
 currentMajor: "2"
-latestReleaseDate: 2026-09-25
-githubStargazers: 1259
-packagistDownloads: 16885
+latestReleaseDate: 2026-12-09
+githubStargazers: 1282
+packagistDownloads: 24368
 contributors: 20
 packagistMonthlyDownloads: 3230
 dependentRepos: 1
@@ -41,71 +41,71 @@ social:
   x: https://twitter.com/laravelshopper
   discord: https://discord.gg/hfrM66Yjq
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-14
 sources:
   - field: urls
     url: https://laravelshopper.dev/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://github.com/shopperlabs/shopper
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://docs.laravelshopper.dev/v2/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: maintainer
     url: https://raw.githubusercontent.com/shopperlabs/shopper/main/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: basedOn
     url: https://docs.laravelshopper.dev/v2/getting-started
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: category
     url: https://docs.laravelshopper.dev/v2/getting-started
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: language
     url: https://api.github.com/repos/shopperlabs/shopper
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtime
     url: https://docs.laravelshopper.dev/v2/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtimeMin
     url: https://docs.laravelshopper.dev/v2/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: databases
     url: https://docs.laravelshopper.dev/v2/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contentStore
     url: https://docs.laravelshopper.dev/v2/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: adminUi
     url: https://raw.githubusercontent.com/shopperlabs/shopper/main/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://docs.laravelshopper.dev/v2/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://api.github.com/repos/shopperlabs/shopper
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://raw.githubusercontent.com/shopperlabs/shopper/main/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: currentMajor
     url: https://repo.packagist.org/p2/shopper/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: latestReleaseDate
     url: https://api.github.com/repos/shopperlabs/shopper/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: githubStargazers
     url: https://api.github.com/repos/shopperlabs/shopper
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contributors
     url: https://api.github.com/repos/shopperlabs/shopper/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: packagistDownloads
     url: https://packagist.org/packages/shopper/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: packagistDownloads
     url: https://packagist.org/packages/shopper/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/shopper%2Fframework
     checkedAt: 2026-10-25

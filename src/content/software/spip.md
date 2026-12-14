@@ -29,56 +29,56 @@ installMethod: spip_loader, download archive, git clone
 licenseModel: open-source
 license: GNU GPLv3, GNU/GPL
 currentMajor: "4"
-latestReleaseDate: 2026-10-07
+latestReleaseDate: 2026-12-03
 httpArchiveSites: 1725
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-14
 sources:
   - field: urls
     url: https://www.spip.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://git.spip.net/spip/spip
     checkedAt: 2026-10-20
   - field: urls
     url: https://www.spip.net/en_rubrique25.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: maintainer
     url: https://www.spip.net/fr_article6431.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: maintainerType
     url: https://www.spip.net/fr_article6431.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: category
     url: https://www.spip.net/en_rubrique25.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: i18n
     url: https://www.spip.net/en_rubrique25.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: language
     url: https://www.spip.net/en_article4351.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtime
     url: https://www.spip.net/en_article4351.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtimeMin
     url: https://www.spip.net/en_article4351.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: databases
     url: https://www.spip.net/en_article4351.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: adminUi
     url: https://www.spip.net/en_rubrique25.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runsAs
     url: https://www.spip.net/en_article4351.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://www.spip.net/en_download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://www.spip.net/en_download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://git.spip.net/spip/spip/raw/branch/master/README.md
     checkedAt: 2026-10-20
@@ -87,13 +87,13 @@ sources:
     checkedAt: 2026-10-20
   - field: license
     url: https://www.spip.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: currentMajor
     url: https://www.spip.net/en_download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: latestReleaseDate
     url: https://www.spip.net/en_download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

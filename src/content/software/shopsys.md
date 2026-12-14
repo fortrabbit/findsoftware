@@ -31,95 +31,95 @@ i18n: yes, several currencies, languages and domains
 installMethod: composer create-project, docker compose
 licenseModel: source-available
 license: Shopsys Community License, Commercial License, proprietary
-currentMajor: "19"
-latestReleaseDate: 2026-05-28
-githubStargazers: 351
-packagistDownloads: 243267
+currentMajor: "20"
+latestReleaseDate: 2026-11-13
+githubStargazers: 349
+packagistDownloads: 258726
 contributors: 82
 packagistMonthlyDownloads: 7093
 dependentRepos: 12
 dependentPackages: 14
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-14
 sources:
   - field: urls
     url: https://www.shopsys.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://github.com/shopsys/shopsys
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://docs.shopsys.com/en/latest/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: maintainer
     url: https://raw.githubusercontent.com/shopsys/shopsys/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: hqCountry
     url: https://raw.githubusercontent.com/shopsys/shopsys/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: parent
     url: https://www.shopsys.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: basedOn
     url: https://raw.githubusercontent.com/shopsys/shopsys/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: category
     url: https://raw.githubusercontent.com/shopsys/shopsys/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: language
     url: https://api.github.com/repos/shopsys/shopsys
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtime
     url: https://docs.shopsys.com/en/latest/installation/application-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtimeMin
     url: https://docs.shopsys.com/en/latest/installation/application-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: databases
     url: https://docs.shopsys.com/en/latest/installation/application-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: adminUi
     url: https://raw.githubusercontent.com/shopsys/shopsys/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: headlessApi
     url: https://docs.shopsys.com/en/latest/frontend-api/introduction-to-frontend-api/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: i18n
     url: https://raw.githubusercontent.com/shopsys/shopsys/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://docs.shopsys.com/en/latest/installation/installation-guide/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://docs.shopsys.com/en/latest/installation/installation-guide/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://raw.githubusercontent.com/shopsys/shopsys/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://raw.githubusercontent.com/shopsys/shopsys/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://raw.githubusercontent.com/shopsys/shopsys/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: currentMajor
     url: https://repo.packagist.org/p2/shopsys/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: latestReleaseDate
     url: https://api.github.com/repos/shopsys/shopsys/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: githubStargazers
     url: https://api.github.com/repos/shopsys/shopsys
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contributors
     url: https://api.github.com/repos/shopsys/shopsys/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: packagistDownloads
     url: https://packagist.org/packages/shopsys/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: packagistDownloads
     url: https://packagist.org/packages/shopsys/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/shopsys%2Fframework
     checkedAt: 2026-10-25
