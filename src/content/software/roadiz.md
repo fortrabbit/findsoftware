@@ -37,91 +37,91 @@ installMethod: composer create-project
 licenseModel: open-source
 license: MIT
 currentMajor: "2"
-latestReleaseDate: 2026-10-17
+latestReleaseDate: 2026-12-06
 githubStargazers: 6
-packagistDownloads: 13659
+packagistDownloads: 14958
 contributors: 8
 packagistMonthlyDownloads: 526
 dependentRepos: 5
 dependentPackages: 7
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-14
 sources:
   - field: urls
     url: https://docs.roadiz.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://github.com/roadiz/core-bundle-dev-app
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://docs.roadiz.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: maintainer
     url: https://docs.roadiz.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: maintainerType
     url: https://www.rezo-zero.com/legal/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: hqCountry
     url: https://www.rezo-zero.com/legal/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: category
     url: https://docs.roadiz.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: basedOn
     url: https://docs.roadiz.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: language
     url: https://docs.roadiz.io/developer/first-steps/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtime
     url: https://docs.roadiz.io/developer/first-steps/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtimeMin
     url: https://docs.roadiz.io/developer/first-steps/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contentStore
     url: https://docs.roadiz.io/developer/first-steps/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: databases
     url: https://docs.roadiz.io/developer/first-steps/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: adminUi
     url: https://docs.roadiz.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: headlessApi
     url: https://docs.roadiz.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: templating
     url: https://docs.roadiz.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: i18n
     url: https://docs.roadiz.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://docs.roadiz.io/developer/first-steps/installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runsAs
     url: https://docs.roadiz.io/developer/first-steps/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://github.com/roadiz/core-bundle-dev-app
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: currentMajor
     url: https://repo.packagist.org/p2/roadiz/core-bundle.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/roadiz/core-bundle.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: packagistDownloads
     url: https://packagist.org/packages/roadiz/core-bundle.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: githubStargazers
     url: https://github.com/roadiz/core-bundle-dev-app
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contributors
     url: https://api.github.com/repos/roadiz/core-bundle-dev-app/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/roadiz%2Fcore-bundle
     checkedAt: 2026-10-25

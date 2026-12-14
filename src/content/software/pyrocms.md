@@ -33,8 +33,8 @@ licenseModel: open-core
 license: MIT, PRO License (proprietary)
 currentMajor: "3"
 latestReleaseDate: 2026-10-13
-githubStargazers: 3173
-packagistDownloads: 68947
+githubStargazers: 3171
+packagistDownloads: 68976
 contributors: 23
 packagistMonthlyDownloads: 46
 httpArchiveSites: 269
@@ -43,86 +43,86 @@ social:
   discord: https://discord.gg/Sh79MvV
   forum: https://pyrocms.com/forum
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-14
 sources:
   - field: name
     url: https://www.pyrocms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://www.pyrocms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://api.github.com/repos/pyrocms/pyrocms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://pyrocms.com/documentation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: maintainer
     url: https://www.pyrocms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: category
     url: https://www.pyrocms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: language
     url: https://api.github.com/repos/pyrocms/pyrocms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtime
     url: https://pyrocms.com/documentation/pyrocms/latest/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: basedOn
     url: https://www.pyrocms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: databases
     url: https://pyrocms.com/documentation/pyrocms/latest/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: adminUi
     url: https://www.pyrocms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: templating
     url: https://pyrocms.com/documentation/streams-platform/latest/templating
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: i18n
     url: https://www.pyrocms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: renderingModes
     url: https://pyrocms.com/documentation/pyrocms/latest/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://pyrocms.com/documentation/pyrocms/latest/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runsAs
     url: https://pyrocms.com/documentation/pyrocms/latest/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://repo.packagist.org/p2/pyrocms/pyrocms.json
     checkedAt: 2026-10-20
   - field: license
     url: https://github.com/pyrocms/pyrocms/blob/master/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://pyrocms.com/pro/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: licenseModel
     url: https://www.pyrocms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://pyrocms.com/pro
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: currentMajor
     url: https://repo.packagist.org/p2/pyrocms/pyrocms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/pyrocms/pyrocms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: githubStargazers
     url: https://api.github.com/repos/pyrocms/pyrocms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contributors
     url: https://api.github.com/repos/pyrocms/pyrocms/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: packagistDownloads
     url: https://packagist.org/packages/pyrocms/pyrocms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

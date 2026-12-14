@@ -40,77 +40,77 @@ httpArchiveSites: 11
 social:
   forum: https://board.s9y.org
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-14
 sources:
   - field: name
     url: https://www.s9y.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://www.s9y.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://api.github.com/repos/s9y/Serendipity
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://docs.s9y.org/docs/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: maintainer
     url: https://blog.s9y.org/index.php?serendipity[subpage]=dsgvo_gdpr_privacy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: category
     url: https://www.s9y.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: language
     url: https://api.github.com/repos/s9y/Serendipity
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtime
     url: https://docs.s9y.org/docs/users/getting-started/fresh-installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtimeMin
     url: https://docs.s9y.org/docs/users/getting-started/fresh-installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contentStore
     url: https://docs.s9y.org/docs/quickstart/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: databases
     url: https://docs.s9y.org/docs/users/getting-started/fresh-installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: adminUi
     url: https://docs.s9y.org/docs/faq/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: templating
     url: https://docs.s9y.org/docs/users/getting-started/fresh-installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: renderingModes
     url: https://docs.s9y.org/docs/users/getting-started/fresh-installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://docs.s9y.org/docs/quickstart/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runsAs
     url: https://docs.s9y.org/docs/users/getting-started/fresh-installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://github.com/s9y/Serendipity/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: licenseModel
     url: https://github.com/s9y/Serendipity/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: currentMajor
     url: https://api.github.com/repos/s9y/Serendipity/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: latestReleaseDate
     url: https://api.github.com/repos/s9y/Serendipity/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: githubStargazers
     url: https://api.github.com/repos/s9y/Serendipity
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contributors
     url: https://api.github.com/repos/s9y/Serendipity/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://www.s9y.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

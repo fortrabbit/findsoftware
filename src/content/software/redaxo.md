@@ -36,34 +36,34 @@ installMethod: zip download, redaxo loader, command line download, docker
 licenseModel: open-source
 license: MIT
 currentMajor: "5"
-latestReleaseDate: 2026-10-06
-githubStargazers: 354
+latestReleaseDate: 2026-12-07
+githubStargazers: 357
 contributors: 78
-pluginCount: 310
+pluginCount: 314
 packagistMonthlyDownloads: 39
 httpArchiveSites: 1
 wikidata: Q2136131
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-14
 sources:
   - field: name
     url: https://redaxo.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://redaxo.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://api.github.com/repos/redaxo/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://redaxo.org/doku/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: maintainer
     url: https://redaxo.org/cms/impressum/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: hqCountry
     url: https://redaxo.org/cms/impressum/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: firstRelease
     url: https://api.github.com/repos/redaxo/core
     checkedAt: 2026-10-20
@@ -72,70 +72,70 @@ sources:
     checkedAt: 2026-10-20
   - field: category
     url: https://redaxo.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: language
     url: https://api.github.com/repos/redaxo/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtime
     url: https://redaxo.org/download/core/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtimeMin
     url: https://redaxo.org/download/core/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runtimeMin
     url: https://repo.packagist.org/p2/redaxo/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contentStore
     url: https://redaxo.org/doku/main/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: databases
     url: https://redaxo.org/doku/main/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: adminUi
     url: https://redaxo.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: templating
     url: https://redaxo.org/doku/main/templates/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: i18n
     url: https://redaxo.org/doku/main/mehrsprachigkeit/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: renderingModes
     url: https://redaxo.org/doku/main/templates/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: installMethod
     url: https://redaxo.org/download/core/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: runsAs
     url: https://redaxo.org/doku/main/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://redaxo.org/cms/lizenz/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: license
     url: https://repo.packagist.org/p2/redaxo/core.json
     checkedAt: 2026-10-20
   - field: licenseModel
     url: https://redaxo.org/cms/lizenz/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: currentMajor
     url: https://repo.packagist.org/p2/redaxo/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/redaxo/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: githubStargazers
     url: https://api.github.com/repos/redaxo/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: contributors
     url: https://api.github.com/repos/redaxo/core/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: urls
     url: https://redaxo.org/download/addons/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: pluginCount
     url: https://redaxo.org/download/addons/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-14
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
