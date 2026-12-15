@@ -28,53 +28,53 @@ githubStargazers: 33
 contributors: 3
 httpArchiveSites: 33
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: urls
     url: https://www.phpnuke.ir/
     checkedAt: 2026-10-20
   - field: urls
     url: https://github.com/phpnuke/phpnuke
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainer
     url: https://www.phpnuke.ir/
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/phpnuke/phpnuke
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: category
     url: https://raw.githubusercontent.com/phpnuke/phpnuke/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://raw.githubusercontent.com/phpnuke/phpnuke/master/install.php
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://raw.githubusercontent.com/phpnuke/phpnuke/master/install.php
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: databases
     url: https://raw.githubusercontent.com/phpnuke/phpnuke/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: adminUi
     url: https://github.com/phpnuke/phpnuke
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://raw.githubusercontent.com/phpnuke/phpnuke/master/install.php
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://raw.githubusercontent.com/phpnuke/phpnuke/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: currentMajor
     url: https://api.github.com/repos/phpnuke/phpnuke/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://api.github.com/repos/phpnuke/phpnuke/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: githubStargazers
     url: https://github.com/phpnuke/phpnuke
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contributors
     url: https://github.com/phpnuke/phpnuke
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

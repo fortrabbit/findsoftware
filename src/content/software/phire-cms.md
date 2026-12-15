@@ -33,62 +33,62 @@ packagistDownloads: 121
 contributors: 1
 dependentRepos: 4
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: urls
     url: https://phirecms.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://github.com/phirecms/phirecms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainer
     url: https://github.com/phirecms/phirecms/blob/master/LICENSE.TXT
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: language
     url: https://github.com/phirecms/phirecms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: category
     url: https://github.com/phirecms/phirecms/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://github.com/phirecms/phirecms/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://github.com/phirecms/phirecms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://github.com/phirecms/phirecms/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://github.com/phirecms/phirecms/blob/master/LICENSE.TXT
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: databases
     url: https://github.com/phirecms/phirecms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: adminUi
     url: https://github.com/phirecms/phirecms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://github.com/phirecms/phirecms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runsAs
     url: https://github.com/phirecms/phirecms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: currentMajor
     url: https://repo.packagist.org/p2/phirecms/phirecms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://api.github.com/repos/phirecms/phirecms/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: githubStargazers
     url: https://github.com/phirecms/phirecms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contributors
     url: https://github.com/phirecms/phirecms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: packagistDownloads
     url: https://packagist.org/packages/phirecms/phirecms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/phirecms%2Fphirecms
     checkedAt: 2026-10-25

@@ -30,71 +30,71 @@ licenseModel: open-source
 license: AGPL-3.0
 currentMajor: "9"
 latestReleaseDate: 2025-02-20
-githubStargazers: 122
+githubStargazers: 121
 contributors: 53
 httpArchiveSites: 115
 social:
   forum: https://php-fusion.com/forum
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: urls
     url: https://github.com/PHPFusion/PHPFusion
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://github.com/PHPFusion/PHPFusion
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://github.com/PHPFusion/docs
     checkedAt: 2026-10-20
   - field: maintainer
     url: https://raw.githubusercontent.com/PHPFusion/PHPFusion/v9.10.31/index.php
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: category
     url: https://github.com/PHPFusion/docs/blob/master/phpfusion-9-documentation/1-introduction.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: language
     url: https://github.com/PHPFusion/PHPFusion
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://github.com/PHPFusion/PHPFusion/blob/v9.10.31/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://github.com/PHPFusion/PHPFusion/blob/v9.10.31/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contentStore
     url: https://github.com/PHPFusion/docs/blob/master/phpfusion-9-documentation/4-installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: databases
     url: https://github.com/PHPFusion/PHPFusion/blob/v9.10.31/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: adminUi
     url: https://github.com/PHPFusion/docs/blob/master/phpfusion-9-documentation/1-introduction.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: i18n
     url: https://github.com/PHPFusion/docs/blob/master/phpfusion-9-documentation/1-introduction.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://github.com/PHPFusion/docs/blob/master/phpfusion-9-documentation/4-installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runsAs
     url: https://github.com/PHPFusion/docs/blob/master/phpfusion-9-documentation/3-requirements.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://github.com/PHPFusion/PHPFusion
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: currentMajor
     url: https://github.com/PHPFusion/PHPFusion/releases/tag/v9.10.31
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://github.com/PHPFusion/PHPFusion/releases/tag/v9.10.31
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: githubStargazers
     url: https://github.com/PHPFusion/PHPFusion
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contributors
     url: https://api.github.com/repos/PHPFusion/PHPFusion/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

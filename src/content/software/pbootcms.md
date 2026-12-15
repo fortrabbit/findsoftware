@@ -31,78 +31,78 @@ installMethod: upload the source to a PHP web space
 licenseModel: open-source
 license: Apache 2.0, except one authorization file
 currentMajor: "3"
-latestReleaseDate: 2026-10-12
-githubStargazers: 327
-contributors: 1
+latestReleaseDate: 2026-12-08
+githubStargazers: 353
+contributors: 2
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: name
     url: https://www.pbootcms.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://www.pbootcms.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://api.github.com/repos/pbootcmspro/PbootCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://www.pbootcms.com/docs/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainer
     url: https://www.pbootcms.com/freesn/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: category
     url: https://www.pbootcms.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: language
     url: https://api.github.com/repos/pbootcmspro/PbootCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://github.com/pbootcmspro/PbootCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://github.com/pbootcmspro/PbootCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://github.com/pbootcmspro/PbootCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runsAs
     url: https://github.com/pbootcmspro/PbootCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contentStore
     url: https://github.com/pbootcmspro/PbootCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: databases
     url: https://github.com/pbootcmspro/PbootCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: templating
     url: https://github.com/pbootcmspro/PbootCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: adminUi
     url: https://www.pbootcms.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: i18n
     url: https://github.com/pbootcmspro/PbootCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://github.com/pbootcmspro/PbootCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: licenseModel
     url: https://github.com/pbootcmspro/PbootCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: currentMajor
     url: https://api.github.com/repos/pbootcmspro/PbootCMS/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://api.github.com/repos/pbootcmspro/PbootCMS/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: githubStargazers
     url: https://api.github.com/repos/pbootcmspro/PbootCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contributors
     url: https://api.github.com/repos/pbootcmspro/PbootCMS/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
 ai: authored
 npmWeeklyDownloads: null
 ---
