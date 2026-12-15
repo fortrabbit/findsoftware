@@ -24,61 +24,61 @@ licenseModel: open-source
 license: GPL-3.0
 currentMajor: "5"
 latestReleaseDate: 2026-07-23
-githubStargazers: 233
+githubStargazers: 234
 contributors: 48
 social:
   forum: https://forum.pluxml.org
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: urls
     url: https://pluxml.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://api.github.com/repos/pluxml/PluXml
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://wiki.pluxml.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainer
     url: https://pluxml.org/static2/about-pluxml
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: category
     url: https://pluxml.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: language
     url: https://api.github.com/repos/pluxml/PluXml
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://github.com/pluxml/PluXml/blob/v5.8.23/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://github.com/pluxml/PluXml/blob/v5.8.23/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: adminUi
     url: https://github.com/pluxml/PluXml/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: i18n
     url: https://pluxml.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://pluxml.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://api.github.com/repos/pluxml/PluXml
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: licenseModel
     url: https://pluxml.org/static2/about-pluxml
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: currentMajor
     url: https://api.github.com/repos/pluxml/PluXml/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://api.github.com/repos/pluxml/PluXml/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: githubStargazers
     url: https://api.github.com/repos/pluxml/PluXml
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contributors
     url: https://api.github.com/repos/pluxml/PluXml/contributors
     checkedAt: 2026-10-20

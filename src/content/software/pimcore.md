@@ -33,9 +33,9 @@ renderingModes:
 installMethod: Docker-based installer for the pimcore/skeleton or pimcore/demo-enterprise package
 licenseModel: source-available
 license: Pimcore Open Core License (POCL), proprietary
-latestReleaseDate: 2026-10-13
-githubStargazers: 3879
-packagistDownloads: 4114254
+latestReleaseDate: 2026-12-10
+githubStargazers: 3899
+packagistDownloads: 4297892
 contributors: 777
 packagistMonthlyDownloads: 68830
 httpArchiveSites: 2349
@@ -44,80 +44,80 @@ dependentPackages: 316
 social:
   forum: https://github.com/orgs/pimcore/discussions
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: urls
     url: https://pimcore.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://api.github.com/repos/pimcore/pimcore
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://docs.pimcore.com/platform/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainer
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: hqCountry
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: category
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: language
     url: https://api.github.com/repos/pimcore/pimcore/languages
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: databases
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: adminUi
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: headlessApi
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: templating
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: renderingModes
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: i18n
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://docs.pimcore.com/platform/Getting_Started/Installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://github.com/pimcore/pimcore/blob/v2026.3.2/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://repo.packagist.org/p2/pimcore/pimcore.json
     checkedAt: 2026-10-20
   - field: licenseModel
     url: https://docs.pimcore.com/platform/Pimcore_Platform/Pimcore_Editions/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://pimcore.com/en/pricing
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://api.github.com/repos/pimcore/pimcore/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: githubStargazers
     url: https://api.github.com/repos/pimcore/pimcore
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contributors
     url: https://api.github.com/repos/pimcore/pimcore/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/pimcore/pimcore
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

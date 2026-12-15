@@ -28,82 +28,82 @@ licenseModel: open-source
 license: MIT
 currentMajor: "2"
 latestReleaseDate: 2020-08-29
-githubStargazers: 3902
-packagistDownloads: 38372
+githubStargazers: 3900
+packagistDownloads: 38615
 contributors: 46
 packagistMonthlyDownloads: 108
 httpArchiveSites: 63
 dependentRepos: 61
 dependentPackages: 12
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: status
     url: https://picocms.org/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://picocms.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://github.com/picocms/Pico
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://picocms.org/docs/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainer
     url: https://picocms.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: category
     url: https://picocms.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: language
     url: https://github.com/picocms/Pico
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://picocms.org/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://picocms.org/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contentStore
     url: https://picocms.org/about/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: adminUi
     url: https://picocms.org/docs/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: templating
     url: https://picocms.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://picocms.org/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://picocms.org/download/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runsAs
     url: https://picocms.org/about/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://github.com/picocms/Pico
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://picocms.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: currentMajor
     url: https://github.com/picocms/Pico/releases/tag/v2.1.4
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://github.com/picocms/Pico/releases/tag/v2.1.4
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: packagistDownloads
     url: https://packagist.org/packages/picocms/pico.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: githubStargazers
     url: https://github.com/picocms/Pico
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contributors
     url: https://api.github.com/repos/picocms/Pico/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

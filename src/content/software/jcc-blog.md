@@ -27,72 +27,72 @@ licenseModel: open-source
 license: MIT
 currentMajor: "1"
 latestReleaseDate: 2019-11-04
-githubStargazers: 2851
+githubStargazers: 2846
 packagistDownloads: 5232
 contributors: 28
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: urls
     url: https://github.com/jcc/blog/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://api.github.com/repos/jcc/blog
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://github.com/jcc/blog/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainer
     url: https://github.com/jcc/blog/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainerType
     url: https://api.github.com/users/jcc
     checkedAt: 2026-10-20
   - field: category
     url: https://github.com/jcc/blog/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: basedOn
     url: https://github.com/jcc/blog/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: language
     url: https://api.github.com/repos/jcc/blog
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://repo.packagist.org/p2/jcc/blog.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/jcc/blog.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: adminUi
     url: https://github.com/jcc/blog/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: i18n
     url: https://github.com/jcc/blog/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://github.com/jcc/blog/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://github.com/jcc/blog/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: licenseModel
     url: https://github.com/jcc/blog/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: currentMajor
     url: https://api.github.com/repos/jcc/blog/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://api.github.com/repos/jcc/blog/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: githubStargazers
     url: https://api.github.com/repos/jcc/blog
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contributors
     url: https://api.github.com/repos/jcc/blog/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: packagistDownloads
     url: https://packagist.org/packages/jcc/blog.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
 ai: authored
 npmWeeklyDownloads: null
 ---

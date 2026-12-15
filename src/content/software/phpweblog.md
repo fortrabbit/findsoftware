@@ -26,53 +26,53 @@ license: GPL-2.0, GPL-2.0-or-later
 currentMajor: "0"
 latestReleaseDate: 2001-10-31
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: urls
     url: https://phpweblog.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainer
     url: https://sourceforge.net/projects/phpweblog/files/latest/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: language
     url: https://sourceforge.net/projects/phpweblog/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: category
     url: https://sourceforge.net/projects/phpweblog/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: adminUi
     url: https://sourceforge.net/projects/phpweblog/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://sourceforge.net/projects/phpweblog/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://sourceforge.net/projects/phpweblog/files/latest/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: databases
     url: https://sourceforge.net/projects/phpweblog/files/latest/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://sourceforge.net/projects/phpweblog/files/latest/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runsAs
     url: https://sourceforge.net/projects/phpweblog/files/latest/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://sourceforge.net/projects/phpweblog/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://sourceforge.net/projects/phpweblog/files/latest/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: firstRelease
     url: https://sourceforge.net/projects/phpweblog/files/latest/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: currentMajor
     url: https://phpweblog.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://sourceforge.net/projects/phpweblog/rss
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
 ai: authored
 npmWeeklyDownloads: null
 ---
