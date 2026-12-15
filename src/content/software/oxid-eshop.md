@@ -28,80 +28,80 @@ installMethod: composer
 licenseModel: source-available
 license: Proprietary OXID eShop Community Edition license, non-commercial use only, one tenant, six-month use period unless extended
 currentMajor: "7"
-latestReleaseDate: 2026-10-16
-githubStargazers: 237
-packagistDownloads: 1270560
+latestReleaseDate: 2026-11-26
+githubStargazers: 238
+packagistDownloads: 1315502
 contributors: 128
 packagistMonthlyDownloads: 23688
 httpArchiveSites: 384
 dependentRepos: 125
 dependentPackages: 156
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: name
     url: https://github.com/OXID-eSales/oxideshop_ce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://github.com/OXID-eSales/oxideshop_ce/blob/b-8.0.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://api.github.com/repos/OXID-eSales/oxideshop_ce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://docs.oxid-esales.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainer
     url: https://www.oxid-esales.com/en/legal-notice
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainerType
     url: https://www.oxid-esales.com/en/legal-notice
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: hqCountry
     url: https://www.oxid-esales.com/en
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: category
     url: https://www.oxid-esales.com/en
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: language
     url: https://api.github.com/repos/OXID-eSales/oxideshop_ce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://docs.oxid-esales.com/eshop/en/7.5/installation/new-installation/server-and-system-requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://github.com/OXID-eSales/oxideshop_ce/blob/v7.6.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://docs.oxid-esales.com/developer/en/latest/getting_started/installation/eshop_installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runsAs
     url: https://docs.oxid-esales.com/eshop/en/7.5/installation/new-installation/server-and-system-requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: databases
     url: https://docs.oxid-esales.com/eshop/en/7.5/installation/new-installation/server-and-system-requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://raw.githubusercontent.com/OXID-eSales/oxideshop_ce/v7.6.0/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://www.oxid-esales.com/en/pricing
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: currentMajor
     url: https://repo.packagist.org/p2/oxid-esales/oxideshop-ce.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/oxid-esales/oxideshop-ce.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: githubStargazers
     url: https://api.github.com/repos/OXID-eSales/oxideshop_ce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contributors
     url: https://api.github.com/repos/OXID-eSales/oxideshop_ce/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: packagistDownloads
     url: https://packagist.org/packages/oxid-esales/oxideshop-ce.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
