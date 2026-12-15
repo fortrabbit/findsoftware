@@ -33,9 +33,9 @@ installMethod: zip download, git clone, composer create-project
 licenseModel: open-core
 license: MPL-2.0, MIT
 currentMajor: "3"
-latestReleaseDate: 2026-08-28
-githubStargazers: 1160
-packagistDownloads: 37488
+latestReleaseDate: 2026-11-26
+githubStargazers: 1164
+packagistDownloads: 39904
 contributors: 36
 packagistMonthlyDownloads: 1518
 httpArchiveSites: 2792
@@ -45,92 +45,92 @@ social:
   forum: https://processwire.com/talk/
 wikidata: Q3021710
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-15
 sources:
   - field: name
     url: https://processwire.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://processwire.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://api.github.com/repos/processwire/processwire
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://processwire.com/docs/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: maintainer
     url: https://processwire.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: category
     url: https://processwire.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: language
     url: https://api.github.com/repos/processwire/processwire
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtime
     url: https://processwire.com/docs/start/install/new/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://processwire.com/docs/start/install/new/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runtimeMin
     url: https://repo.packagist.org/p2/processwire/processwire.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contentStore
     url: https://processwire.com/docs/start/install/new/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: databases
     url: https://processwire.com/docs/start/install/new/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: adminUi
     url: https://processwire.com/about/background/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: templating
     url: https://processwire.com/docs/start/templates/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: i18n
     url: https://processwire.com/about/features/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: renderingModes
     url: https://processwire.com/docs/start/templates/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: installMethod
     url: https://processwire.com/docs/start/install/new/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: runsAs
     url: https://processwire.com/docs/start/templates/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://processwire.com/about/license/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: license
     url: https://repo.packagist.org/p2/processwire/processwire.json
     checkedAt: 2026-10-20
   - field: license
     url: https://processwire.com/about/license/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: licenseModel
     url: https://processwire.com/about/license/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: currentMajor
     url: https://repo.packagist.org/p2/processwire/processwire.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/processwire/processwire.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: githubStargazers
     url: https://api.github.com/repos/processwire/processwire
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: contributors
     url: https://api.github.com/repos/processwire/processwire/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: packagistDownloads
     url: https://packagist.org/packages/processwire/processwire.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: urls
     url: https://processwire.com/modules/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-15
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q3021710
     checkedAt: 2026-10-20
