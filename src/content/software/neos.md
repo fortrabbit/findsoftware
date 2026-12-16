@@ -31,90 +31,90 @@ installMethod: docker, ddev, manual
 licenseModel: open-source
 license: GPL-3.0, GPL-3.0-or-later
 currentMajor: "9"
-latestReleaseDate: 2026-10-09
-githubStargazers: 265
-packagistDownloads: 1085126
+latestReleaseDate: 2026-12-01
+githubStargazers: 266
+packagistDownloads: 1126207
 packagistMonthlyDownloads: 17555
 dependentRepos: 624
 dependentPackages: 589
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-16
 sources:
   - field: urls
     url: https://api.github.com/repos/neos/neos-development-collection
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://github.com/neos/neos-development-collection
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://docs.neos.io/guide/installation-development-setup
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: maintainer
     url: https://www.neos.io/footer-content/imprint.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: hqCountry
     url: https://www.neos.io/community/neos-foundation-ev.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: category
     url: https://www.neos.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: basedOn
     url: https://raw.githubusercontent.com/neos/neos-development-collection/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: language
     url: https://api.github.com/repos/neos/neos-development-collection
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtime
     url: https://docs.neos.io/guide/installation-development-setup/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtimeMin
     url: https://repo.packagist.org/p2/neos/neos.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtimeMin
     url: https://docs.neos.io/guide/installation-development-setup/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: templating
     url: https://raw.githubusercontent.com/neos/neos-development-collection/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: i18n
     url: https://www.neos.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: adminUi
     url: https://www.neos.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: installMethod
     url: https://docs.neos.io/guide/installation-development-setup
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runsAs
     url: https://docs.neos.io/guide/installation-development-setup/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://api.github.com/repos/neos/neos-development-collection
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://raw.githubusercontent.com/neos/neos-development-collection/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://repo.packagist.org/p2/neos/neos.json
     checkedAt: 2026-10-20
   - field: currentMajor
     url: https://api.github.com/repos/neos/neos-development-collection/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: latestReleaseDate
     url: https://api.github.com/repos/neos/neos-development-collection/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: githubStargazers
     url: https://api.github.com/repos/neos/neos-development-collection
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: packagistDownloads
     url: https://packagist.org/packages/neos/neos.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: packagistDownloads
     url: https://packagist.org/packages/neos/neos.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://www.neos.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/neos%2Fneos
     checkedAt: 2026-10-25
