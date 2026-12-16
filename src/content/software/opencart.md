@@ -30,72 +30,72 @@ licenseModel: open-source
 license: GPL-3.0, GPL-3.0-or-later
 currentMajor: "4"
 latestReleaseDate: 2026-08-11
-githubStargazers: 8218
+githubStargazers: 8249
 contributors: 329
 httpArchiveSites: 20579
 social:
   x: https://twitter.com/opencart
   forum: https://forum.opencart.com
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-16
 sources:
   - field: urls
     url: https://www.opencart.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://github.com/opencart/opencart
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://docs.opencart.com/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: maintainer
     url: https://www.opencart.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: category
     url: https://github.com/opencart/opencart/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: language
     url: https://github.com/opencart/opencart
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtime
     url: https://github.com/opencart/opencart/blob/4.1.0.4/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtimeMin
     url: https://github.com/opencart/opencart/blob/4.1.0.4/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: templating
     url: https://github.com/opencart/opencart/blob/4.1.0.4/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: databases
     url: https://docs.opencart.com/getting-started/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: installMethod
     url: https://github.com/opencart/opencart/blob/master/INSTALL.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runsAs
     url: https://github.com/opencart/opencart/blob/master/INSTALL.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: adminUi
     url: https://docs.opencart.com/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://github.com/opencart/opencart/blob/master/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://github.com/opencart/opencart/blob/4.1.0.4/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: currentMajor
     url: https://github.com/opencart/opencart/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: latestReleaseDate
     url: https://github.com/opencart/opencart/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: firstRelease
     url: https://www.opencart.com/index.php?route=cms/company
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: githubStargazers
     url: https://github.com/opencart/opencart
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: contributors
     url: https://github.com/opencart/opencart/graphs/contributors
     checkedAt: 2026-10-20

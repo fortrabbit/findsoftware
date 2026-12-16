@@ -28,10 +28,10 @@ installMethod: composer
 licenseModel: open-source
 license: OSL-3.0, AFL-3.0
 currentMajor: "20"
-latestReleaseDate: 2026-05-04
-githubStargazers: 932
-packagistDownloads: 259392
-contributors: 212
+latestReleaseDate: 2026-12-15
+githubStargazers: 939
+packagistDownloads: 275802
+contributors: 221
 packagistMonthlyDownloads: 5715
 dependentRepos: 31
 dependentPackages: 21
@@ -40,74 +40,74 @@ social:
   mastodon: https://phpc.social/@OpenMageProject
   discord: https://discord.com/invite/EV8aNbU
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-16
 sources:
   - field: name
     url: https://www.openmage.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://api.github.com/repos/OpenMage/magento-lts
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://api.github.com/repos/OpenMage/magento-lts
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://github.com/OpenMage/magento-lts/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: maintainer
     url: https://www.openmage.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: maintainerType
     url: https://www.openmage.org/openmage/install.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: firstRelease
     url: https://www.openmage.org/supported-versions.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: category
     url: https://www.openmage.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: language
     url: https://api.github.com/repos/OpenMage/magento-lts
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtime
     url: https://github.com/OpenMage/magento-lts/blob/v20.18.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtimeMin
     url: https://github.com/OpenMage/magento-lts/blob/v20.18.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: installMethod
     url: https://www.openmage.org/openmage/install.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runsAs
     url: https://docs.openmage.org/users/install/use-composer/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: databases
     url: https://github.com/OpenMage/magento-lts/blob/main/docs/content/users/requirements.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: adminUi
     url: https://www.openmage.org/partners/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://api.github.com/repos/OpenMage/magento-lts
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://github.com/OpenMage/magento-lts/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: currentMajor
     url: https://api.github.com/repos/OpenMage/magento-lts/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: latestReleaseDate
     url: https://api.github.com/repos/OpenMage/magento-lts/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: githubStargazers
     url: https://api.github.com/repos/OpenMage/magento-lts
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: contributors
     url: https://api.github.com/repos/OpenMage/magento-lts/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: packagistDownloads
     url: https://packagist.org/packages/openmage/magento-lts.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/openmage%2Fmagento-lts
     checkedAt: 2026-10-25

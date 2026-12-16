@@ -27,78 +27,78 @@ licenseModel: open-source
 license: MIT
 currentMajor: "14"
 latestReleaseDate: 2026-03-21
-githubStargazers: 4799
-packagistDownloads: 2648579
-contributors: 178
+githubStargazers: 4794
+packagistDownloads: 2725233
+contributors: 179
 packagistMonthlyDownloads: 35731
 dependentRepos: 186
 dependentPackages: 55
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-16
 sources:
   - field: name
     url: https://orchid.software
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://github.com/orchidsoftware/platform/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://api.github.com/repos/orchidsoftware/platform
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://orchid.software/en/docs/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: maintainer
     url: https://github.com/orchidsoftware/platform/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: maintainerType
     url: https://github.com/orchidsoftware/platform/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: category
     url: https://github.com/orchidsoftware/platform/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: basedOn
     url: https://github.com/orchidsoftware/platform/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: language
     url: https://api.github.com/repos/orchidsoftware/platform
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtime
     url: https://github.com/orchidsoftware/platform/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: installMethod
     url: https://orchid.software/en/docs/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runsAs
     url: https://orchid.software/en/docs/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: templating
     url: https://orchid.software/en/docs/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: adminUi
     url: https://github.com/orchidsoftware/platform/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://github.com/orchidsoftware/platform/blob/14.53.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: licenseModel
     url: https://github.com/orchidsoftware/platform/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: currentMajor
     url: https://api.github.com/repos/orchidsoftware/platform/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: latestReleaseDate
     url: https://api.github.com/repos/orchidsoftware/platform/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: githubStargazers
     url: https://api.github.com/repos/orchidsoftware/platform
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: contributors
     url: https://api.github.com/repos/orchidsoftware/platform/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: packagistDownloads
     url: https://packagist.org/packages/orchid/platform.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/orchid%2Fplatform
     checkedAt: 2026-10-25
