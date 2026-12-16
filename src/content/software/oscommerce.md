@@ -30,81 +30,81 @@ installMethod: git clone, archive download
 licenseModel: source-available
 license: Custom osCommerce v4 programme terms limiting use to testing, followed by the GPL-2.0 text
 currentMajor: "4"
-githubStargazers: 57
+githubStargazers: 56
 contributors: 3
 httpArchiveSites: 1641
 social:
   x: https://twitter.com/osCommerce
   forum: https://www.oscommerce.com/forums/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-16
 sources:
   - field: name
     url: https://github.com/osCommerce/osCommerce-V4
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://github.com/osCommerce/osCommerce-V4/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://api.github.com/repos/osCommerce/osCommerce-V4
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: maintainer
     url: https://www.oscommerce.com/legal-policies
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: maintainerType
     url: https://www.oscommerce.com/legal-policies
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: hqCountry
     url: https://www.oscommerce.com/legal-policies
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: category
     url: https://github.com/osCommerce/osCommerce-V4/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: basedOn
     url: https://github.com/osCommerce/osCommerce-V4/blob/main/lib/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: language
     url: https://api.github.com/repos/osCommerce/osCommerce-V4
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtime
     url: https://github.com/osCommerce/osCommerce-V4/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtimeMin
     url: https://www.oscommerce.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtimeMin
     url: https://github.com/osCommerce/osCommerce-V4/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: installMethod
     url: https://github.com/osCommerce/osCommerce-V4/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runsAs
     url: https://github.com/osCommerce/osCommerce-V4/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: databases
     url: https://www.oscommerce.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: databases
     url: https://www.oscommerce.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: adminUi
     url: https://github.com/osCommerce/osCommerce-V4/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: i18n
     url: https://www.oscommerce.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://raw.githubusercontent.com/osCommerce/osCommerce-V4/main/LICENSE.TXT
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: currentMajor
     url: https://github.com/osCommerce/osCommerce-V4/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: githubStargazers
     url: https://api.github.com/repos/osCommerce/osCommerce-V4
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: contributors
     url: https://api.github.com/repos/osCommerce/osCommerce-V4/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

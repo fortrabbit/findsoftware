@@ -8,7 +8,7 @@ urls:
 category:
   - ssg
 description: Documentation tool that builds HTML pages from Markdown files, written in Groovy.
-status: active
+status: stub
 maintainer: The respective authors and developers
 maintainerType: community
 firstRelease: 2013
