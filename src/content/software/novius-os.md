@@ -34,44 +34,44 @@ contributors: 17
 social:
   x: https://twitter.com/NoviusOS
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-16
 sources:
   - field: urls
     url: https://api.github.com/repos/novius-os/novius-os
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: language
     url: https://api.github.com/repos/novius-os/novius-os
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtime
     url: https://github.com/novius-os/novius-os/blob/master/elche/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtimeMin
     url: https://github.com/novius-os/novius-os/blob/master/elche/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: contentStore
     url: https://github.com/novius-os/novius-os/blob/master/elche/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: adminUi
     url: https://github.com/novius-os/novius-os/blob/master/elche/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://github.com/novius-os/novius-os/blob/master/elche/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: currentMajor
     url: https://github.com/novius-os/novius-os/blob/master/elche/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: latestReleaseDate
     url: https://api.github.com/repos/novius-os/novius-os/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: githubStargazers
     url: https://api.github.com/repos/novius-os/novius-os
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: contributors
     url: https://api.github.com/repos/novius-os/novius-os/contributors
     checkedAt: 2026-10-20
   - field: maintainer
     url: https://raw.githubusercontent.com/novius-os/novius-os/master/index.php
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
 ai: authored
 npmWeeklyDownloads: null
 ---

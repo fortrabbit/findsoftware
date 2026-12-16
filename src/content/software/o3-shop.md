@@ -33,85 +33,85 @@ installMethod: composer create-project
 licenseModel: open-source
 license: GPL-3.0
 currentMajor: "1"
-latestReleaseDate: 2026-10-08
+latestReleaseDate: 2026-12-15
 githubStargazers: 6
-packagistDownloads: 1356
+packagistDownloads: 1402
 contributors: 15
 packagistMonthlyDownloads: 31
 social:
   forum: https://community.o3-shop.com/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-16
 sources:
   - field: name
     url: https://www.o3-shop.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://www.o3-shop.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://api.github.com/repos/o3-shop/shop-ce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://docs.o3-shop.com/en/latest/User/Installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: language
     url: https://github.com/o3-shop/shop-ce/blob/v1.7.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtime
     url: https://docs.o3-shop.com/en/latest/User/Installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtimeMin
     url: https://docs.o3-shop.com/en/latest/User/Installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: basedOn
     url: https://www.o3-shop.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: category
     url: https://www.o3-shop.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: databases
     url: https://docs.o3-shop.com/en/latest/User/Installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: contentStore
     url: https://www.o3-shop.com/installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: adminUi
     url: https://www.o3-shop.com/installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: installMethod
     url: https://www.o3-shop.com/installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: renderingModes
     url: https://docs.o3-shop.com/en/latest/User/Installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runsAs
     url: https://docs.o3-shop.com/en/latest/User/Installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://api.github.com/repos/o3-shop/shop-ce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: maintainerType
     url: https://www.o3-shop.com/about.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: currentMajor
     url: https://api.github.com/repos/o3-shop/shop-ce/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: latestReleaseDate
     url: https://api.github.com/repos/o3-shop/shop-ce/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: githubStargazers
     url: https://api.github.com/repos/o3-shop/shop-ce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: contributors
     url: https://api.github.com/repos/o3-shop/shop-ce/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/o3-shop/o3-shop.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: maintainer
     url: https://www.o3-shop.com/impressum.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: packagistMonthlyDownloads
     url: https://packagist.org/packages/o3-shop/o3-shop/stats.json
     checkedAt: 2026-10-25

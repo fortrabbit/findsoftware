@@ -31,78 +31,78 @@ licenseModel: open-source
 license: GPL-3.0, GPL-3.0-or-later
 currentMajor: "3"
 latestReleaseDate: 2026-09-25
-githubStargazers: 555
+githubStargazers: 565
 contributors: 49
 social:
   bluesky: https://bsky.app/profile/omeka.org
   mastodon: https://fosstodon.org/@Omeka
   forum: https://forum.omeka.org/c/omeka-classic
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-16
 sources:
   - field: name
     url: https://omeka.org/classic/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://omeka.org/classic/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://api.github.com/repos/omeka/Omeka
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://omeka.org/classic/docs/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://omeka.org/classic/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: language
     url: https://api.github.com/repos/omeka/Omeka
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtime
     url: https://omeka.org/classic/docs/Installation/System_Requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtimeMin
     url: https://omeka.org/classic/docs/Installation/System_Requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: category
     url: https://omeka.org/classic/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: databases
     url: https://omeka.org/classic/docs/Installation/System_Requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: adminUi
     url: https://omeka.org/classic/docs/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: installMethod
     url: https://omeka.org/classic/docs/Installation/Installing/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: renderingModes
     url: https://omeka.org/classic/docs/Installation/System_Requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runsAs
     url: https://omeka.org/classic/docs/Installation/System_Requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://api.github.com/repos/omeka/Omeka
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://github.com/omeka/Omeka/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: currentMajor
     url: https://api.github.com/repos/omeka/Omeka/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: latestReleaseDate
     url: https://api.github.com/repos/omeka/Omeka/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: githubStargazers
     url: https://api.github.com/repos/omeka/Omeka
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: contributors
     url: https://api.github.com/repos/omeka/Omeka/contributors
     checkedAt: 2026-10-20
   - field: maintainer
     url: https://github.com/omeka/Omeka/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
 ai: authored
 npmWeeklyDownloads: null
 ---

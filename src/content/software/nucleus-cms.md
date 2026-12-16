@@ -28,44 +28,44 @@ currentMajor: "3"
 githubStargazers: 13
 contributors: 25
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-16
 sources:
   - field: urls
     url: https://api.github.com/repos/NucleusCMS/NucleusCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: urls
     url: https://github.com/NucleusCMS/NucleusCMS/blob/master/nucleus/documentation/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: language
     url: https://api.github.com/repos/NucleusCMS/NucleusCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runtime
     url: https://github.com/NucleusCMS/NucleusCMS/blob/master/install/index.php
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: category
     url: https://github.com/NucleusCMS/NucleusCMS/blob/master/nucleus/documentation/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: databases
     url: https://github.com/NucleusCMS/NucleusCMS/blob/master/nucleus/documentation/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: renderingModes
     url: https://github.com/NucleusCMS/NucleusCMS/blob/master/install/index.php
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: runsAs
     url: https://github.com/NucleusCMS/NucleusCMS/blob/master/install/index.php
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://github.com/NucleusCMS/NucleusCMS/blob/master/nucleus/documentation/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: license
     url: https://github.com/NucleusCMS/NucleusCMS/blob/master/nucleus/documentation/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: currentMajor
     url: https://github.com/NucleusCMS/NucleusCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: githubStargazers
     url: https://api.github.com/repos/NucleusCMS/NucleusCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-16
   - field: contributors
     url: https://api.github.com/repos/NucleusCMS/NucleusCMS/contributors
     checkedAt: 2026-10-20
