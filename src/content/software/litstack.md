@@ -27,8 +27,8 @@ licenseModel: open-source
 license: MIT
 currentMajor: "3"
 latestReleaseDate: 2026-06-02
-githubStargazers: 860
-packagistDownloads: 32618
+githubStargazers: 859
+packagistDownloads: 32983
 contributors: 19
 packagistMonthlyDownloads: 59
 dependentRepos: 11
@@ -36,71 +36,71 @@ dependentPackages: 8
 social:
   discord: https://discord.gg/u4qpb5P
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-17
 sources:
   - field: status
     url: https://github.com/litstack/litstack/blob/3.x/Readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://litstack.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://litstack.io/docs
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://api.github.com/repos/litstack/litstack
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainer
     url: https://aw-studio.de/impressum
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainerType
     url: https://aw-studio.de/impressum
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: hqCountry
     url: https://aw-studio.de/impressum
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: category
     url: https://litstack.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: basedOn
     url: https://litstack.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://api.github.com/repos/litstack/litstack
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: language
     url: https://api.github.com/repos/litstack/litstack
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtime
     url: https://litstack.io/docs
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtimeMin
     url: https://litstack.io/docs
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: adminUi
     url: https://litstack.io/docs
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: templating
     url: https://litstack.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: installMethod
     url: https://litstack.io/docs
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: currentMajor
     url: https://api.github.com/repos/litstack/litstack/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: latestReleaseDate
     url: https://api.github.com/repos/litstack/litstack/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: packagistDownloads
     url: https://packagist.org/packages/litstack/litstack.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: githubStargazers
     url: https://api.github.com/repos/litstack/litstack
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: contributors
     url: https://api.github.com/repos/litstack/litstack/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/litstack%2Flitstack
     checkedAt: 2026-10-25

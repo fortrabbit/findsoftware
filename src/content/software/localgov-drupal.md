@@ -23,66 +23,66 @@ installMethod: composer create-project drupal/localgov_project:^4.0
 licenseModel: open-source
 license: GPL-2.0-or-later
 currentMajor: "4"
-latestReleaseDate: 2026-09-14
-packagistDownloads: 20009
+latestReleaseDate: 2026-12-09
+packagistDownloads: 30893
 packagistMonthlyDownloads: 3650
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-17
 sources:
   - field: name
     url: https://localgovdrupal.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://localgovdrupal.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainer
     url: https://localgovdrupal.org/localgov-drupal-subscriber-and-membership-terms-and-conditions
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainerType
     url: https://localgovdrupal.org/localgov-drupal-subscriber-and-membership-terms-and-conditions
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: description
     url: https://www.drupal.org/project/localgov
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: category
     url: https://www.drupal.org/project/localgov
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: language
     url: https://api.github.com/repos/localgovdrupal/localgov
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtime
     url: https://github.com/localgovdrupal/localgov/blob/3.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: installMethod
     url: https://project.pages.drupalcode.org/localgov_docs/legacy-documentation/deploying-localgov-drupal/installing-and-deploying-lgd/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: licenseModel
     url: https://github.com/localgovdrupal/localgov/blob/3.x/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://repo.packagist.org/p2/drupal/localgov.json
     checkedAt: 2026-10-20
   - field: urls
     url: https://docs.localgovdrupal.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://repo.packagist.org/p2/drupal/localgov.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/drupal/localgov.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: basedOn
     url: https://www.drupal.org/project/localgov
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: currentMajor
     url: https://repo.packagist.org/p2/drupal/localgov.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/drupal/localgov.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: packagistDownloads
     url: https://packagist.org/packages/drupal/localgov.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: packagistMonthlyDownloads
     url: https://packagist.org/packages/drupal/localgov/stats.json
     checkedAt: 2026-10-25

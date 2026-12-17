@@ -30,55 +30,55 @@ licenseModel: source-available
 license: CC-BY-ND-4.0
 currentMajor: "2"
 latestReleaseDate: 2026-09-21
-githubStargazers: 236
+githubStargazers: 240
 contributors: 19
 social:
   forum: https://www.litecart.net/forums/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-17
 sources:
   - field: urls
     url: https://api.github.com/repos/litecart/litecart
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://api.github.com/repos/litecart/litecart
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainer
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: category
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: language
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtime
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtimeMin
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: contentStore
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: databases
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: adminUi
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: installMethod
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runsAs
     url: https://raw.githubusercontent.com/litecart/litecart/2.7.1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://github.com/litecart/litecart/blob/2.7.1/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: currentMajor
     url: https://api.github.com/repos/litecart/litecart/git/refs/tags/2.7.1
     checkedAt: 2026-10-20
@@ -87,7 +87,7 @@ sources:
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/litecart/litecart
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: contributors
     url: https://api.github.com/repos/litecart/litecart/contributors
     checkedAt: 2026-10-20
