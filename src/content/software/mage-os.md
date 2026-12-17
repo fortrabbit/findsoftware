@@ -31,82 +31,82 @@ installMethod: composer create-project --repository-url=https://repo.mage-os.org
 licenseModel: open-source
 license: OSL-3.0, OSL 3.0 for application code, AFL 3.0 for static assets, themes and translations
 currentMajor: "3"
-latestReleaseDate: 2026-10-15
-githubStargazers: 321
+latestReleaseDate: 2026-12-16
+githubStargazers: 335
 contributors: 3199
 httpArchiveSites: 67
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-17
 sources:
   - field: name
     url: https://mage-os.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://mage-os.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://api.github.com/repos/mage-os/mageos-magento2
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://devdocs.mage-os.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainer
     url: https://mage-os.org/imprint
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainerType
     url: https://mage-os.org/imprint
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: hqCountry
     url: https://mage-os.org/imprint
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: category
     url: https://mage-os.org/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: basedOn
     url: https://mage-os.org/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: language
     url: https://api.github.com/repos/mage-os/mageos-magento2
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtime
     url: https://mage-os.org/get-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtimeMin
     url: https://mage-os.org/get-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: databases
     url: https://mage-os.org/get-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: adminUi
     url: https://mage-os.org/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: installMethod
     url: https://mage-os.org/get-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runsAs
     url: https://mage-os.org/get-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://api.github.com/repos/mage-os/mageos-magento2
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://mage-os.org/terms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://mage-os.org/terms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: licenseModel
     url: https://mage-os.org/terms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: currentMajor
     url: https://repo.mage-os.org/p2/mage-os/project-community-edition.json
     checkedAt: 2026-10-20
   - field: latestReleaseDate
     url: https://api.github.com/repos/mage-os/mageos-magento2/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: githubStargazers
     url: https://api.github.com/repos/mage-os/mageos-magento2
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: contributors
     url: https://github.com/mage-os/mageos-magento2
     checkedAt: 2026-10-20

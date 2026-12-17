@@ -30,8 +30,8 @@ licenseModel: open-source
 license: GPL-2.0, GPL-2.0+
 currentMajor: "3"
 latestReleaseDate: 2026-08-26
-githubStargazers: 1413
-packagistDownloads: 11752
+githubStargazers: 1415
+packagistDownloads: 16218
 packagistMonthlyDownloads: 838
 httpArchiveSites: 5508
 dependentRepos: 5
@@ -39,53 +39,53 @@ dependentPackages: 1
 social:
   forum: https://forums.modx.com/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-17
 sources:
   - field: urls
     url: https://api.github.com/repos/modxcms/revolution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://github.com/modxcms/revolution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://raw.githubusercontent.com/modxcms/revolution/3.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainer
     url: https://raw.githubusercontent.com/modxcms/revolution/3.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: category
     url: https://raw.githubusercontent.com/modxcms/revolution/3.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: language
     url: https://api.github.com/repos/modxcms/revolution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtime
     url: https://raw.githubusercontent.com/modxcms/revolution/3.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtimeMin
     url: https://raw.githubusercontent.com/modxcms/revolution/3.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: i18n
     url: https://raw.githubusercontent.com/modxcms/revolution/3.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: databases
     url: https://github.com/modxorg/Docs/blob/3.x/en/getting-started/server-requirements.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: contentStore
     url: https://github.com/modxorg/Docs/blob/3.x/en/getting-started/server-requirements.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: installMethod
     url: https://github.com/modxorg/Docs/blob/3.x/en/getting-started/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: installMethod
     url: https://github.com/modxorg/Docs/blob/3.x/en/getting-started/installation/composer.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runsAs
     url: https://github.com/modxorg/Docs/blob/3.x/en/getting-started/server-requirements.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://api.github.com/repos/modxcms/revolution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://repo.packagist.org/p2/modx/revolution.json
     checkedAt: 2026-10-20
@@ -97,13 +97,13 @@ sources:
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/modxcms/revolution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: packagistDownloads
     url: https://packagist.org/packages/modx/revolution.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: packagistDownloads
     url: https://packagist.org/packages/modx/revolution.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

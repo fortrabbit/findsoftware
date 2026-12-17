@@ -27,9 +27,9 @@ installMethod: composer create-project luyadev/luya-kickstarter:^1.0
 licenseModel: open-source
 license: MIT
 currentMajor: "2"
-latestReleaseDate: 2024-02-07
-githubStargazers: 802
-packagistDownloads: 213423
+latestReleaseDate: 2026-12-10
+githubStargazers: 800
+packagistDownloads: 216559
 contributors: 71
 packagistMonthlyDownloads: 1365
 dependentRepos: 53
@@ -38,71 +38,71 @@ social:
   x: https://twitter.com/luyadev
   forum: https://github.com/orgs/luyadev/discussions
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-17
 sources:
   - field: name
     url: https://luya.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://luya.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://api.github.com/repos/luyadev/luya
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://luya.io/guide/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainer
     url: https://github.com/luyadev/luya/blob/master/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainerType
     url: https://github.com/luyadev/luya/blob/master/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: category
     url: https://luya.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: basedOn
     url: https://luya.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: language
     url: https://api.github.com/repos/luyadev/luya
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtime
     url: https://luya.io/guide/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: databases
     url: https://luya.io/guide/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: adminUi
     url: https://luya.io/guide/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: installMethod
     url: https://luya.io/guide/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://api.github.com/repos/luyadev/luya
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: licenseModel
     url: https://github.com/luyadev/luya/blob/master/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: currentMajor
     url: https://repo.packagist.org/p2/luyadev/luya-core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: latestReleaseDate
     url: https://api.github.com/repos/luyadev/luya/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: githubStargazers
     url: https://api.github.com/repos/luyadev/luya
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: contributors
     url: https://github.com/luyadev/luya
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/luyadev/luya-core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://luya.io/guide/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/luyadev%2Fluya-core
     checkedAt: 2026-10-25

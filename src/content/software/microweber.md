@@ -17,7 +17,7 @@ runtime:
   - php
 hosting:
   - php
-runtimeMin: php 8.2
+runtimeMin: php 8.4
 basedOn:
   - laravel
 databases:
@@ -33,9 +33,9 @@ installMethod: composer create-project, zip download
 licenseModel: open-source
 license: MIT
 currentMajor: "2"
-latestReleaseDate: 2025-08-14
-githubStargazers: 3439
-packagistDownloads: 14063
+latestReleaseDate: 2026-11-19
+githubStargazers: 3448
+packagistDownloads: 14205
 contributors: 71
 packagistMonthlyDownloads: 72
 dependentRepos: 5
@@ -43,71 +43,71 @@ dependentPackages: 1
 social:
   discord: https://discord.gg/Bsue9ey
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-17
 sources:
   - field: urls
     url: https://api.github.com/repos/microweber/microweber
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://github.com/microweber/microweber
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainer
     url: https://raw.githubusercontent.com/microweber/microweber/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: category
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: basedOn
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: language
     url: https://raw.githubusercontent.com/microweber/microweber/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtime
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtimeMin
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtimeMin
     url: https://repo.packagist.org/p2/microweber/microweber.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: databases
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: adminUi
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: i18n
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: installMethod
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runsAs
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://api.github.com/repos/microweber/microweber
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: currentMajor
     url: https://raw.githubusercontent.com/microweber/microweber/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: latestReleaseDate
     url: https://api.github.com/repos/microweber/microweber/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: githubStargazers
     url: https://api.github.com/repos/microweber/microweber
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: contributors
     url: https://api.github.com/repos/microweber/microweber/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/microweber/microweber.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/microweber%2Fmicroweber
     checkedAt: 2026-10-25
