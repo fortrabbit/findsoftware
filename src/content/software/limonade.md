@@ -22,41 +22,41 @@ licenseModel: open-source
 license: MIT
 currentMajor: "0"
 latestReleaseDate: 2010-11-27
-githubStargazers: 730
+githubStargazers: 728
 contributors: 25
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-17
 sources:
   - field: urls
     url: https://limonade-php.github.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://github.com/sofadesign/limonade/blob/master/README.mkd
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: urls
     url: https://api.github.com/repos/sofadesign/limonade
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: maintainer
     url: https://limonade-php.github.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: category
     url: https://limonade-php.github.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: license
     url: https://api.github.com/repos/sofadesign/limonade
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: language
     url: https://api.github.com/repos/sofadesign/limonade
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtime
     url: https://github.com/sofadesign/limonade/blob/master/README.mkd
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: runtimeMin
     url: https://github.com/sofadesign/limonade/blob/master/README.mkd
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: installMethod
     url: https://limonade-php.github.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: currentMajor
     url: https://api.github.com/repos/sofadesign/limonade/git/refs/tags/v0.5.1
     checkedAt: 2026-10-20
@@ -65,10 +65,10 @@ sources:
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/sofadesign/limonade
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
   - field: contributors
     url: https://api.github.com/repos/sofadesign/limonade/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-17
 ai: authored
 npmWeeklyDownloads: null
 ---
