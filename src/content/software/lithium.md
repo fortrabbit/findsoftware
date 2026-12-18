@@ -24,51 +24,51 @@ licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "2"
 latestReleaseDate: 2025-08-15
-githubStargazers: 1217
-packagistDownloads: 218708
+githubStargazers: 1219
+packagistDownloads: 228390
 contributors: 101
 packagistMonthlyDownloads: 2440
 dependentRepos: 81
 dependentPackages: 51
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-18
 sources:
   - field: urls
     url: https://api.github.com/repos/UnionOfRAD/lithium
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: license
     url: https://api.github.com/repos/UnionOfRAD/lithium
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: language
     url: https://api.github.com/repos/UnionOfRAD/lithium
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtime
     url: https://repo.packagist.org/p2/unionofrad/lithium.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/unionofrad/lithium.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: databases
     url: https://github.com/UnionOfRAD/lithium/blob/v2.0.2/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: installMethod
     url: https://github.com/UnionOfRAD/framework
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: currentMajor
     url: https://repo.packagist.org/p2/unionofrad/lithium.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/unionofrad/lithium.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: packagistDownloads
     url: https://packagist.org/packages/unionofrad/lithium.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: githubStargazers
     url: https://api.github.com/repos/UnionOfRAD/lithium
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: contributors
     url: https://api.github.com/repos/UnionOfRAD/lithium/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/unionofrad%2Flithium
     checkedAt: 2026-10-25
