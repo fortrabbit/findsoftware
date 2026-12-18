@@ -27,79 +27,79 @@ installMethod: composer require
 licenseModel: open-source
 license: MIT
 currentMajor: "1"
-latestReleaseDate: 2026-06-26
-githubStargazers: 676
-packagistDownloads: 178462
-contributors: 34
+latestReleaseDate: 2026-10-27
+githubStargazers: 702
+packagistDownloads: 197885
+contributors: 35
 packagistMonthlyDownloads: 13736
 dependentRepos: 35
 dependentPackages: 3
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-18
 sources:
   - field: name
     url: https://github.com/spatie/laravel-export/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://api.github.com/repos/spatie/laravel-export
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://github.com/spatie/laravel-export/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: maintainer
     url: https://spatie.be/privacy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: hqCountry
     url: https://spatie.be/privacy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: maintainerType
     url: https://spatie.be/privacy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: license
     url: https://api.github.com/repos/spatie/laravel-export
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: licenseModel
     url: https://github.com/spatie/laravel-export/blob/main/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: category
     url: https://github.com/spatie/laravel-export/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: basedOn
     url: https://github.com/spatie/laravel-export/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: language
     url: https://api.github.com/repos/spatie/laravel-export
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtime
     url: https://repo.packagist.org/p2/spatie/laravel-export.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/spatie/laravel-export.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: renderingModes
     url: https://github.com/spatie/laravel-export/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runsAs
     url: https://github.com/spatie/laravel-export/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: installMethod
     url: https://github.com/spatie/laravel-export/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: currentMajor
     url: https://repo.packagist.org/p2/spatie/laravel-export.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: latestReleaseDate
     url: https://api.github.com/repos/spatie/laravel-export/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: githubStargazers
     url: https://api.github.com/repos/spatie/laravel-export
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: contributors
     url: https://api.github.com/repos/spatie/laravel-export/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: packagistDownloads
     url: https://packagist.org/packages/spatie/laravel-export.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/spatie%2Flaravel-export
     checkedAt: 2026-10-25

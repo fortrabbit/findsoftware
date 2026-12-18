@@ -25,14 +25,14 @@ licenseModel: open-source
 license: MIT
 currentMajor: "1"
 latestReleaseDate: 2022-05-24
-githubStargazers: 11128
-packagistDownloads: 3257862
+githubStargazers: 11125
+packagistDownloads: 3320275
 contributors: 226
 packagistMonthlyDownloads: 29492
 dependentRepos: 2708
 dependentPackages: 514
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-18
 sources:
   - field: name
     url: https://laravel-admin.org/docs/en/
@@ -42,7 +42,7 @@ sources:
     checkedAt: 2026-10-20
   - field: urls
     url: https://api.github.com/repos/z-song/laravel-admin
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://laravel-admin.org/docs/en/
     checkedAt: 2026-10-20
@@ -51,13 +51,13 @@ sources:
     checkedAt: 2026-10-20
   - field: license
     url: https://api.github.com/repos/z-song/laravel-admin
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: license
     url: https://github.com/z-song/laravel-admin/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: licenseModel
     url: https://github.com/z-song/laravel-admin/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: category
     url: https://laravel-admin.org/docs/en/
     checkedAt: 2026-10-20
@@ -69,7 +69,7 @@ sources:
     checkedAt: 2026-10-20
   - field: language
     url: https://api.github.com/repos/z-song/laravel-admin
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtime
     url: https://laravel-admin.org/docs/en/
     checkedAt: 2026-10-20
@@ -78,22 +78,22 @@ sources:
     checkedAt: 2026-10-20
   - field: installMethod
     url: https://github.com/z-song/laravel-admin/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: currentMajor
     url: https://repo.packagist.org/p2/encore/laravel-admin.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: latestReleaseDate
     url: https://api.github.com/repos/z-song/laravel-admin/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: githubStargazers
     url: https://api.github.com/repos/z-song/laravel-admin
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: contributors
     url: https://api.github.com/repos/z-song/laravel-admin/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: packagistDownloads
     url: https://packagist.org/packages/encore/laravel-admin.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/encore%2Flaravel-admin
     checkedAt: 2026-10-25

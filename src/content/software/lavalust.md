@@ -16,64 +16,64 @@ runtime:
   - php
 hosting:
   - php
-runtimeMin: php 7.4
+runtimeMin: php 8.2
 runsAs:
   - per-request
 installMethod: git clone, zip download
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2026-10-13
+latestReleaseDate: 2026-11-21
 githubStargazers: 580
 contributors: 1
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-18
 sources:
   - field: urls
     url: https://lavalust.netlify.app/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://github.com/ronmarasigan/LavaLust/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://api.github.com/repos/ronmarasigan/LavaLust
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: maintainer
     url: https://github.com/ronmarasigan/LavaLust/blob/main/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: category
     url: https://lavalust.netlify.app/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: license
     url: https://api.github.com/repos/ronmarasigan/LavaLust
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: language
     url: https://api.github.com/repos/ronmarasigan/LavaLust
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtime
     url: https://github.com/ronmarasigan/LavaLust/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtimeMin
     url: https://github.com/ronmarasigan/LavaLust/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runsAs
     url: https://github.com/ronmarasigan/LavaLust/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: installMethod
     url: https://github.com/ronmarasigan/LavaLust/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: currentMajor
     url: https://api.github.com/repos/ronmarasigan/LavaLust/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: latestReleaseDate
     url: https://api.github.com/repos/ronmarasigan/LavaLust/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: githubStargazers
     url: https://api.github.com/repos/ronmarasigan/LavaLust
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: contributors
     url: https://api.github.com/repos/ronmarasigan/LavaLust/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
 ai: authored
 npmWeeklyDownloads: null
 ---

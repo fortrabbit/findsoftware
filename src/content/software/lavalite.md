@@ -23,64 +23,64 @@ license: MIT
 currentMajor: "10"
 latestReleaseDate: 2023-09-03
 githubStargazers: 2889
-packagistDownloads: 56393
+packagistDownloads: 56400
 contributors: 11
 packagistMonthlyDownloads: 11
 dependentRepos: 4
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-18
 sources:
   - field: urls
     url: https://api.github.com/repos/LavaLite/cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://api.github.com/repos/LavaLite/cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://github.com/LavaLite/cms/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: maintainer
     url: https://api.github.com/users/LavaLite
     checkedAt: 2026-10-20
   - field: category
     url: https://github.com/LavaLite/cms/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: basedOn
     url: https://api.github.com/repos/LavaLite/cms
     checkedAt: 2026-10-20
   - field: installMethod
     url: https://github.com/LavaLite/docs/blob/master/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: language
     url: https://api.github.com/repos/LavaLite/cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtime
     url: https://github.com/LavaLite/cms/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtimeMin
     url: https://github.com/LavaLite/cms/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: license
     url: https://github.com/LavaLite/cms/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: licenseModel
     url: https://github.com/LavaLite/cms/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: currentMajor
     url: https://repo.packagist.org/p2/lavalite/cms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/lavalite/cms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: githubStargazers
     url: https://api.github.com/repos/LavaLite/cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: contributors
     url: https://api.github.com/repos/LavaLite/cms/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/lavalite/cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/lavalite%2Fcms
     checkedAt: 2026-10-25

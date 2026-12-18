@@ -23,58 +23,58 @@ installMethod: composer require
 currentMajor: "1"
 latestReleaseDate: 2018-08-31
 githubStargazers: 11
-packagistDownloads: 151
+packagistDownloads: 165
 contributors: 1
 packagistMonthlyDownloads: 2
 dependentRepos: 1
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-18
 sources:
   - field: name
     url: https://github.com/franzwilding/last/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://api.github.com/repos/franzwilding/last
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://github.com/franzwilding/last/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: maintainer
     url: https://raw.githubusercontent.com/franzwilding/last/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: category
     url: https://github.com/franzwilding/last/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: basedOn
     url: https://github.com/franzwilding/last/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: language
     url: https://api.github.com/repos/franzwilding/last
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: renderingModes
     url: https://github.com/franzwilding/last/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runsAs
     url: https://github.com/franzwilding/last/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: installMethod
     url: https://github.com/franzwilding/last/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: currentMajor
     url: https://repo.packagist.org/p2/fw/last-bundle.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: latestReleaseDate
     url: https://api.github.com/repos/franzwilding/last/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: githubStargazers
     url: https://api.github.com/repos/franzwilding/last
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: contributors
     url: https://api.github.com/repos/franzwilding/last/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: packagistDownloads
     url: https://packagist.org/packages/fw/last-bundle.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/fw%2Flast-bundle
     checkedAt: 2026-10-25
