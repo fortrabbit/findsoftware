@@ -22,59 +22,59 @@ licenseModel: open-source
 license: MIT
 currentMajor: "6"
 latestReleaseDate: 2020-10-20
-githubStargazers: 979
+githubStargazers: 977
 contributors: 27
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-18
 sources:
   - field: name
     url: https://github.com/FTXInfotech/laravel-adminpanel/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://api.github.com/repos/FTXInfotech/laravel-adminpanel
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: maintainer
     url: https://api.github.com/repos/FTXInfotech/laravel-adminpanel
     checkedAt: 2026-10-20
   - field: license
     url: https://github.com/FTXInfotech/laravel-adminpanel/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: licenseModel
     url: https://github.com/FTXInfotech/laravel-adminpanel/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: category
     url: https://github.com/FTXInfotech/laravel-adminpanel/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: adminUi
     url: https://github.com/FTXInfotech/laravel-adminpanel/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: basedOn
     url: https://github.com/FTXInfotech/laravel-adminpanel/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: language
     url: https://api.github.com/repos/FTXInfotech/laravel-adminpanel
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtime
     url: https://github.com/FTXInfotech/laravel-adminpanel/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtimeMin
     url: https://github.com/FTXInfotech/laravel-adminpanel/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: installMethod
     url: https://github.com/FTXInfotech/laravel-adminpanel/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: currentMajor
     url: https://api.github.com/repos/FTXInfotech/laravel-adminpanel/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: latestReleaseDate
     url: https://api.github.com/repos/FTXInfotech/laravel-adminpanel/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: githubStargazers
     url: https://api.github.com/repos/FTXInfotech/laravel-adminpanel
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: contributors
     url: https://api.github.com/repos/FTXInfotech/laravel-adminpanel/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
 ai: authored
 npmWeeklyDownloads: null
 ---

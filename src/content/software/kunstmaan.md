@@ -32,82 +32,82 @@ licenseModel: open-source
 license: MIT
 currentMajor: "7"
 latestReleaseDate: 2026-09-06
-githubStargazers: 413
-packagistDownloads: 2405
+githubStargazers: 411
+packagistDownloads: 2482
 contributors: 194
 packagistMonthlyDownloads: 35
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-18
 sources:
   - field: urls
     url: https://kunstmaancms.be
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://api.github.com/repos/Kunstmaan/KunstmaanBundlesCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://github.com/Kunstmaan/KunstmaanBundlesCMS/blob/7.3/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: maintainer
     url: https://github.com/Kunstmaan/KunstmaanBundlesCMS/blob/7.3/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: category
     url: https://github.com/Kunstmaan/KunstmaanBundlesCMS/blob/7.3/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: basedOn
     url: https://github.com/Kunstmaan/KunstmaanBundlesCMS/blob/7.3/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: language
     url: https://api.github.com/repos/Kunstmaan/KunstmaanBundlesCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtime
     url: https://github.com/Kunstmaan/KunstmaanBundlesCMS/blob/7.3.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtimeMin
     url: https://github.com/Kunstmaan/KunstmaanBundlesCMS/blob/7.3.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: templating
     url: https://github.com/Kunstmaan/KunstmaanBundlesCMS/blob/7.3.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: i18n
     url: https://github.com/Kunstmaan/KunstmaanBundlesCMS/blob/7.3/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: contentStore
     url: https://kunstmaanbundlescms.readthedocs.io/en/stable/installation/system-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: databases
     url: https://kunstmaanbundlescms.readthedocs.io/en/stable/installation/system-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: adminUi
     url: https://kunstmaanbundlescms.readthedocs.io/en/stable/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: installMethod
     url: https://kunstmaanbundlescms.readthedocs.io/en/stable/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runsAs
     url: https://kunstmaanbundlescms.readthedocs.io/en/stable/installation/system-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: license
     url: https://github.com/Kunstmaan/KunstmaanBundlesCMS/blob/7.3.2/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: licenseModel
     url: https://kunstmaancms.be
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: currentMajor
     url: https://api.github.com/repos/Kunstmaan/KunstmaanBundlesCMS/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: latestReleaseDate
     url: https://api.github.com/repos/Kunstmaan/KunstmaanBundlesCMS/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: githubStargazers
     url: https://api.github.com/repos/Kunstmaan/KunstmaanBundlesCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: contributors
     url: https://api.github.com/repos/Kunstmaan/KunstmaanBundlesCMS/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/kunstmaan/cms-skeleton
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: packagistMonthlyDownloads
     url: https://packagist.org/packages/kunstmaan/cms-skeleton/stats.json
     checkedAt: 2026-10-25

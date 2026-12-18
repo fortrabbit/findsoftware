@@ -26,7 +26,7 @@ license: BSD-3-Clause
 currentMajor: "3"
 latestReleaseDate: 2024-11-21
 githubStargazers: 174
-packagistDownloads: 27805461
+packagistDownloads: 28969586
 contributors: 199
 packagistMonthlyDownloads: 519315
 dependentRepos: 1614
@@ -34,71 +34,71 @@ dependentPackages: 363
 social:
   forum: https://discourse.laminas.dev
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-18
 sources:
   - field: name
     url: https://docs.laminas.dev/laminas-mvc/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://api.github.com/repos/laminas/laminas-mvc
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://api.github.com/repos/laminas/laminas-mvc
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: urls
     url: https://docs.laminas.dev/laminas-mvc/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: maintainer
     url: https://github.com/laminas/laminas-mvc/blob/3.9.x/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: maintainerType
     url: https://getlaminas.org/about/foundation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: parent
     url: https://getlaminas.org/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: license
     url: https://api.github.com/repos/laminas/laminas-mvc
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: licenseModel
     url: https://getlaminas.org/support
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: category
     url: https://docs.laminas.dev/laminas-mvc/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: language
     url: https://api.github.com/repos/laminas/laminas-mvc
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtime
     url: https://docs.laminas.dev/tutorials/getting-started/skeleton-application/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtimeMin
     url: https://repo.packagist.org/p2/laminas/laminas-mvc.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runtimeMin
     url: https://docs.laminas.dev/tutorials/getting-started/skeleton-application/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: installMethod
     url: https://docs.laminas.dev/laminas-mvc/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: runsAs
     url: https://raw.githubusercontent.com/laminas/laminas-mvc-skeleton/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: currentMajor
     url: https://repo.packagist.org/p2/laminas/laminas-mvc.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: latestReleaseDate
     url: https://api.github.com/repos/laminas/laminas-mvc/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: githubStargazers
     url: https://api.github.com/repos/laminas/laminas-mvc
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: contributors
     url: https://api.github.com/repos/laminas/laminas-mvc/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/laminas/laminas-mvc.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-18
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/laminas%2Flaminas-mvc
     checkedAt: 2026-10-25
