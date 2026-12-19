@@ -23,25 +23,25 @@ installMethod: composer create-project
 licenseModel: open-source
 license: MIT
 currentMajor: "0"
-latestReleaseDate: 2026-08-14
-githubStargazers: 631
-packagistDownloads: 21617
+latestReleaseDate: 2026-11-26
+githubStargazers: 632
+packagistDownloads: 24511
 packagistMonthlyDownloads: 1273
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-19
 sources:
   - field: urls
     url: https://github.com/hypervel/hypervel
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: urls
     url: https://github.com/hypervel/hypervel
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: urls
     url: https://hypervel.org/docs/introduction.html
     checkedAt: 2026-10-20
   - field: maintainer
     url: https://github.com/hypervel/hypervel/blob/0.4/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: firstRelease
     url: https://repo.packagist.org/p2/hypervel/framework.json
     checkedAt: 2026-10-20
@@ -50,7 +50,7 @@ sources:
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/hypervel/hypervel
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: runtime
     url: https://hypervel.org/docs/deployment.html
     checkedAt: 2026-10-20
@@ -65,22 +65,22 @@ sources:
     checkedAt: 2026-10-20
   - field: license
     url: https://github.com/hypervel/hypervel
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: currentMajor
     url: https://repo.packagist.org/p2/hypervel/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: latestReleaseDate
     url: https://github.com/hypervel/hypervel/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: githubStargazers
     url: https://github.com/hypervel/hypervel
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: packagistDownloads
     url: https://packagist.org/packages/hypervel/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: packagistDownloads
     url: https://packagist.org/packages/hypervel/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: packagistMonthlyDownloads
     url: https://packagist.org/packages/hypervel/framework/stats.json
     checkedAt: 2026-10-25
