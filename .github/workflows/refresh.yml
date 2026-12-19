@@ -19,12 +19,39 @@ permissions:
 
 # Two runs merging into main at once would race the checkout and the push. A run
 # waiting here is replaced by a newer push, which carries the same commits and more.
+# The group holds while the settle job waits, so at most one newer run queues.
 concurrency:
   group: refresh-merge
   cancel-in-progress: false
 
 jobs:
+  # The routine pushes one record at a time, about a minute apart. Every push to
+  # main is a deployment, and each one cancels the one still building, so the
+  # lane merges once it has been quiet for five minutes. A run whose lane moved
+  # stops here; the run of the newer push merges the same commits and more.
+  settle:
+    runs-on: ubuntu-latest
+    outputs:
+      latest: ${{ steps.wait.outputs.latest }}
+    steps:
+      - id: wait
+        env:
+          LANE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+        run: |
+          for _ in $(seq 10); do
+            sleep 30
+            head=$(git ls-remote "$LANE" "refs/heads/$GITHUB_REF_NAME" | cut -f1)
+            if [ "$head" != "$GITHUB_SHA" ]; then
+              echo "$GITHUB_REF_NAME moved to ${head:-nothing}; the newer run merges it."
+              echo "latest=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          echo "latest=true" >> "$GITHUB_OUTPUT"
+
   merge:
+    needs: settle
+    if: needs.settle.outputs.latest == 'true'
     runs-on: ubuntu-latest
     # The e2e specs check the hosting block, which the build draws only with FindHost's address.
     env:
