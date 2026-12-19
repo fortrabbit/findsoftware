@@ -30,60 +30,60 @@ installMethod: composer create-project idno/idno, release archive, or git clone 
 licenseModel: open-source
 license: Apache-2.0
 currentMajor: "1"
-latestReleaseDate: 2026-03-01
-githubStargazers: 1126
+latestReleaseDate: 2026-11-29
+githubStargazers: 1129
 contributors: 89
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-19
 sources:
   - field: urls
     url: https://idno.co
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: urls
     url: https://api.github.com/repos/idno/idno
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: urls
     url: https://withknown.com/opensource
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: maintainer
     url: https://github.com/idno/idno/blob/dev/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: category
     url: https://withknown.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: language
     url: https://api.github.com/repos/idno/idno
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: runtime
     url: https://github.com/idno/idno/blob/1.6.4/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: runtimeMin
     url: https://github.com/idno/idno/blob/1.6.4/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: license
     url: https://github.com/idno/idno/blob/1.6.4/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: licenseModel
     url: https://withknown.com/opensource
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: currentMajor
     url: https://api.github.com/repos/idno/idno/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: latestReleaseDate
     url: https://api.github.com/repos/idno/idno/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: githubStargazers
     url: https://api.github.com/repos/idno/idno
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: contributors
     url: https://api.github.com/repos/idno/idno/contributors
     checkedAt: 2026-10-20
   - field: installMethod
     url: https://github.com/idno/idno/blob/1.6.4/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: runsAs
     url: https://github.com/idno/idno/blob/1.6.4/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
 ai: authored
 npmWeeklyDownloads: null
 ---

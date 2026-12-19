@@ -28,8 +28,8 @@ licenseModel: open-source
 license: GPL-3.0, MIT, GPL-3.0-or-later
 currentMajor: "5"
 latestReleaseDate: 2017-07-09
-githubStargazers: 500
-packagistDownloads: 880
+githubStargazers: 497
+packagistDownloads: 885
 contributors: 52
 packagistMonthlyDownloads: 1
 httpArchiveSites: 332
@@ -37,14 +37,14 @@ dependentRepos: 5
 social:
   x: https://twitter.com/impresspages
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-19
 sources:
   - field: urls
     url: https://www.impresspages.org
     checkedAt: 2026-10-20
   - field: urls
     url: https://api.github.com/repos/impresspages/ImpressPages
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: urls
     url: https://www.impresspages.org/docs
     checkedAt: 2026-10-20
@@ -65,13 +65,13 @@ sources:
     checkedAt: 2026-10-20
   - field: language
     url: https://api.github.com/repos/impresspages/ImpressPages
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: runtime
     url: https://repo.packagist.org/p2/impresspages/impresspages.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/impresspages/impresspages.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: adminUi
     url: https://www.impresspages.org/about-us
     checkedAt: 2026-10-20
@@ -98,19 +98,19 @@ sources:
     checkedAt: 2026-10-20
   - field: currentMajor
     url: https://repo.packagist.org/p2/impresspages/impresspages.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/impresspages/impresspages.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: githubStargazers
     url: https://api.github.com/repos/impresspages/ImpressPages
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: contributors
     url: https://api.github.com/repos/impresspages/ImpressPages/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: packagistDownloads
     url: https://packagist.org/packages/impresspages/impresspages.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

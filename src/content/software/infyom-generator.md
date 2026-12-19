@@ -24,59 +24,59 @@ licenseModel: open-source
 license: MIT
 currentMajor: "6"
 latestReleaseDate: 2023-04-19
-githubStargazers: 3815
-packagistDownloads: 2456625
+githubStargazers: 3804
+packagistDownloads: 2489652
 packagistMonthlyDownloads: 15779
 dependentRepos: 1315
 dependentPackages: 19
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-19
 sources:
   - field: urls
     url: https://github.com/InfyOmLabs/laravel-generator
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: urls
     url: https://github.com/InfyOmLabs/laravel-generator
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: maintainer
     url: https://www.infyom.com/open-source
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: category
     url: https://www.infyom.com/open-source
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: basedOn
     url: https://www.infyom.com/open-source/laravelgenerator/docs/10.0/installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: language
     url: https://github.com/InfyOmLabs/laravel-generator
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: runtime
     url: https://repo.packagist.org/p2/infyomlabs/laravel-generator.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/infyomlabs/laravel-generator.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: installMethod
     url: https://www.infyom.com/open-source/laravelgenerator/docs/10.0/installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: license
     url: https://github.com/InfyOmLabs/laravel-generator
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: currentMajor
     url: https://repo.packagist.org/p2/infyomlabs/laravel-generator.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: latestReleaseDate
     url: https://github.com/InfyOmLabs/laravel-generator/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: githubStargazers
     url: https://github.com/InfyOmLabs/laravel-generator
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: packagistDownloads
     url: https://packagist.org/packages/infyomlabs/laravel-generator.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: packagistDownloads
     url: https://packagist.org/packages/infyomlabs/laravel-generator.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/infyomlabs%2Flaravel-generator
     checkedAt: 2026-10-25

@@ -32,77 +32,77 @@ license: GPL-2.0, MIT
 currentMajor: "5"
 latestReleaseDate: 2026-05-21
 githubStargazers: 190
-packagistDownloads: 571294
+packagistDownloads: 571344
 contributors: 2
 packagistMonthlyDownloads: 24
 dependentRepos: 1
 dependentPackages: 4
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-19
 sources:
   - field: urls
     url: https://github.com/digbly/cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: urls
     url: https://github.com/digbly/cms/blob/master/docs/getting-started/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: maintainer
     url: https://github.com/digbly/cms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: category
     url: https://github.com/digbly/cms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: basedOn
     url: https://github.com/digbly/cms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: language
     url: https://github.com/digbly/cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: runtime
     url: https://github.com/digbly/cms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: runtimeMin
     url: https://github.com/digbly/cms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: runsAs
     url: https://github.com/digbly/cms/blob/master/docs/getting-started/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: installMethod
     url: https://github.com/digbly/cms/blob/master/docs/getting-started/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: databases
     url: https://github.com/digbly/cms/blob/master/docs/getting-started/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: adminUi
     url: https://github.com/digbly/cms/blob/master/docs/getting-started/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: i18n
     url: https://github.com/digbly/cms/blob/master/docs/the-basics/translation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: license
     url: https://github.com/digbly/cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: license
     url: https://github.com/digbly/cms/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: currentMajor
     url: https://github.com/digbly/cms/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: latestReleaseDate
     url: https://github.com/digbly/cms/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: firstRelease
     url: https://github.com/digbly/cms/releases
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://github.com/digbly/cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: contributors
     url: https://github.com/digbly/cms/graphs/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: packagistDownloads
     url: https://packagist.org/packages/juzaweb/cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-19
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/juzaweb%2Fcms
     checkedAt: 2026-10-25
