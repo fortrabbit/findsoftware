@@ -26,41 +26,41 @@ httpArchiveSites: 43
 social:
   discord: https://discord.gg/56hYyG4
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-20
 sources:
   - field: urls
     url: https://github.com/GetSimpleCMS/GetSimpleCMS/blob/v3.3.16/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: urls
     url: https://github.com/GetSimpleCMS/GetSimpleCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: category
     url: https://github.com/GetSimpleCMS/GetSimpleCMS/blob/v3.3.16/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: language
     url: https://github.com/GetSimpleCMS/GetSimpleCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runtime
     url: https://github.com/GetSimpleCMS/GetSimpleCMS/blob/v3.3.16/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runtimeMin
     url: https://github.com/GetSimpleCMS/GetSimpleCMS/blob/v3.3.16/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: contentStore
     url: https://github.com/GetSimpleCMS/GetSimpleCMS/blob/v3.3.16/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: license
     url: https://github.com/GetSimpleCMS/GetSimpleCMS/blob/v3.3.16/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: currentMajor
     url: https://github.com/GetSimpleCMS/GetSimpleCMS/releases/tag/v3.3.16
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: latestReleaseDate
     url: https://github.com/GetSimpleCMS/GetSimpleCMS/releases/tag/v3.3.16
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: githubStargazers
     url: https://github.com/GetSimpleCMS/GetSimpleCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

@@ -8,7 +8,7 @@ urls:
 category:
   - ssg
 description: Python command line tool and library that builds documentation websites for Python projects from Markdown and docstrings.
-status: active
+status: stub
 maintainer: Timothy Crosley
 maintainerType: individual
 firstRelease: 2019

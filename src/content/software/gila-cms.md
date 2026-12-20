@@ -31,26 +31,26 @@ license: BSD-3-Clause
 githubStargazers: 46
 packagistDownloads: 31
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-20
 sources:
   - field: urls
     url: https://gilacms.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: urls
     url: https://api.github.com/repos/GilaCMS/gila
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: urls
     url: https://gila-cms.readthedocs.io/en/latest/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: maintainer
     url: https://github.com/GilaCMS/gila/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: language
     url: https://raw.githubusercontent.com/GilaCMS/gila/master/composer.json
     checkedAt: 2026-10-20
   - field: category
     url: https://gilacms.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runtime
     url: https://raw.githubusercontent.com/GilaCMS/gila/master/composer.json
     checkedAt: 2026-10-20
@@ -59,28 +59,28 @@ sources:
     checkedAt: 2026-10-20
   - field: contentStore
     url: https://raw.githubusercontent.com/GilaCMS/gila/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: databases
     url: https://gila-cms.readthedocs.io/en/latest/install.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: adminUi
     url: https://gila-cms.readthedocs.io/en/latest/install.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: installMethod
     url: https://github.com/GilaCMS/gila/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runsAs
     url: https://gila-cms.readthedocs.io/en/latest/install.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: license
     url: https://github.com/GilaCMS/gila/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: githubStargazers
     url: https://api.github.com/repos/GilaCMS/gila
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: packagistDownloads
     url: https://packagist.org/packages/gilacms/gila.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
 ai: authored
 npmWeeklyDownloads: null
 ---

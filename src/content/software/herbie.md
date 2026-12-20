@@ -15,71 +15,71 @@ runtime:
   - php
 hosting:
   - php
-runtimeMin: php 8.0
+runtimeMin: php 8.3
 contentStore:
   - flat-file
 templating: twig
 installMethod: composer create-project, docker compose
 licenseModel: open-source
 license: BSD-3-Clause
-currentMajor: "2"
-latestReleaseDate: 2025-05-23
-githubStargazers: 90
-packagistDownloads: 2267
+currentMajor: "3"
+latestReleaseDate: 2026-12-19
+githubStargazers: 92
+packagistDownloads: 2798
 packagistMonthlyDownloads: 7
 dependentRepos: 28
 dependentPackages: 22
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-20
 sources:
   - field: urls
     url: https://herbie.tebe.ch/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: urls
     url: https://api.github.com/repos/getherbie/herbie
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: urls
     url: https://herbie.tebe.ch/doc/introduction
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: maintainer
     url: https://raw.githubusercontent.com/getherbie/herbie/2.x/LICENCE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: language
     url: https://raw.githubusercontent.com/getherbie/herbie/v2.2.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: category
     url: https://herbie.tebe.ch/
     checkedAt: 2026-10-20
   - field: runtime
     url: https://herbie.tebe.ch/doc/first-steps/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runtimeMin
     url: https://herbie.tebe.ch/doc/first-steps/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: contentStore
     url: https://herbie.tebe.ch/doc/introduction
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: templating
     url: https://herbie.tebe.ch/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: installMethod
     url: https://herbie.tebe.ch/doc/first-steps/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: license
     url: https://raw.githubusercontent.com/getherbie/herbie/v2.2.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: currentMajor
     url: https://api.github.com/repos/getherbie/herbie/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: latestReleaseDate
     url: https://api.github.com/repos/getherbie/herbie/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: githubStargazers
     url: https://api.github.com/repos/getherbie/herbie
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: packagistDownloads
     url: https://packagist.org/packages/getherbie/herbie.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/getherbie%2Fherbie
     checkedAt: 2026-10-25

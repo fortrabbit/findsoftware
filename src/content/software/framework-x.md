@@ -26,8 +26,8 @@ licenseModel: open-source
 license: MIT
 currentMajor: "0"
 latestReleaseDate: 2024-12-23
-githubStargazers: 943
-packagistDownloads: 780954
+githubStargazers: 939
+packagistDownloads: 835273
 contributors: 18
 packagistMonthlyDownloads: 27638
 dependentRepos: 26
@@ -36,68 +36,68 @@ social:
   x: https://twitter.com/x_framework
   forum: https://github.com/clue/framework-x/discussions
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-20
 sources:
   - field: urls
     url: https://api.github.com/repos/clue/framework-x
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: urls
     url: https://api.github.com/repos/clue/framework-x
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: urls
     url: https://framework-x.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: language
     url: https://api.github.com/repos/clue/framework-x
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: category
     url: https://framework-x.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runtime
     url: https://framework-x.org/docs/getting-started/quickstart/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/clue/framework-x.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: installMethod
     url: https://framework-x.org/docs/getting-started/quickstart/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runsAs
     url: https://framework-x.org/docs/best-practices/deployment/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runsAs
     url: https://framework-x.org/docs/best-practices/deployment/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: license
     url: https://api.github.com/repos/clue/framework-x
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: licenseModel
     url: https://framework-x.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: maintainer
     url: https://framework-x.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: maintainerType
     url: https://framework-x.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: hqCountry
     url: https://clue.engineering/contact
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: currentMajor
     url: https://api.github.com/repos/clue/framework-x/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: latestReleaseDate
     url: https://api.github.com/repos/clue/framework-x/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: githubStargazers
     url: https://api.github.com/repos/clue/framework-x
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: contributors
     url: https://api.github.com/repos/clue/framework-x/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: packagistDownloads
     url: https://packagist.org/packages/clue/framework-x.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/clue%2Fframework-x
     checkedAt: 2026-10-25

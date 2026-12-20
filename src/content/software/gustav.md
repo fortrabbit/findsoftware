@@ -30,53 +30,53 @@ latestReleaseDate: 2015-02-22
 githubStargazers: 15
 contributors: 4
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-20
 sources:
   - field: urls
     url: https://api.github.com/repos/futape/gustav
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: urls
     url: https://github.com/futape/gustav/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: language
     url: https://api.github.com/repos/futape/gustav
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: category
     url: https://github.com/futape/gustav/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runtime
     url: https://github.com/futape/gustav/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runtimeMin
     url: https://github.com/futape/gustav/wiki/System-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: installMethod
     url: https://raw.githubusercontent.com/futape/gustav/doc/Getting-started.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: renderingModes
     url: https://raw.githubusercontent.com/futape/gustav/doc/Generating-destination-files.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: renderingModes
     url: https://raw.githubusercontent.com/futape/gustav/doc/Generating-destination-files.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runsAs
     url: https://raw.githubusercontent.com/futape/gustav/doc/Generating-destination-files.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: license
     url: https://github.com/futape/gustav/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: license
     url: https://github.com/futape/gustav/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: licenseModel
     url: https://github.com/futape/gustav/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: maintainer
     url: https://github.com/futape/gustav/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: maintainerType
     url: https://github.com/futape/gustav/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: firstRelease
     url: https://api.github.com/repos/futape/gustav/git/tags/e5ea9eb8ae28b705dfefff62431f790c429ad5cf
     checkedAt: 2026-10-20
@@ -88,10 +88,10 @@ sources:
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/futape/gustav
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: contributors
     url: https://api.github.com/repos/futape/gustav/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
 ai: authored
 npmWeeklyDownloads: null
 ---

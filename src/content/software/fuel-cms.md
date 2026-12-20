@@ -26,25 +26,25 @@ licenseModel: open-source
 license: Apache-2.0
 currentMajor: "1"
 latestReleaseDate: 2022-08-15
-githubStargazers: 1020
+githubStargazers: 1019
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-20
 sources:
   - field: status
     url: https://github.com/daylightstudio/FUEL-CMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: urls
     url: https://www.getfuelcms.com
     checkedAt: 2026-10-20
   - field: urls
     url: https://github.com/daylightstudio/FUEL-CMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: urls
     url: https://github.com/daylightstudio/FUEL-CMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: maintainer
     url: https://github.com/daylightstudio/FUEL-CMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: category
     url: https://www.getfuelcms.com
     checkedAt: 2026-10-20
@@ -53,7 +53,7 @@ sources:
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/daylightstudio/FUEL-CMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: runtime
     url: https://docs.getfuelcms.com/installation/requirements
     checkedAt: 2026-10-20
@@ -65,19 +65,19 @@ sources:
     checkedAt: 2026-10-20
   - field: installMethod
     url: https://github.com/daylightstudio/FUEL-CMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: license
     url: https://github.com/daylightstudio/FUEL-CMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: currentMajor
     url: https://github.com/daylightstudio/FUEL-CMS/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: latestReleaseDate
     url: https://github.com/daylightstudio/FUEL-CMS/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
   - field: githubStargazers
     url: https://github.com/daylightstudio/FUEL-CMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-20
 ai: authored
 npmWeeklyDownloads: null
 ---
