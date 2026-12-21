@@ -28,75 +28,75 @@ licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "2"
 latestReleaseDate: 2021-09-02
-githubStargazers: 5259
-packagistDownloads: 12487
+githubStargazers: 5254
+packagistDownloads: 12596
 contributors: 12
 packagistMonthlyDownloads: 24
 dependentRepos: 12
 dependentPackages: 8
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-21
 sources:
   - field: urls
     url: https://www.fecmall.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://api.github.com/repos/fecshop/yii2_fecshop
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: language
     url: https://github.com/fecshop/yii2_fecshop
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: category
     url: https://raw.githubusercontent.com/fecshop/yii2_fecshop/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtime
     url: https://raw.githubusercontent.com/fecshop/yii2_fecshop/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtimeMin
     url: https://raw.githubusercontent.com/fecshop/yii2_fecshop/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: databases
     url: https://www.fecmall.com/fecmall
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: installMethod
     url: https://www.fecmall.com/doc/fecshop-guide/develop/cn-2.0/guide-fecshop-2-graphical-install.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: installMethod
     url: https://www.fecmall.com/doc/fecshop-guide/develop/cn-2.0/guide-fecshop-2-graphical-install.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runsAs
     url: https://www.fecmall.com/doc/fecshop-guide/develop/cn-2.0/guide-fecshop-2-graphical-install.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: adminUi
     url: https://www.fecmall.com/doc/fecshop-guide/develop/cn-2.0/guide-README.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: i18n
     url: https://raw.githubusercontent.com/fecshop/yii2_fecshop/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://www.fecmall.com/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: maintainer
     url: https://www.fecmall.com/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: currentMajor
     url: https://repo.packagist.org/p2/fancyecommerce/fecshop.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: latestReleaseDate
     url: https://api.github.com/repos/fecshop/yii2_fecshop/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: githubStargazers
     url: https://api.github.com/repos/fecshop/yii2_fecshop
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: contributors
     url: https://api.github.com/repos/fecshop/yii2_fecshop/contributors?per_page=1&anon=true
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: packagistDownloads
     url: https://packagist.org/packages/fancyecommerce/fecshop.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://www.fecmall.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/fancyecommerce%2Ffecshop
     checkedAt: 2026-10-25

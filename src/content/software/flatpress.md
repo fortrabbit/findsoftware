@@ -27,75 +27,75 @@ licenseModel: open-source
 license: GPL-2.0
 currentMajor: "1"
 latestReleaseDate: 2026-03-24
-githubStargazers: 216
+githubStargazers: 219
 contributors: 21
 social:
   mastodon: https://fosstodon.org/@flatpress
   forum: https://forum.flatpress.org
 wikidata: Q61735310
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-21
 sources:
   - field: urls
     url: https://www.flatpress.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://api.github.com/repos/flatpressblog/flatpress
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://wiki.flatpress.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: language
     url: https://github.com/flatpressblog/flatpress
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: category
     url: https://www.flatpress.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: contentStore
     url: https://raw.githubusercontent.com/flatpressblog/flatpress/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtime
     url: https://raw.githubusercontent.com/flatpressblog/flatpress/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtimeMin
     url: https://raw.githubusercontent.com/flatpressblog/flatpress/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runsAs
     url: https://raw.githubusercontent.com/flatpressblog/flatpress/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: installMethod
     url: https://raw.githubusercontent.com/flatpressblog/flatpress/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: templating
     url: https://www.flatpress.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: i18n
     url: https://raw.githubusercontent.com/flatpressblog/flatpress/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://raw.githubusercontent.com/flatpressblog/flatpress/master/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: maintainer
     url: https://www.flatpress.org/imprint
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: currentMajor
     url: https://api.github.com/repos/flatpressblog/flatpress/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: latestReleaseDate
     url: https://api.github.com/repos/flatpressblog/flatpress/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: githubStargazers
     url: https://api.github.com/repos/flatpressblog/flatpress
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: contributors
     url: https://api.github.com/repos/flatpressblog/flatpress/contributors?per_page=1&anon=true
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://www.flatpress.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q61735310
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
 ai: authored
 npmWeeklyDownloads: null
 ---

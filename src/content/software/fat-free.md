@@ -29,8 +29,8 @@ licenseModel: open-core
 license: GPL-3.0, alternative commercial license for a fee
 currentMajor: "3"
 latestReleaseDate: 2026-07-21
-githubStargazers: 2715
-packagistDownloads: 712610
+githubStargazers: 2719
+packagistDownloads: 750693
 packagistMonthlyDownloads: 13670
 httpArchiveSites: 568
 dependentRepos: 202
@@ -38,74 +38,74 @@ dependentPackages: 53
 social:
   forum: https://groups.google.com/forum/#!forum/f3-framework
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-21
 sources:
   - field: name
     url: https://fatfreeframework.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://fatfreeframework.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://github.com/bcosca/fatfree
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://github.com/f3-factory/fatfree-core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://fatfreeframework.com/3.9/user-guide
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: maintainer
     url: https://github.com/bcosca/fatfree/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: category
     url: https://github.com/f3-factory/fatfree-core
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/f3-factory/fatfree-core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtime
     url: https://github.com/bcosca/fatfree/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtimeMin
     url: https://github.com/bcosca/fatfree/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: templating
     url: https://fatfreeframework.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: databases
     url: https://github.com/bcosca/fatfree/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: i18n
     url: https://github.com/bcosca/fatfree/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: installMethod
     url: https://fatfreeframework.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://github.com/f3-factory/fatfree-core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://github.com/bcosca/fatfree/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://github.com/bcosca/fatfree/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: licenseModel
     url: https://github.com/bcosca/fatfree/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: currentMajor
     url: https://repo.packagist.org/p2/bcosca/fatfree-core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/bcosca/fatfree-core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: githubStargazers
     url: https://github.com/bcosca/fatfree
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: packagistDownloads
     url: https://packagist.org/packages/bcosca/fatfree-core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

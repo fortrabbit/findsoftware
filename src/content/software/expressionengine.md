@@ -29,82 +29,82 @@ installMethod: packaged release download, git clone and composer install
 licenseModel: open-core
 license: Apache-2.0, ExpressionEngine Pro License Agreement
 currentMajor: "7"
-latestReleaseDate: 2026-09-21
+latestReleaseDate: 2026-11-24
 githubStargazers: 506
-contributors: 93
+contributors: 94
 httpArchiveSites: 2592
 social:
   x: https://twitter.com/eecms
   forum: https://expressionengine.com/forums
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-21
 sources:
   - field: urls
     url: https://expressionengine.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://api.github.com/repos/ExpressionEngine/ExpressionEngine
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://docs.expressionengine.com/latest/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: language
     url: https://github.com/ExpressionEngine/ExpressionEngine
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: category
     url: https://github.com/ExpressionEngine/ExpressionEngine/blob/7.dev/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtime
     url: https://docs.expressionengine.com/latest/installation/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtimeMin
     url: https://docs.expressionengine.com/latest/installation/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: databases
     url: https://docs.expressionengine.com/latest/installation/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: installMethod
     url: https://github.com/ExpressionEngine/ExpressionEngine/blob/7.dev/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: installMethod
     url: https://github.com/ExpressionEngine/ExpressionEngine/blob/7.dev/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runsAs
     url: https://docs.expressionengine.com/latest/installation/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: adminUi
     url: https://expressionengine.com/store/purchase-pro
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: templating
     url: https://github.com/ExpressionEngine/ExpressionEngine/blob/7.dev/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://expressionengine.com/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://expressionengine.com/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: maintainer
     url: https://expressionengine.com/pro/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: parent
     url: https://expressionengine.com/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://expressionengine.com/store/purchase-pro
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: currentMajor
     url: https://api.github.com/repos/ExpressionEngine/ExpressionEngine/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: latestReleaseDate
     url: https://api.github.com/repos/ExpressionEngine/ExpressionEngine/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: githubStargazers
     url: https://api.github.com/repos/ExpressionEngine/ExpressionEngine
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: contributors
     url: https://api.github.com/repos/ExpressionEngine/ExpressionEngine/contributors?per_page=1&anon=true
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

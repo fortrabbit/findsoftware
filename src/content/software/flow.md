@@ -24,9 +24,9 @@ installMethod: composer create-project neos/flow-base-distribution
 licenseModel: open-source
 license: MIT
 currentMajor: "9"
-latestReleaseDate: 2026-10-13
-githubStargazers: 144
-packagistDownloads: 2432278
+latestReleaseDate: 2026-12-01
+githubStargazers: 145
+packagistDownloads: 2549247
 packagistMonthlyDownloads: 66628
 dependentRepos: 529
 dependentPackages: 416
@@ -34,68 +34,68 @@ social:
   mastodon: https://neos.social/@team
   forum: https://discuss.neos.io
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-21
 sources:
   - field: name
     url: https://flow.neos.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://flow.neos.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://github.com/neos/flow-development-collection
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://packagist.org/packages/neos/flow.json
     checkedAt: 2026-10-20
   - field: urls
     url: https://flow.neos.io/docs-and-support.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: maintainer
     url: https://flow.neos.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: category
     url: https://flow.neos.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: language
     url: https://github.com/neos/flow-development-collection
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtime
     url: https://repo.packagist.org/p2/neos/flow.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/neos/flow.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: templating
     url: https://flowframework.readthedocs.io/en/stable/Quickstart/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: databases
     url: https://flowframework.readthedocs.io/en/stable/TheDefinitiveGuide/PartII/Requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: installMethod
     url: https://flowframework.readthedocs.io/en/stable/TheDefinitiveGuide/PartII/Installation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://github.com/neos/flow-development-collection/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://github.com/neos/flow-development-collection
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: licenseModel
     url: https://github.com/neos/flow-development-collection/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: currentMajor
     url: https://repo.packagist.org/p2/neos/flow.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: latestReleaseDate
     url: https://github.com/neos/flow-development-collection/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: githubStargazers
     url: https://github.com/neos/flow-development-collection
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: packagistDownloads
     url: https://packagist.org/packages/neos/flow.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/neos%2Fflow
     checkedAt: 2026-10-25

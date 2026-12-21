@@ -23,31 +23,31 @@ installMethod: composer require flightphp/core, zip download
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2026-10-07
-githubStargazers: 2893
-packagistDownloads: 114797
+latestReleaseDate: 2026-10-27
+githubStargazers: 2899
+packagistDownloads: 155369
 packagistMonthlyDownloads: 14988
 dependentPackages: 5
 social:
   discord: https://discord.gg/Ysr4zqHfbX
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-21
 sources:
   - field: name
     url: https://docs.flightphp.com/en/v3/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://docs.flightphp.com/en/v3/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://github.com/flightphp/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://docs.flightphp.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: maintainer
     url: https://docs.flightphp.com/en/v3/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: firstRelease
     url: https://repo.packagist.org/p2/flightphp/core.json
     checkedAt: 2026-10-20
@@ -56,40 +56,40 @@ sources:
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/flightphp/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtime
     url: https://docs.flightphp.com/en/v3/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtimeMin
     url: https://docs.flightphp.com/en/v3/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: installMethod
     url: https://docs.flightphp.com/en/v3/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://github.com/flightphp/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://docs.flightphp.com/en/v3/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: licenseModel
     url: https://docs.flightphp.com/en/v3/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: currentMajor
     url: https://repo.packagist.org/p2/flightphp/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/flightphp/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: githubStargazers
     url: https://github.com/flightphp/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: packagistDownloads
     url: https://packagist.org/packages/flightphp/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://docs.flightphp.com/awesome-plugins/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: dependentPackages
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/flightphp%2Fcore
     checkedAt: 2026-10-25

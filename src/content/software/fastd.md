@@ -16,7 +16,7 @@ runtime:
   - php
 hosting:
   - php
-runtimeMin: php 8.2
+runtimeMin: php 8.4
 runsAs:
   - always-on
   - per-request
@@ -26,69 +26,69 @@ installMethod: composer create-project
 licenseModel: open-source
 license: MIT
 currentMajor: "8"
-latestReleaseDate: 2026-05-28
+latestReleaseDate: 2026-12-18
 githubStargazers: 420
-packagistDownloads: 15924
+packagistDownloads: 17012
 packagistMonthlyDownloads: 113
 dependentRepos: 24
 dependentPackages: 17
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-21
 sources:
   - field: urls
     url: https://github.com/fastdlabs/fastD/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://github.com/fastdlabs/fastD
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://github.com/fastdlabs/fastD/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: maintainer
     url: https://github.com/fastdlabs/fastD/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: category
     url: https://github.com/fastdlabs/fastD/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: language
     url: https://github.com/fastdlabs/fastD
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtime
     url: https://github.com/fastdlabs/fastD/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtimeMin
     url: https://github.com/fastdlabs/fastD/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runsAs
     url: https://github.com/fastdlabs/fastD/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runsAs
     url: https://github.com/fastdlabs/fastD/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: renderingModes
     url: https://github.com/fastdlabs/fastD/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: installMethod
     url: https://github.com/fastdlabs/fastD/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://github.com/fastdlabs/fastD
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://github.com/fastdlabs/fastD/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: currentMajor
     url: https://repo.packagist.org/p2/fastd/fastd.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/fastd/fastd.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: githubStargazers
     url: https://github.com/fastdlabs/fastD
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: packagistDownloads
     url: https://packagist.org/packages/fastd/fastd.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/fastd%2Ffastd
     checkedAt: 2026-10-25

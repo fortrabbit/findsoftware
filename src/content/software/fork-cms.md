@@ -26,61 +26,61 @@ license: MIT
 currentMajor: "5"
 latestReleaseDate: 2026-10-15
 githubStargazers: 1172
-packagistDownloads: 46833
+packagistDownloads: 871
 packagistMonthlyDownloads: 581
 httpArchiveSites: 107
 dependentRepos: 4
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-21
 sources:
   - field: urls
     url: https://www.fork-cms.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://github.com/forkcms/forkcms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: urls
     url: https://docs.fork-cms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: maintainer
     url: https://www.fork-cms.com/disclaimer
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: category
     url: https://github.com/forkcms/forkcms/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: language
     url: https://github.com/forkcms/forkcms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runtime
     url: https://repo.packagist.org/p2/forkcms/forkcms.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/forkcms/forkcms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: databases
     url: https://docs.fork-cms.com/documentation/detail/installation/minimum-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: runsAs
     url: https://docs.fork-cms.com/documentation/detail/installation/minimum-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: installMethod
     url: https://docs.fork-cms.com/documentation/detail/installation/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: license
     url: https://github.com/forkcms/forkcms/blob/master/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: currentMajor
     url: https://repo.packagist.org/p2/forkcms/forkcms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/forkcms/forkcms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: githubStargazers
     url: https://github.com/forkcms/forkcms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: packagistDownloads
     url: https://packagist.org/packages/forkcms/forkcms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-21
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
