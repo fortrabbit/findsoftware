@@ -21,65 +21,65 @@ licenseModel: open-source
 license: MIT
 currentMajor: "5"
 latestReleaseDate: 2026-02-06
-githubStargazers: 361
-packagistDownloads: 118115
+githubStargazers: 363
+packagistDownloads: 138241
 packagistMonthlyDownloads: 26211
 dependentRepos: 61
 dependentPackages: 22
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-22
 sources:
   - field: urls
     url: https://doctum.long-term.support/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://github.com/code-lts/doctum
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://github.com/code-lts/doctum/blob/main/README.rst
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainer
     url: https://github.com/code-lts/doctum/blob/main/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainer
     url: https://github.com/code-lts/doctum/blob/main/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: category
     url: https://doctum.long-term.support/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: language
     url: https://github.com/code-lts/doctum
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runtime
     url: https://repo.packagist.org/p2/code-lts/doctum.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/code-lts/doctum.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: installMethod
     url: https://doctum.long-term.support/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://github.com/code-lts/doctum
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: licenseModel
     url: https://github.com/code-lts/doctum
     checkedAt: 2026-10-20
   - field: currentMajor
     url: https://github.com/code-lts/doctum/releases/tag/v5.6.0
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: latestReleaseDate
     url: https://api.github.com/repos/code-lts/doctum/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/code-lts/doctum.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/code-lts/doctum.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: githubStargazers
     url: https://api.github.com/repos/code-lts/doctum
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/code-lts%2Fdoctum
     checkedAt: 2026-10-25

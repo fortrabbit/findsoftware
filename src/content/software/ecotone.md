@@ -22,35 +22,35 @@ installMethod: composer require
 licenseModel: open-core
 license: Apache-2.0, proprietary
 currentMajor: "1"
-latestReleaseDate: 2026-10-10
+latestReleaseDate: 2026-10-29
 githubStargazers: 576
-packagistDownloads: 628746
+packagistDownloads: 679271
 packagistMonthlyDownloads: 16562
 dependentRepos: 14
 dependentPackages: 9
 social:
   discord: https://discord.gg/GwM2BSuXeg
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-22
 sources:
   - field: name
     url: https://ecotone.tech
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://ecotone.tech
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://github.com/ecotoneframework/ecotone
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://github.com/ecotoneframework/ecotone
     checkedAt: 2026-10-20
   - field: urls
     url: https://docs.ecotone.tech
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainer
     url: https://ecotone.tech/pricing
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: firstRelease
     url: https://repo.packagist.org/p2/ecotone/ecotone.json
     checkedAt: 2026-10-20
@@ -59,40 +59,40 @@ sources:
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/ecotoneframework/ecotone
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runtime
     url: https://docs.ecotone.tech/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runtimeMin
     url: https://docs.ecotone.tech/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: installMethod
     url: https://docs.ecotone.tech/why-ecotone
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://github.com/ecotoneframework/ecotone-dev/blob/main/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://github.com/ecotoneframework/ecotone-dev/blob/main/composer.json
     checkedAt: 2026-10-20
   - field: licenseModel
     url: https://ecotone.tech/pricing
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://ecotone.tech/pricing
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: currentMajor
     url: https://repo.packagist.org/p2/ecotone/ecotone.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/ecotone/ecotone.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: githubStargazers
     url: https://github.com/ecotoneframework/ecotone
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/ecotone/ecotone.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/ecotone%2Fecotone
     checkedAt: 2026-10-25

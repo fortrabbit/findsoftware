@@ -29,72 +29,72 @@ installMethod: composer global require, docker
 licenseModel: open-source
 license: MIT
 currentMajor: "0"
-latestReleaseDate: 2026-09-10
+latestReleaseDate: 2026-12-18
 githubStargazers: 830
-packagistDownloads: 211056
+packagistDownloads: 219725
 packagistMonthlyDownloads: 3396
 dependentRepos: 21
 dependentPackages: 3
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-22
 sources:
   - field: urls
     url: https://daux.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://github.com/dauxio/daux.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://daux.io/Getting_Started.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainer
     url: https://github.com/dauxio/daux.io/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: category
     url: https://daux.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: language
     url: https://github.com/dauxio/daux.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runtime
     url: https://repo.packagist.org/p2/daux/daux.io.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/daux/daux.io.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: contentStore
     url: https://daux.io/Getting_Started.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: renderingModes
     url: https://daux.io/Features/Static_Site_Generation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runsAs
     url: https://daux.io/Features/Static_Site_Generation.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runsAs
     url: https://daux.io/Features/Live_mode.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: installMethod
     url: https://daux.io/Getting_Started.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: i18n
     url: https://daux.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://github.com/dauxio/daux.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: currentMajor
     url: https://github.com/dauxio/daux.io/releases/tag/0.26.0
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: latestReleaseDate
     url: https://api.github.com/repos/dauxio/daux.io/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/daux/daux.io.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: githubStargazers
     url: https://api.github.com/repos/dauxio/daux.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/daux%2Fdaux.io
     checkedAt: 2026-10-25

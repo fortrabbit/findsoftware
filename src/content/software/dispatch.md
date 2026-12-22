@@ -23,18 +23,18 @@ license: MIT
 currentMajor: "11"
 latestReleaseDate: 2023-04-11
 githubStargazers: 537
-packagistDownloads: 1538
+packagistDownloads: 1616
 packagistMonthlyDownloads: 42
 dependentRepos: 2
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-22
 sources:
   - field: urls
     url: https://github.com/noodlehaus/dispatch
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://github.com/noodlehaus/dispatch/blob/master/README.markdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainer
     url: https://repo.packagist.org/p2/noodlehaus/dispatch.json
     checkedAt: 2026-10-20
@@ -46,37 +46,37 @@ sources:
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/noodlehaus/dispatch
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runtime
     url: https://repo.packagist.org/p2/noodlehaus/dispatch.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/noodlehaus/dispatch.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: installMethod
     url: https://raw.githubusercontent.com/noodlehaus/dispatch/master/README.markdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://github.com/noodlehaus/dispatch/blob/master/README.markdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: licenseModel
     url: https://github.com/noodlehaus/dispatch/blob/master/README.markdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: currentMajor
     url: https://repo.packagist.org/p2/noodlehaus/dispatch.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/noodlehaus/dispatch.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/noodlehaus/dispatch.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/noodlehaus/dispatch.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: githubStargazers
     url: https://api.github.com/repos/noodlehaus/dispatch
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/noodlehaus%2Fdispatch
     checkedAt: 2026-10-25

@@ -27,84 +27,84 @@ installMethod: composer require
 licenseModel: open-core
 license: MIT, commercial (EasyAdmin Pro)
 currentMajor: "5"
-latestReleaseDate: 2026-10-14
-githubStargazers: 4311
-packagistDownloads: 19672693
+latestReleaseDate: 2026-12-21
+githubStargazers: 4312
+packagistDownloads: 21315697
 packagistMonthlyDownloads: 626856
 dependentRepos: 2848
 dependentPackages: 104
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-22
 sources:
   - field: urls
     url: https://easycorp.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://github.com/EasyCorp/EasyAdminBundle
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://symfony.com/bundles/EasyAdminBundle/current/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainer
     url: https://easycorp.io/legal
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainerType
     url: https://easycorp.io/legal
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: hqCountry
     url: https://easycorp.io/legal
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: basedOn
     url: https://easycorp.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: category
     url: https://easycorp.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: language
     url: https://github.com/EasyCorp/EasyAdminBundle
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runtime
     url: https://repo.packagist.org/p2/easycorp/easyadmin-bundle.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/easycorp/easyadmin-bundle.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: adminUi
     url: https://easycorp.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: templating
     url: https://easycorp.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: installMethod
     url: https://easycorp.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://easycorp.io/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://easycorp.io/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: licenseModel
     url: https://easycorp.io/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://easycorp.io/pricing
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: currentMajor
     url: https://github.com/EasyCorp/EasyAdminBundle/releases/tag/v5.7.0
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: latestReleaseDate
     url: https://api.github.com/repos/EasyCorp/EasyAdminBundle/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/easycorp/easyadmin-bundle.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/easycorp/easyadmin-bundle.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: githubStargazers
     url: https://api.github.com/repos/EasyCorp/EasyAdminBundle
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/easycorp%2Feasyadmin-bundle
     checkedAt: 2026-10-25

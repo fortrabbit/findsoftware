@@ -37,62 +37,62 @@ httpArchiveSites: 4
 social:
   forum: https://dotclear.org/category/Forum
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-22
 sources:
   - field: urls
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainer
     url: https://dotclear.org/pages/L-association-Dotclear
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: hqCountry
     url: https://dotclear.org/pages/L-association-Dotclear
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: category
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: language
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runtime
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runtimeMin
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: databases
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: installMethod
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runsAs
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: adminUi
     url: https://dotclear.org/pages/Caract%C3%A9ristiques-d%C3%A9taill%C3%A9es
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: i18n
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://dotclear.org/pages/Licence
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://dotclear.org/pages/Conditions-d-utilisation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: currentMajor
     url: https://dotclear.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: latestReleaseDate
     url: https://codeberg.org/api/v1/repos/Dotclear/dotclear/releases/latest
     checkedAt: 2026-10-20

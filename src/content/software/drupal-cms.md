@@ -17,7 +17,7 @@ runtime:
   - php
 hosting:
   - php
-runtimeMin: php 8.3
+runtimeMin: php 8.5
 basedOn:
   - drupal
 databases:
@@ -32,11 +32,11 @@ installMethod: Drupal CMS launcher, or DDEV for a local environment
 licenseModel: open-source
 license: GPL-2.0-or-later
 currentMajor: "2"
-latestReleaseDate: 2026-10-14
-packagistDownloads: 110756
+latestReleaseDate: 2026-12-21
+packagistDownloads: 130201
 packagistMonthlyDownloads: 7967
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-22
 sources:
   - field: urls
     url: https://new.drupal.org/drupal-cms
@@ -46,10 +46,10 @@ sources:
     checkedAt: 2026-10-20
   - field: urls
     url: https://project.pages.drupalcode.org/drupal_cms/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainer
     url: https://project.pages.drupalcode.org/drupal_cms/get-started/install/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: category
     url: https://packagist.org/packages/drupal/cms.json
     checkedAt: 2026-10-20
@@ -64,13 +64,13 @@ sources:
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/drupal/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: databases
     url: https://www.drupal.org/docs/getting-started/system-requirements
     checkedAt: 2026-10-20
   - field: installMethod
     url: https://project.pages.drupalcode.org/drupal_cms/get-started/install/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runsAs
     url: https://www.drupal.org/docs/getting-started/system-requirements
     checkedAt: 2026-10-20
@@ -85,16 +85,16 @@ sources:
     checkedAt: 2026-10-20
   - field: currentMajor
     url: https://repo.packagist.org/p2/drupal/cms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/drupal/cms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/drupal/cms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/drupal/cms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: firstRelease
     url: https://repo.packagist.org/p2/drupal/cms.json
     checkedAt: 2026-10-20

@@ -22,29 +22,29 @@ installMethod: composer require drupal/commerce
 licenseModel: open-source
 license: GPL-2.0-or-later
 currentMajor: "3"
-latestReleaseDate: 2026-10-16
+latestReleaseDate: 2026-12-03
 httpArchiveSites: 905
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-22
 sources:
   - field: urls
     url: https://drupalcommerce.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://www.drupal.org/project/commerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://drupalcommerce.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainer
     url: https://www.drupal.org/project/commerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: category
     url: https://www.drupal.org/project/commerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: basedOn
     url: https://www.drupal.org/project/commerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: language
     url: https://packages.drupal.org/files/packages/8/p2/drupal/commerce.json
     checkedAt: 2026-10-20
@@ -59,10 +59,10 @@ sources:
     checkedAt: 2026-10-20
   - field: latestReleaseDate
     url: https://www.drupal.org/project/commerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: installMethod
     url: https://www.drupal.org/project/commerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://packages.drupal.org/files/packages/8/p2/drupal/commerce.json
     checkedAt: 2026-10-20

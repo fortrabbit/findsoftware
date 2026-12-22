@@ -26,65 +26,65 @@ licenseModel: open-source
 license: MIT
 currentMajor: "1"
 latestReleaseDate: 2020-12-24
-githubStargazers: 4020
-packagistDownloads: 555110
+githubStargazers: 4007
+packagistDownloads: 573447
 packagistMonthlyDownloads: 5780
 dependentRepos: 256
 dependentPackages: 168
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-22
 sources:
   - field: urls
     url: https://github.com/jqhph/dcat-admin
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: urls
     url: https://github.com/jqhph/dcat-admin/blob/2.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: maintainer
     url: https://github.com/jqhph/dcat-admin/blob/2.0/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: category
     url: https://github.com/jqhph/dcat-admin/blob/2.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: basedOn
     url: https://github.com/jqhph/dcat-admin/blob/2.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: language
     url: https://github.com/jqhph/dcat-admin
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runtime
     url: https://github.com/jqhph/dcat-admin/blob/2.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runtimeMin
     url: https://github.com/jqhph/dcat-admin/blob/2.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: runsAs
     url: https://github.com/jqhph/dcat-admin/blob/2.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: installMethod
     url: https://github.com/jqhph/dcat-admin/blob/2.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: adminUi
     url: https://github.com/jqhph/dcat-admin/blob/2.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://github.com/jqhph/dcat-admin
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: license
     url: https://github.com/jqhph/dcat-admin/blob/2.0/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: currentMajor
     url: https://repo.packagist.org/p2/dcat/laravel-admin.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/dcat/laravel-admin.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: githubStargazers
     url: https://github.com/jqhph/dcat-admin
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: packagistDownloads
     url: https://packagist.org/packages/dcat/laravel-admin.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-22
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/dcat%2Flaravel-admin
     checkedAt: 2026-10-25
