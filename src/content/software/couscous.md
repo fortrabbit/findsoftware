@@ -30,78 +30,78 @@ licenseModel: open-source
 license: MIT
 currentMajor: "1"
 latestReleaseDate: 2023-02-21
-githubStargazers: 839
-packagistDownloads: 72085
+githubStargazers: 835
+packagistDownloads: 73014
 contributors: 44
 packagistMonthlyDownloads: 361
 dependentRepos: 169
 dependentPackages: 36
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-23
 sources:
   - field: urls
     url: https://api.github.com/repos/CouscousPHP/Couscous
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://api.github.com/repos/CouscousPHP/Couscous
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://couscous.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: maintainer
     url: https://github.com/CouscousPHP/Couscous/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: firstRelease
     url: https://repo.packagist.org/p2/couscous/couscous.json
     checkedAt: 2026-10-20
   - field: category
     url: https://couscous.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: language
     url: https://api.github.com/repos/CouscousPHP/Couscous
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtime
     url: https://github.com/CouscousPHP/Couscous/blob/1.10.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtimeMin
     url: https://github.com/CouscousPHP/Couscous/blob/1.10.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: templating
     url: https://couscous.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: contentStore
     url: https://couscous.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: installMethod
     url: https://couscous.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: renderingModes
     url: https://couscous.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runsAs
     url: https://couscous.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runsAs
     url: https://couscous.io
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://github.com/CouscousPHP/Couscous/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: currentMajor
     url: https://repo.packagist.org/p2/couscous/couscous.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: latestReleaseDate
     url: https://api.github.com/repos/CouscousPHP/Couscous/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: githubStargazers
     url: https://api.github.com/repos/CouscousPHP/Couscous
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: contributors
     url: https://api.github.com/repos/CouscousPHP/Couscous/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/couscous/couscous.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/couscous%2Fcouscous
     checkedAt: 2026-10-25

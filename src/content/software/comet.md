@@ -29,69 +29,69 @@ licenseModel: open-source
 license: MIT
 currentMajor: "2"
 latestReleaseDate: 2025-08-18
-githubStargazers: 684
-packagistDownloads: 16739
+githubStargazers: 678
+packagistDownloads: 17101
 contributors: 5
 packagistMonthlyDownloads: 209
 dependentRepos: 69
 dependentPackages: 2
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-23
 sources:
   - field: urls
     url: https://api.github.com/repos/gotzmann/comet
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://github.com/gotzmann/comet/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: maintainer
     url: https://github.com/gotzmann/comet/blob/master/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: firstRelease
     url: https://repo.packagist.org/p2/gotzmann/comet.json
     checkedAt: 2026-10-20
   - field: category
     url: https://github.com/gotzmann/comet/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: basedOn
     url: https://github.com/gotzmann/comet/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: language
     url: https://api.github.com/repos/gotzmann/comet
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtime
     url: https://github.com/gotzmann/comet/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtimeMin
     url: https://github.com/gotzmann/comet/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: headlessApi
     url: https://github.com/gotzmann/comet/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: installMethod
     url: https://github.com/gotzmann/comet/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runsAs
     url: https://github.com/gotzmann/comet/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://api.github.com/repos/gotzmann/comet
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: currentMajor
     url: https://repo.packagist.org/p2/gotzmann/comet.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/gotzmann/comet.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: githubStargazers
     url: https://api.github.com/repos/gotzmann/comet
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: contributors
     url: https://api.github.com/repos/gotzmann/comet/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/gotzmann/comet.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/gotzmann%2Fcomet
     checkedAt: 2026-10-25

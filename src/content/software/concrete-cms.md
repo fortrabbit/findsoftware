@@ -31,8 +31,8 @@ installMethod: zip download, composer create-project
 licenseModel: open-source
 license: MIT
 currentMajor: "9"
-latestReleaseDate: 2026-10-06
-githubStargazers: 852
+latestReleaseDate: 2026-12-09
+githubStargazers: 854
 packagistDownloads: 179972
 packagistMonthlyDownloads: 6927
 httpArchiveSites: 4020
@@ -40,68 +40,68 @@ dependentRepos: 56
 dependentPackages: 37
 wikidata: Q1935459
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-23
 sources:
   - field: name
     url: https://www.concretecms.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://www.concretecms.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://api.github.com/repos/concretecms/concretecms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://documentation.concretecms.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: maintainer
     url: https://www.concretecms.com/about/legal/privacy-policy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: hqCountry
     url: https://www.concretecms.com/about/legal/terms-use
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: category
     url: https://www.concretecms.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: language
     url: https://api.github.com/repos/concretecms/concretecms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtime
     url: https://documentation.concretecms.org/9-x/developers/introduction/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtimeMin
     url: https://documentation.concretecms.org/9-x/developers/introduction/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: databases
     url: https://documentation.concretecms.org/9-x/developers/introduction/system-requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: contentStore
     url: https://documentation.concretecms.org/9-x/developers/introduction/installing-concrete-cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: headlessApi
     url: https://documentation.concretecms.org/9-x/developers/rest-api/introduction
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: installMethod
     url: https://documentation.concretecms.org/9-x/developers/introduction/installing-concrete-cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runsAs
     url: https://documentation.concretecms.org/9-x/developers/introduction/installing-concrete-cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://api.github.com/repos/concretecms/concretecms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: currentMajor
     url: https://api.github.com/repos/concretecms/concretecms/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: latestReleaseDate
     url: https://api.github.com/repos/concretecms/concretecms/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: packagistDownloads
     url: https://packagist.org/packages/concrete5/core.json
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/concretecms/concretecms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q1935459
     checkedAt: 2026-10-20

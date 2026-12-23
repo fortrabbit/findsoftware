@@ -30,7 +30,7 @@ license: commercial
 currentMajor: "4"
 latestReleaseDate: 2026-09-22
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-23
 sources:
   - field: name
     url: https://www.cs-cart.com/
@@ -40,7 +40,7 @@ sources:
     checkedAt: 2026-10-20
   - field: urls
     url: https://docs.cs-cart.com/latest/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: maintainer
     url: https://www.cs-cart.com/license-multivendor
     checkedAt: 2026-10-20
@@ -55,25 +55,25 @@ sources:
     checkedAt: 2026-10-20
   - field: language
     url: https://docs.cs-cart.com/latest/install/system_requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtime
     url: https://docs.cs-cart.com/latest/install/system_requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtimeMin
     url: https://docs.cs-cart.com/latest/install/system_requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runsAs
     url: https://docs.cs-cart.com/latest/install/system_requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: databases
     url: https://docs.cs-cart.com/latest/install/system_requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: adminUi
     url: https://docs.cs-cart.com/latest/install/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: installMethod
     url: https://docs.cs-cart.com/latest/install/apache.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://www.cs-cart.com/license-multivendor
     checkedAt: 2026-10-20
@@ -85,7 +85,7 @@ sources:
     checkedAt: 2026-10-20
   - field: latestReleaseDate
     url: https://docs.cs-cart.com/latest/history/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
 ai: authored
 npmWeeklyDownloads: null
 ---

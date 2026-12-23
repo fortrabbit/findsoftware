@@ -31,8 +31,8 @@ licenseModel: open-source
 license: MIT
 currentMajor: "4"
 latestReleaseDate: 2020-10-31
-githubStargazers: 811
-packagistDownloads: 7198
+githubStargazers: 809
+packagistDownloads: 7265
 contributors: 125
 packagistMonthlyDownloads: 27
 dependentRepos: 5
@@ -40,7 +40,7 @@ social:
   x: https://twitter.com/croogo
   forum: https://groups.google.com/group/croogo
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-23
 sources:
   - field: name
     url: https://croogo.org/
@@ -50,64 +50,64 @@ sources:
     checkedAt: 2026-10-20
   - field: urls
     url: https://github.com/croogo/croogo
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://github.com/croogo/croogo/blob/master/README.mdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: maintainer
     url: https://croogo.org/
     checkedAt: 2026-10-20
   - field: category
     url: https://github.com/croogo/croogo/blob/master/README.mdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: basedOn
     url: https://github.com/croogo/croogo/blob/master/README.mdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: firstRelease
     url: https://croogo.org/
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/croogo/croogo/blob/master/README.mdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtime
     url: https://repo.packagist.org/p2/croogo/app.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/croogo/croogo.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtimeMin
     url: https://github.com/croogo/croogo/blob/master/README.mdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: databases
     url: https://croogo.org/
     checkedAt: 2026-10-20
   - field: adminUi
     url: https://github.com/croogo/croogo/blob/master/README.mdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: installMethod
     url: https://github.com/croogo/croogo/blob/master/README.mdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runsAs
     url: https://github.com/croogo/croogo/blob/master/README.mdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://github.com/croogo/croogo/blob/master/LICENSE.txt
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: currentMajor
     url: https://packagist.org/packages/croogo/croogo.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: latestReleaseDate
     url: https://github.com/croogo/croogo/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: githubStargazers
     url: https://github.com/croogo/croogo
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: contributors
     url: https://github.com/croogo/croogo
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/croogo/app.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/croogo%2Fapp
     checkedAt: 2026-10-25

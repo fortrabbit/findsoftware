@@ -33,8 +33,8 @@ installMethod: Contao Manager, composer
 licenseModel: open-source
 license: LGPL-3.0
 currentMajor: "6"
-latestReleaseDate: 2026-10-09
-githubStargazers: 448
+latestReleaseDate: 2026-12-15
+githubStargazers: 452
 packagistDownloads: 1387468
 packagistMonthlyDownloads: 24457
 httpArchiveSites: 9368
@@ -42,77 +42,77 @@ dependentRepos: 62
 dependentPackages: 70
 wikidata: Q582482
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-23
 sources:
   - field: name
     url: https://contao.org/en/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://contao.org/en/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://api.github.com/repos/contao/contao
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://docs.contao.org/manual/en/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: maintainer
     url: https://contao.org/en/legal-notice
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: hqCountry
     url: https://contao.org/en/legal-notice
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: category
     url: https://contao.org/en/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: basedOn
     url: https://contao.org/en/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: language
     url: https://api.github.com/repos/contao/contao
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtime
     url: https://docs.contao.org/manual/en/installation/system-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtimeMin
     url: https://docs.contao.org/manual/en/installation/system-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: databases
     url: https://docs.contao.org/manual/en/installation/system-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: contentStore
     url: https://docs.contao.org/manual/en/installation/system-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: adminUi
     url: https://contao.org/en/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: i18n
     url: https://contao.org/en/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: installMethod
     url: https://docs.contao.org/manual/en/installation/install-contao/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runsAs
     url: https://docs.contao.org/manual/en/installation/system-requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://api.github.com/repos/contao/contao
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://contao.org/en/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: currentMajor
     url: https://repo.packagist.org/p2/contao/contao.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/contao/contao.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: packagistDownloads
     url: https://packagist.org/packages/contao/manager-bundle.json
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/contao/contao
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: wikidata
     url: https://www.wikidata.org/wiki/Q582482
     checkedAt: 2026-10-20

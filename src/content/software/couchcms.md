@@ -27,71 +27,71 @@ installMethod: ftp upload
 license: CPAL-1.0, commercial
 currentMajor: "2"
 latestReleaseDate: 2023-10-15
-githubStargazers: 379
+githubStargazers: 381
 contributors: 13
 social:
   x: https://twitter.com/CouchCMS
   forum: https://www.couchcms.com/forum/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-23
 sources:
   - field: name
     url: https://www.couchcms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://www.couchcms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://github.com/CouchCMS/CouchCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://docs.couchcms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: maintainer
     url: https://www.couchcms.com/products/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: category
     url: https://www.couchcms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: language
     url: https://docs.couchcms.com/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtime
     url: https://docs.couchcms.com/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: databases
     url: https://docs.couchcms.com/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: adminUi
     url: https://www.couchcms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: templating
     url: https://www.couchcms.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: installMethod
     url: https://docs.couchcms.com/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runsAs
     url: https://docs.couchcms.com/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://github.com/CouchCMS/CouchCMS/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://www.couchcms.com/products/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://www.couchcms.com/products/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: currentMajor
     url: https://github.com/CouchCMS/CouchCMS/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: latestReleaseDate
     url: https://github.com/CouchCMS/CouchCMS/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: githubStargazers
     url: https://github.com/CouchCMS/CouchCMS
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: contributors
     url: https://github.com/CouchCMS/CouchCMS
     checkedAt: 2026-10-20

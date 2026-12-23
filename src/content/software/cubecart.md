@@ -31,8 +31,8 @@ installMethod: zip download, manual upload
 licenseModel: open-source
 license: GPL-3.0
 currentMajor: "6"
-latestReleaseDate: 2026-10-14
-githubStargazers: 74
+latestReleaseDate: 2026-12-02
+githubStargazers: 76
 contributors: 15
 httpArchiveSites: 100
 social:
@@ -40,71 +40,71 @@ social:
   bluesky: https://bsky.app/profile/cubecart.com
   forum: https://community.cubecart.com
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-23
 sources:
   - field: urls
     url: https://www.cubecart.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://github.com/cubecart/v6
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://kb.cubecart.com/
     checkedAt: 2026-10-20
   - field: maintainer
     url: https://www.cubecart.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: hqCountry
     url: https://www.cubecart.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: category
     url: https://github.com/cubecart/v6/blob/6.8.4/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: language
     url: https://github.com/cubecart/v6
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtime
     url: https://github.com/cubecart/v6/blob/6.8.4/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtimeMin
     url: https://github.com/cubecart/v6/blob/6.8.4/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: databases
     url: https://github.com/cubecart/v6/blob/6.8.4/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runsAs
     url: https://github.com/cubecart/v6/blob/6.8.4/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: installMethod
     url: https://kb.cubecart.com/getting-started/installation/how-can-i-install-cubecart-v6
     checkedAt: 2026-10-20
   - field: adminUi
     url: https://github.com/cubecart/v6/blob/6.8.4/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: i18n
     url: https://kb.cubecart.com/getting-started/installation/how-can-i-install-cubecart-v6
     checkedAt: 2026-10-20
   - field: license
     url: https://github.com/cubecart/v6
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: currentMajor
     url: https://github.com/cubecart/v6/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: latestReleaseDate
     url: https://github.com/cubecart/v6/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: githubStargazers
     url: https://github.com/cubecart/v6
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: contributors
     url: https://github.com/cubecart/v6/graphs/contributors
     checkedAt: 2026-10-20
   - field: urls
     url: https://www.cubecart.com/extensions
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://www.cubecart.com/upgrade
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

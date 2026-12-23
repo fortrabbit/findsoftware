@@ -29,80 +29,80 @@ installMethod: plugin store, composer
 licenseModel: source-available
 license: proprietary
 currentMajor: "5"
-latestReleaseDate: 2026-10-08
+latestReleaseDate: 2026-12-17
 githubStargazers: 242
-packagistDownloads: 438721
+packagistDownloads: 455457
 contributors: 124
 packagistMonthlyDownloads: 5201
 httpArchiveSites: 617
 dependentRepos: 132
 dependentPackages: 133
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-23
 sources:
   - field: name
     url: https://craftcms.com/commerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://craftcms.com/commerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://github.com/craftcms/commerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://github.com/craftcms/commerce/blob/5.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: maintainer
     url: https://craftcms.com/legal
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: category
     url: https://github.com/craftcms/commerce/blob/5.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: basedOn
     url: https://github.com/craftcms/commerce/blob/5.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: language
     url: https://craftcms.com/docs/5.x/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtime
     url: https://craftcms.com/docs/5.x/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtimeMin
     url: https://craftcms.com/docs/5.x/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: databases
     url: https://craftcms.com/docs/5.x/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: installMethod
     url: https://craftcms.com/docs/commerce/5.x/install.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runsAs
     url: https://craftcms.com/docs/5.x/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://repo.packagist.org/p2/craftcms/commerce.json
     checkedAt: 2026-10-20
   - field: license
     url: https://github.com/craftcms/commerce/blob/5.x/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://craftcms.com/commerce/pricing
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: currentMajor
     url: https://github.com/craftcms/commerce/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: latestReleaseDate
     url: https://github.com/craftcms/commerce/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: githubStargazers
     url: https://github.com/craftcms/commerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: contributors
     url: https://github.com/craftcms/commerce
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/craftcms/commerce.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

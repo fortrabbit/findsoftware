@@ -30,83 +30,83 @@ licenseModel: open-core
 license: MIT
 currentMajor: "8"
 latestReleaseDate: 2023-10-30
-githubStargazers: 987
-packagistDownloads: 248708
+githubStargazers: 985
+packagistDownloads: 250831
 contributors: 14
 packagistMonthlyDownloads: 1140
 dependentRepos: 104
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-23
 sources:
   - field: status
     url: https://getcraftable.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: status
     url: https://repo.packagist.org/p2/brackets/craftable.json
     checkedAt: 2026-10-20
   - field: urls
     url: https://api.github.com/repos/BRACKETS-by-TRIAD/craftable
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://api.github.com/repos/BRACKETS-by-TRIAD/craftable
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: urls
     url: https://github.com/BRACKETS-by-TRIAD/craftable/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: maintainer
     url: https://github.com/BRACKETS-by-TRIAD/craftable/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: firstRelease
     url: https://repo.packagist.org/p2/brackets/craftable.json
     checkedAt: 2026-10-20
   - field: category
     url: https://getcraftable.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: basedOn
     url: https://getcraftable.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: language
     url: https://api.github.com/repos/BRACKETS-by-TRIAD/craftable
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtime
     url: https://github.com/BRACKETS-by-TRIAD/craftable/blob/v8.1.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: runtimeMin
     url: https://github.com/BRACKETS-by-TRIAD/craftable/blob/v8.1.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: databases
     url: https://github.com/BRACKETS-by-TRIAD/craftable/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: databases
     url: https://github.com/BRACKETS-by-TRIAD/craftable/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: adminUi
     url: https://getcraftable.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: i18n
     url: https://getcraftable.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: installMethod
     url: https://getcraftable.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: license
     url: https://api.github.com/repos/BRACKETS-by-TRIAD/craftable
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: currentMajor
     url: https://repo.packagist.org/p2/brackets/craftable.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: latestReleaseDate
     url: https://api.github.com/repos/BRACKETS-by-TRIAD/craftable/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: githubStargazers
     url: https://api.github.com/repos/BRACKETS-by-TRIAD/craftable
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: contributors
     url: https://api.github.com/repos/BRACKETS-by-TRIAD/craftable/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/brackets/craftable.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-23
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/brackets%2Fcraftable
     checkedAt: 2026-10-25
