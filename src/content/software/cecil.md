@@ -30,78 +30,78 @@ installMethod: PHAR download, standalone binary, composer global require cecil/c
 licenseModel: open-source
 license: EUPL-1.2
 currentMajor: "9"
-latestReleaseDate: 2026-10-20
-githubStargazers: 298
-packagistDownloads: 921
+latestReleaseDate: 2026-12-19
+githubStargazers: 300
+packagistDownloads: 3299
 packagistMonthlyDownloads: 244
 httpArchiveSites: 1
 dependentRepos: 1
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-24
 sources:
   - field: urls
     url: https://cecil.app/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://github.com/Cecilapp/Cecil
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://cecil.app/documentation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: maintainer
     url: https://cecil.app/about/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: firstRelease
     url: https://cecil.app/about/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: category
     url: https://cecil.app/about/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: language
     url: https://github.com/Cecilapp/Cecil
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtime
     url: https://cecil.app/documentation/getting-started/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtimeMin
     url: https://cecil.app/documentation/getting-started/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: installMethod
     url: https://cecil.app/documentation/getting-started/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: templating
     url: https://cecil.app/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: contentStore
     url: https://cecil.app/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: i18n
     url: https://cecil.app/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: renderingModes
     url: https://cecil.app/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runsAs
     url: https://cecil.app/documentation/deploy/static-hosting/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runsAs
     url: https://cecil.app/documentation/deploy/continuous-deployment/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://github.com/Cecilapp/Cecil
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: currentMajor
     url: https://github.com/Cecilapp/Cecil/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: latestReleaseDate
     url: https://github.com/Cecilapp/Cecil/releases
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: githubStargazers
     url: https://github.com/Cecilapp/Cecil
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: packagistDownloads
     url: https://packagist.org/packages/cecil/cecil.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

@@ -20,57 +20,57 @@ installMethod: composer require
 licenseModel: open-source
 license: MIT
 currentMajor: "6"
-latestReleaseDate: 2026-09-05
-githubStargazers: 136
-packagistDownloads: 48254
+latestReleaseDate: 2026-10-23
+githubStargazers: 135
+packagistDownloads: 49910
 packagistMonthlyDownloads: 1024
 dependentRepos: 19
 dependentPackages: 4
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-24
 sources:
   - field: urls
     url: https://github.com/chubbyphp/chubbyphp-framework
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://github.com/chubbyphp/chubbyphp-framework/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: maintainer
     url: https://github.com/chubbyphp/chubbyphp-framework/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: firstRelease
     url: https://repo.packagist.org/p2/chubbyphp/chubbyphp-framework.json
     checkedAt: 2026-10-20
   - field: category
     url: https://github.com/chubbyphp/chubbyphp-framework/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: language
     url: https://github.com/chubbyphp/chubbyphp-framework
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtime
     url: https://github.com/chubbyphp/chubbyphp-framework/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtimeMin
     url: https://github.com/chubbyphp/chubbyphp-framework/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: installMethod
     url: https://github.com/chubbyphp/chubbyphp-framework/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://github.com/chubbyphp/chubbyphp-framework
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: currentMajor
     url: https://repo.packagist.org/p2/chubbyphp/chubbyphp-framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/chubbyphp/chubbyphp-framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: githubStargazers
     url: https://github.com/chubbyphp/chubbyphp-framework
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: packagistDownloads
     url: https://packagist.org/packages/chubbyphp/chubbyphp-framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/chubbyphp%2Fchubbyphp-framework
     checkedAt: 2026-10-25

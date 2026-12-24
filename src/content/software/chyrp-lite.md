@@ -31,67 +31,67 @@ runsAs:
 installMethod: zip download, docker compose
 licenseModel: open-source
 license: BSD-3-Clause
-latestReleaseDate: 2026-08-07
-githubStargazers: 496
+latestReleaseDate: 2026-11-16
+githubStargazers: 502
 social:
   forum: https://github.com/xenocrat/chyrp-lite/discussions
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-24
 sources:
   - field: urls
     url: https://chyrplite.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://github.com/xenocrat/chyrp-lite
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://github.com/xenocrat/chyrp-lite/blob/v2026.02.02/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: firstRelease
     url: https://chyrplite.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: category
     url: https://chyrplite.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: language
     url: https://github.com/xenocrat/chyrp-lite
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtime
     url: https://github.com/xenocrat/chyrp-lite/blob/v2026.02.02/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtimeMin
     url: https://github.com/xenocrat/chyrp-lite/blob/v2026.02.02/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runsAs
     url: https://github.com/xenocrat/chyrp-lite/blob/v2026.02.02/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: installMethod
     url: https://github.com/xenocrat/chyrp-lite/blob/v2026.02.02/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: contentStore
     url: https://chyrplite.net/wiki/Quick-Start-Guide.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: databases
     url: https://github.com/xenocrat/chyrp-lite/blob/v2026.02.02/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: adminUi
     url: https://chyrplite.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: templating
     url: https://chyrplite.net/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: i18n
     url: https://chyrplite.net/wiki/Quick-Start-Guide.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://github.com/xenocrat/chyrp-lite
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: latestReleaseDate
     url: https://github.com/xenocrat/chyrp-lite/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: githubStargazers
     url: https://github.com/xenocrat/chyrp-lite
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
 ai: authored
 npmWeeklyDownloads: null
 ---

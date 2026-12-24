@@ -30,76 +30,76 @@ installMethod: archive download, docker
 licenseModel: open-core
 license: MIT
 currentMajor: "2"
-latestReleaseDate: 2026-08-26
-githubStargazers: 751
+latestReleaseDate: 2026-12-08
+githubStargazers: 763
 packagistDownloads: 205
 packagistMonthlyDownloads: 26
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-24
 sources:
   - field: name
     url: https://getcockpit.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://getcockpit.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://api.github.com/repos/Cockpit-HQ/Cockpit
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://getcockpit.com/documentation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: maintainer
     url: https://getcockpit.com/imprint
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: hqCountry
     url: https://getcockpit.com/imprint
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: category
     url: https://getcockpit.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: language
     url: https://github.com/Cockpit-HQ/Cockpit/blob/develop/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtime
     url: https://github.com/Cockpit-HQ/Cockpit/blob/develop/composer.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://getcockpit.com/documentation/core/quickstart/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: databases
     url: https://getcockpit.com/documentation/core/quickstart/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: headlessApi
     url: https://getcockpit.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: adminUi
     url: https://getcockpit.com/documentation/core/quickstart/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: installMethod
     url: https://getcockpit.com/documentation/core/quickstart/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runsAs
     url: https://getcockpit.com/documentation/core/quickstart/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://getcockpit.com/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://api.github.com/repos/Cockpit-HQ/Cockpit/contents/LICENSE
     checkedAt: 2026-10-20
   - field: currentMajor
     url: https://api.github.com/repos/Cockpit-HQ/Cockpit/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: latestReleaseDate
     url: https://api.github.com/repos/Cockpit-HQ/Cockpit/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: packagistDownloads
     url: https://packagist.org/packages/cockpit-hq/cockpit.json
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/Cockpit-HQ/Cockpit
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: packagistMonthlyDownloads
     url: https://packagist.org/packages/cockpit-hq/cockpit/stats.json
     checkedAt: 2026-10-25

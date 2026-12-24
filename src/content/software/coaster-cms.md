@@ -31,79 +31,79 @@ licenseModel: open-source
 license: GPL-3.0-or-later, GPL-3.0
 currentMajor: "8"
 latestReleaseDate: 2020-11-27
-githubStargazers: 387
+githubStargazers: 386
 packagistDownloads: 654
 packagistMonthlyDownloads: 64
 httpArchiveSites: 15
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-24
 sources:
   - field: name
     url: https://www.coastercms.org/contact
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://www.coastercms.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://api.github.com/repos/CoasterCms/coastercms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://www.coastercms.org/docs
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: maintainer
     url: https://www.coastercms.org/contact
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: hqCountry
     url: https://www.coastercms.org/contact
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: category
     url: https://github.com/CoasterCms/coastercms/blob/8.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: basedOn
     url: https://github.com/CoasterCms/coastercms/blob/8.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: language
     url: https://api.github.com/repos/CoasterCms/coastercms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtime
     url: https://github.com/CoasterCms/coastercms/blob/8.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtimeMin
     url: https://github.com/CoasterCms/coastercms/blob/8.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: databases
     url: https://github.com/CoasterCms/coastercms/blob/8.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: contentStore
     url: https://www.coastercms.org/blog/where-data-is-stored-in-coaster-cms/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: templating
     url: https://www.coastercms.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: adminUi
     url: https://www.coastercms.org/docs
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: installMethod
     url: https://github.com/CoasterCms/coastercms/blob/8.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://repo.packagist.org/p2/coastercms/coastercms.json
     checkedAt: 2026-10-20
   - field: license
     url: https://api.github.com/repos/CoasterCms/coastercms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: currentMajor
     url: https://api.github.com/repos/CoasterCms/coastercms/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: latestReleaseDate
     url: https://api.github.com/repos/CoasterCms/coastercms/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: packagistDownloads
     url: https://packagist.org/packages/coastercms/coastercms.json
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/CoasterCms/coastercms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

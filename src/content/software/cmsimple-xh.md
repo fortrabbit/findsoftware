@@ -30,65 +30,65 @@ contributors: 12
 social:
   forum: https://cmsimpleforum.com/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-24
 sources:
   - field: name
     url: https://www.cmsimple-xh.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://www.cmsimple-xh.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://github.com/cmsimple-xh/cmsimple-xh
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://www.cmsimple-xh.org/?About-CMSimple_XH/Requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: maintainerType
     url: https://www.cmsimple-xh.org/?Legal-Notice
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: category
     url: https://www.cmsimple-xh.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: language
     url: https://github.com/cmsimple-xh/cmsimple-xh
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtime
     url: https://www.cmsimple-xh.org/?About-CMSimple_XH/Requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtimeMin
     url: https://www.cmsimple-xh.org/?About-CMSimple_XH/Requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: contentStore
     url: https://www.cmsimple-xh.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: installMethod
     url: https://www.cmsimple-xh.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: adminUi
     url: https://www.cmsimple-xh.org/?About-CMSimple_XH/Technical
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://www.cmsimple-xh.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: currentMajor
     url: https://github.com/cmsimple-xh/cmsimple-xh/releases/tag/1.8.0
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: latestReleaseDate
     url: https://github.com/cmsimple-xh/cmsimple-xh/releases/tag/1.8.0
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: latestReleaseDate
     url: https://www.cmsimple-xh.org/?About-CMSimple_XH/ChangeLog
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: githubStargazers
     url: https://github.com/cmsimple-xh/cmsimple-xh
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: contributors
     url: https://github.com/cmsimple-xh/cmsimple-xh
     checkedAt: 2026-10-20
   - field: urls
     url: https://www.cmsimple-xh.org/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
 ai: authored
 packagistDownloads: null
 ---

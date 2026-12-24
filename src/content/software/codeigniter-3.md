@@ -31,8 +31,8 @@ licenseModel: open-source
 license: MIT
 currentMajor: "3"
 latestReleaseDate: 2022-03-03
-githubStargazers: 18149
-packagistDownloads: 2386120
+githubStargazers: 18140
+packagistDownloads: 2486454
 contributors: 621
 packagistMonthlyDownloads: 35650
 dependentRepos: 509
@@ -40,62 +40,62 @@ dependentPackages: 69
 social:
   forum: https://forum.codeigniter.com
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-24
 sources:
   - field: urls
     url: https://api.github.com/repos/bcit-ci/CodeIgniter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://api.github.com/repos/bcit-ci/CodeIgniter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://codeigniter.com/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: maintainer
     url: https://codeigniter.com/
     checkedAt: 2026-10-20
   - field: firstRelease
     url: https://codeigniter.com/userguide3/changelog.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: category
     url: https://github.com/bcit-ci/CodeIgniter/blob/3.1.13/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: language
     url: https://api.github.com/repos/bcit-ci/CodeIgniter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtime
     url: https://codeigniter.com/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtimeMin
     url: https://codeigniter.com/download
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: databases
     url: https://codeigniter.com/userguide3/general/requirements.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: installMethod
     url: https://codeigniter.com/userguide3/installation/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runsAs
     url: https://codeigniter.com/userguide3/installation/index.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://api.github.com/repos/bcit-ci/CodeIgniter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: currentMajor
     url: https://repo.packagist.org/p2/codeigniter/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/codeigniter/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: githubStargazers
     url: https://api.github.com/repos/bcit-ci/CodeIgniter
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: contributors
     url: https://api.github.com/repos/bcit-ci/CodeIgniter/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/codeigniter/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/codeigniter%2Fframework
     checkedAt: 2026-10-25

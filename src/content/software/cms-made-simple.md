@@ -34,87 +34,87 @@ licenseModel: open-source
 license: GPL-3.0, GPL-2.0
 currentMajor: "2"
 latestReleaseDate: 2026-09-08
-githubStargazers: 20
+githubStargazers: 21
 contributors: 58
 httpArchiveSites: 451
 social:
   x: https://twitter.com/cmsms
   forum: https://forum.cmsmadesimple.org
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-24
 sources:
   - field: name
     url: https://www.cmsmadesimple.org/about/cms-made-simple
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://www.cmsmadesimple.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://github.com/cmsmadesimple/cmsmadesimple
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://docs.cmsmadesimple.org/installation/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: maintainer
     url: https://www.cmsmadesimple.org/about/foundation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: firstRelease
     url: https://www.cmsmadesimple.org/about/cms-made-simple
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: category
     url: https://www.cmsmadesimple.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: basedOn
     url: https://www.cmsmadesimple.org/about/cms-made-simple
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: language
     url: https://github.com/cmsmadesimple/cmsmadesimple
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtime
     url: https://docs.cmsmadesimple.org/installation/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtimeMin
     url: https://docs.cmsmadesimple.org/installation/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: databases
     url: https://docs.cmsmadesimple.org/installation/installing
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: contentStore
     url: https://docs.cmsmadesimple.org/installation/installing
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: templating
     url: https://www.cmsmadesimple.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: adminUi
     url: https://www.cmsmadesimple.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: installMethod
     url: https://docs.cmsmadesimple.org/installation/quick-install
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runsAs
     url: https://docs.cmsmadesimple.org/installation/quick-install
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://github.com/cmsmadesimple/cmsmadesimple
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://www.cmsmadesimple.org/about/cms-made-simple
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: currentMajor
     url: https://docs.cmsmadesimple.org/installation/requirements
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: latestReleaseDate
     url: https://www.cmsmadesimple.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: githubStargazers
     url: https://github.com/cmsmadesimple/cmsmadesimple
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: contributors
     url: https://github.com/cmsmadesimple/cmsmadesimple
     checkedAt: 2026-10-20
   - field: urls
     url: https://www.cmsmadesimple.org
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

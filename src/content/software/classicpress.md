@@ -27,8 +27,8 @@ installMethod: zip upload, composer
 licenseModel: open-source
 license: GPL-2.0, GPL-2.0-or-later
 currentMajor: "2"
-latestReleaseDate: 2026-09-23
-githubStargazers: 863
+latestReleaseDate: 2026-12-09
+githubStargazers: 866
 packagistDownloads: 3359
 contributors: 150
 packagistMonthlyDownloads: 13
@@ -38,62 +38,62 @@ social:
   x: https://twitter.com/GetClassicPress
   forum: https://forums.classicpress.net
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-24
 sources:
   - field: name
     url: https://www.classicpress.net
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://www.classicpress.net
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://github.com/ClassicPress/ClassicPress
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://docs.classicpress.net/installing/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: maintainer
     url: https://www.classicpress.net/privacy-policy/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: category
     url: https://github.com/ClassicPress/ClassicPress
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/ClassicPress/ClassicPress
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtime
     url: https://www.classicpress.net/requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtimeMin
     url: https://www.classicpress.net/requirements/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: databases
     url: https://docs.classicpress.net/installing/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: installMethod
     url: https://docs.classicpress.net/installing/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runsAs
     url: https://docs.classicpress.net/installing/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: adminUi
     url: https://www.classicpress.net
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://github.com/ClassicPress/ClassicPress
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://packagist.org/packages/classicpress/classicpress.json
     checkedAt: 2026-10-20
   - field: currentMajor
     url: https://packagist.org/packages/classicpress/classicpress.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: latestReleaseDate
     url: https://packagist.org/packages/classicpress/classicpress.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: githubStargazers
     url: https://github.com/ClassicPress/ClassicPress
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: contributors
     url: https://github.com/ClassicPress/ClassicPress
     checkedAt: 2026-10-20
@@ -102,7 +102,7 @@ sources:
     checkedAt: 2026-10-20
   - field: urls
     url: https://www.classicpress.net
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/classicpress%2Fclassicpress
     checkedAt: 2026-10-25

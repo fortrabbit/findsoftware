@@ -26,46 +26,46 @@ licenseModel: open-source
 license: MIT
 currentMajor: "0"
 latestReleaseDate: 2021-09-06
-githubStargazers: 5395
+githubStargazers: 5390
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-24
 sources:
   - field: urls
     url: https://getcockpit.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: urls
     url: https://api.github.com/repos/agentejo/cockpit
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: maintainer
     url: https://github.com/agentejo/cockpit/blob/next/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: category
     url: https://api.github.com/repos/agentejo/cockpit
     checkedAt: 2026-10-20
   - field: runtime
     url: https://github.com/agentejo/cockpit/blob/next/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runtimeMin
     url: https://github.com/agentejo/cockpit/blob/next/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: databases
     url: https://github.com/agentejo/cockpit/blob/next/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: installMethod
     url: https://github.com/agentejo/cockpit/blob/next/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: runsAs
     url: https://github.com/agentejo/cockpit/blob/next/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://github.com/agentejo/cockpit/blob/next/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: license
     url: https://api.github.com/repos/agentejo/cockpit
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: firstRelease
     url: https://getcockpit.com/about
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
   - field: currentMajor
     url: https://api.github.com/repos/agentejo/cockpit/tags
     checkedAt: 2026-10-20
@@ -74,7 +74,7 @@ sources:
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/agentejo/cockpit
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-24
 ai: authored
 ---
 
