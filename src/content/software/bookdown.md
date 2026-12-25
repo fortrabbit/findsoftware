@@ -26,64 +26,64 @@ license: MIT
 currentMajor: "1"
 latestReleaseDate: 2019-04-23
 githubStargazers: 82
-packagistDownloads: 66604
+packagistDownloads: 68200
 packagistMonthlyDownloads: 715
 dependentRepos: 25
 dependentPackages: 18
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-25
 sources:
   - field: urls
     url: https://github.com/bookdown/Bookdown.Bookdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://bookdown.github.io/intro/what-is-bookdown.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: maintainer
     url: https://github.com/bookdown/Bookdown.Bookdown/blob/1.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: category
     url: https://bookdown.github.io/intro/what-is-bookdown.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: language
     url: https://github.com/bookdown/Bookdown.Bookdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtime
     url: https://bookdown.github.io/intro/getting-started.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtimeMin
     url: https://bookdown.github.io/intro/getting-started.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runsAs
     url: https://bookdown.github.io/basic/generating-html.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: renderingModes
     url: https://bookdown.github.io/basic/publishing.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: installMethod
     url: https://bookdown.github.io/intro/getting-started.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: contentStore
     url: https://bookdown.github.io/intro/what-is-bookdown.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://github.com/bookdown/Bookdown.Bookdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://github.com/bookdown/Bookdown.Bookdown/blob/1.x/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: currentMajor
     url: https://repo.packagist.org/p2/bookdown/bookdown.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/bookdown/bookdown.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: githubStargazers
     url: https://github.com/bookdown/Bookdown.Bookdown
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: packagistDownloads
     url: https://packagist.org/packages/bookdown/bookdown.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/bookdown%2Fbookdown
     checkedAt: 2026-10-25

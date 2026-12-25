@@ -25,55 +25,55 @@ license: BSD-3-Clause
 currentMajor: "1"
 latestReleaseDate: 2021-05-28
 githubStargazers: 415
-packagistDownloads: 50162
+packagistDownloads: 50296
 packagistMonthlyDownloads: 58
 dependentRepos: 23
 dependentPackages: 1
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-25
 sources:
   - field: urls
     url: https://github.com/vlucas/bulletphp
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://github.com/vlucas/bulletphp/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: firstRelease
     url: https://repo.packagist.org/p2/vlucas/bulletphp.json
     checkedAt: 2026-10-20
   - field: category
     url: https://github.com/vlucas/bulletphp/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: language
     url: https://github.com/vlucas/bulletphp
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtime
     url: https://github.com/vlucas/bulletphp/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtimeMin
     url: https://repo.packagist.org/p2/vlucas/bulletphp.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: installMethod
     url: https://github.com/vlucas/bulletphp/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runsAs
     url: https://github.com/vlucas/bulletphp/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://github.com/vlucas/bulletphp
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: currentMajor
     url: https://repo.packagist.org/p2/vlucas/bulletphp.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/vlucas/bulletphp.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: githubStargazers
     url: https://github.com/vlucas/bulletphp
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: packagistDownloads
     url: https://packagist.org/packages/vlucas/bulletphp.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/vlucas%2Fbulletphp
     checkedAt: 2026-10-25

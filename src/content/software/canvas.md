@@ -28,68 +28,68 @@ installMethod: composer require
 licenseModel: open-source
 license: MIT
 currentMajor: "7"
-latestReleaseDate: 2026-10-19
-githubStargazers: 3357
+latestReleaseDate: 2026-11-24
+githubStargazers: 3360
 packagistDownloads: 138150
 packagistMonthlyDownloads: 3991
 dependentRepos: 10
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-25
 sources:
   - field: urls
     url: https://trycanvas.app/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://github.com/austintoddj/canvas
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://github.com/austintoddj/canvas/blob/main/docs/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: maintainer
     url: https://github.com/austintoddj/canvas/blob/main/license
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: category
     url: https://github.com/austintoddj/canvas/blob/main/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: basedOn
     url: https://github.com/austintoddj/canvas/blob/main/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: language
     url: https://github.com/austintoddj/canvas
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtime
     url: https://github.com/austintoddj/canvas/blob/v7.2.4/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtimeMin
     url: https://github.com/austintoddj/canvas/blob/v7.2.4/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: installMethod
     url: https://github.com/austintoddj/canvas/blob/main/docs/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: contentStore
     url: https://github.com/austintoddj/canvas/blob/main/docs/content.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: adminUi
     url: https://github.com/austintoddj/canvas/blob/main/docs/content.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: templating
     url: https://trycanvas.app/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://github.com/austintoddj/canvas/blob/main/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: currentMajor
     url: https://packagist.org/packages/austintoddj/canvas
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: latestReleaseDate
-    url: https://github.com/austintoddj/canvas/releases/tag/v7.2.4
-    checkedAt: 2026-10-20
+    url: https://github.com/austintoddj/canvas/releases/tag/v7.2.12
+    checkedAt: 2026-12-25
   - field: firstRelease
     url: https://github.com/austintoddj/canvas/releases
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://github.com/austintoddj/canvas
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: packagistDownloads
     url: https://packagist.org/packages/austintoddj/canvas
     checkedAt: 2026-10-20

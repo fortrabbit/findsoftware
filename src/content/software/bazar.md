@@ -24,61 +24,61 @@ licenseModel: open-source
 license: MIT
 currentMajor: "1"
 latestReleaseDate: 2026-03-12
-githubStargazers: 445
+githubStargazers: 443
 packagistDownloads: 7835
 packagistMonthlyDownloads: 53
 dependentPackages: 1
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-25
 sources:
   - field: urls
     url: https://root.conedevelopment.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://github.com/conedevelopment/bazar
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://root.conedevelopment.com/docs/extensions/bazar/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: maintainer
     url: https://github.com/conedevelopment/bazar/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: category
     url: https://github.com/conedevelopment/bazar/blob/v1.5.7/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: basedOn
     url: https://github.com/conedevelopment/bazar/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: basedOn
     url: https://github.com/conedevelopment/bazar/blob/v1.5.7/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: language
     url: https://github.com/conedevelopment/bazar
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtime
     url: https://github.com/conedevelopment/bazar/blob/v1.5.7/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtimeMin
     url: https://github.com/conedevelopment/bazar/blob/v1.5.7/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: installMethod
     url: https://root.conedevelopment.com/docs/extensions/bazar/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://github.com/conedevelopment/bazar
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: currentMajor
     url: https://packagist.org/packages/conedevelopment/bazar
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: latestReleaseDate
     url: https://github.com/conedevelopment/bazar/releases/tag/v1.5.7
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: firstRelease
     url: https://github.com/conedevelopment/bazar/releases
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://github.com/conedevelopment/bazar
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: packagistDownloads
     url: https://packagist.org/packages/conedevelopment/bazar
     checkedAt: 2026-10-20

@@ -33,88 +33,88 @@ license: GPL-3.0-or-later, GPL-3.0
 currentMajor: "9"
 latestReleaseDate: 2026-10-13
 githubStargazers: 13
-packagistDownloads: 227
+packagistDownloads: 231
 contributors: 1
 packagistMonthlyDownloads: 4
 dependentRepos: 4
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-25
 sources:
   - field: name
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://api.github.com/repos/samwilson/basildon
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: maintainer
     url: https://api.github.com/users/samwilson
     checkedAt: 2026-10-20
   - field: category
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: language
     url: https://api.github.com/repos/samwilson/basildon
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtime
     url: https://api.github.com/repos/samwilson/basildon
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: installMethod
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: installMethod
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: contentStore
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: databases
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: templating
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: renderingModes
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runsAs
     url: https://basildon.samwilson.id.au
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://github.com/samwilson/basildon/blob/main/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://api.github.com/repos/samwilson/basildon
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: currentMajor
     url: https://repo.packagist.org/p2/samwilson/basildon.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: latestReleaseDate
     url: https://api.github.com/repos/samwilson/basildon/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: firstRelease
     url: https://api.github.com/repos/samwilson/basildon/releases
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/samwilson/basildon
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: contributors
     url: https://api.github.com/repos/samwilson/basildon/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: packagistDownloads
     url: https://packagist.org/packages/samwilson/basildon.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: packagistDownloads
     url: https://packagist.org/packages/samwilson/basildon.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/samwilson%2Fbasildon
     checkedAt: 2026-10-25

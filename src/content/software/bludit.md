@@ -28,69 +28,69 @@ licenseModel: open-core
 license: MIT
 currentMajor: "3"
 latestReleaseDate: 2026-05-11
-githubStargazers: 1469
+githubStargazers: 1484
 social:
   x: https://twitter.com/bludit
   discord: https://discord.gg/CFaXEdZWds
   forum: https://forum.bludit.org
   subreddit: https://www.reddit.com/r/bludit/
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-25
 sources:
   - field: urls
     url: https://www.bludit.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://github.com/bludit/bludit
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://www.bludit.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: maintainer
     url: https://github.com/bludit/bludit/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: category
     url: https://www.bludit.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: language
     url: https://github.com/bludit/bludit
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtime
     url: https://github.com/bludit/bludit/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtimeMin
     url: https://github.com/bludit/bludit/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runsAs
     url: https://github.com/bludit/bludit/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: installMethod
     url: https://github.com/bludit/bludit/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: contentStore
     url: https://github.com/bludit/bludit/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: adminUi
     url: https://github.com/bludit/bludit/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://github.com/bludit/bludit
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: currentMajor
     url: https://github.com/bludit/bludit/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: latestReleaseDate
     url: https://github.com/bludit/bludit/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: firstRelease
     url: https://github.com/bludit/bludit/releases
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://github.com/bludit/bludit
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://github.com/bludit/bludit/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
 ai: authored
 npmWeeklyDownloads: null
 ---

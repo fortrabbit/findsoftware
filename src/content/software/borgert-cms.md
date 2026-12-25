@@ -25,58 +25,58 @@ licenseModel: open-source
 license: MIT
 currentMajor: "2"
 latestReleaseDate: 2018-07-20
-githubStargazers: 302
+githubStargazers: 300
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-25
 sources:
   - field: urls
     url: https://github.com/borgert-inc/borgert-cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://github.com/borgert-inc/borgert-cms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: maintainer
     url: https://github.com/borgert-inc/borgert-cms/blob/master/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: category
     url: https://github.com/borgert-inc/borgert-cms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: basedOn
     url: https://github.com/borgert-inc/borgert-cms/blob/2.0.0/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: language
     url: https://github.com/borgert-inc/borgert-cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtime
     url: https://github.com/borgert-inc/borgert-cms/blob/2.0.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtimeMin
     url: https://github.com/borgert-inc/borgert-cms/blob/2.0.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: installMethod
     url: https://github.com/borgert-inc/borgert-cms/blob/master/docs/en/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: adminUi
     url: https://github.com/borgert-inc/borgert-cms/blob/master/docs/en/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: i18n
     url: https://github.com/borgert-inc/borgert-cms/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://github.com/borgert-inc/borgert-cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: currentMajor
     url: https://github.com/borgert-inc/borgert-cms/releases/tag/2.0.0
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: latestReleaseDate
     url: https://github.com/borgert-inc/borgert-cms/releases/tag/2.0.0
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: firstRelease
     url: https://github.com/borgert-inc/borgert-cms/releases
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://github.com/borgert-inc/borgert-cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
 ai: authored
 npmWeeklyDownloads: null
 ---

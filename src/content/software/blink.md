@@ -26,71 +26,71 @@ license: MIT
 currentMajor: "0"
 latestReleaseDate: 2019-07-28
 githubStargazers: 831
-packagistDownloads: 45581
+packagistDownloads: 47274
 contributors: 16
 packagistMonthlyDownloads: 580
 dependentRepos: 5
 dependentPackages: 3
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-25
 sources:
   - field: name
     url: https://github.com/bixuehujin/blink/blob/v1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://api.github.com/repos/bixuehujin/blink
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://github.com/bixuehujin/blink/blob/v1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: maintainer
     url: https://github.com/bixuehujin/blink/blob/v1/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: category
     url: https://github.com/bixuehujin/blink/blob/v1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: language
     url: https://api.github.com/repos/bixuehujin/blink
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtime
     url: https://api.github.com/repos/bixuehujin/blink
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/blink/blink.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: installMethod
     url: https://github.com/bixuehujin/blink/blob/v1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runsAs
     url: https://github.com/bixuehujin/blink/blob/v1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runsAs
     url: https://github.com/bixuehujin/blink/blob/v1/docs/en/5-3-deployment.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://github.com/bixuehujin/blink/blob/v1/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: currentMajor
     url: https://repo.packagist.org/p2/blink/blink.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: latestReleaseDate
     url: https://api.github.com/repos/bixuehujin/blink/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: firstRelease
     url: https://api.github.com/repos/bixuehujin/blink/releases
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/bixuehujin/blink
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: contributors
     url: https://api.github.com/repos/bixuehujin/blink/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/blink/blink.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: packagistDownloads
     url: https://packagist.org/packages/blink/blink.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/blink%2Fblink
     checkedAt: 2026-10-25

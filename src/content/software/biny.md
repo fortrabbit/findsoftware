@@ -23,53 +23,53 @@ licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "2"
 latestReleaseDate: 2026-08-24
-githubStargazers: 1681
+githubStargazers: 1684
 contributors: 14
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-25
 sources:
   - field: name
     url: https://api.github.com/repos/Tencent/Biny
     checkedAt: 2026-10-20
   - field: urls
     url: https://api.github.com/repos/Tencent/Biny
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: urls
     url: https://github.com/Tencent/Biny/blob/master/ReadMe.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: maintainer
     url: https://github.com/Tencent/Biny/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: maintainerType
     url: https://github.com/Tencent/Biny/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: category
     url: https://github.com/Tencent/Biny/blob/master/ReadMe.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: language
     url: https://api.github.com/repos/Tencent/Biny
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: runtime
     url: https://api.github.com/repos/Tencent/Biny
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://github.com/Tencent/Biny/blob/v2.11.0/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: license
     url: https://api.github.com/repos/Tencent/Biny
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: currentMajor
     url: https://api.github.com/repos/Tencent/Biny/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: latestReleaseDate
     url: https://api.github.com/repos/Tencent/Biny/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: firstRelease
     url: https://api.github.com/repos/Tencent/Biny/releases
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/Tencent/Biny
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-25
   - field: contributors
     url: https://api.github.com/repos/Tencent/Biny/contributors
     checkedAt: 2026-10-20
