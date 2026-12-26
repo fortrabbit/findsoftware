@@ -23,55 +23,55 @@ licenseModel: open-source
 license: GPL-2.0
 currentMajor: "7"
 latestReleaseDate: 2022-09-09
-githubStargazers: 179
+githubStargazers: 180
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-26
 sources:
   - field: name
     url: https://b2evolution.net
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://b2evolution.net
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://github.com/b2evolution/b2evolution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainer
     url: https://b2evolution.net
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainerType
     url: https://b2evolution.net
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: category
     url: https://github.com/b2evolution/b2evolution
     checkedAt: 2026-10-20
   - field: language
     url: https://github.com/b2evolution/b2evolution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtime
     url: https://github.com/b2evolution/b2evolution/blob/master/readme.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: databases
     url: https://github.com/b2evolution/b2evolution/blob/master/readme.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: installMethod
     url: https://github.com/b2evolution/b2evolution/blob/master/readme.html
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://b2evolution.net
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://github.com/b2evolution/b2evolution/blob/master/license.txt
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: currentMajor
     url: https://b2evolution.net/downloads/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: latestReleaseDate
     url: https://github.com/b2evolution/b2evolution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: githubStargazers
     url: https://github.com/b2evolution/b2evolution
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
 ai: authored
 npmWeeklyDownloads: null
 ---

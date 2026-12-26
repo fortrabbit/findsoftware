@@ -26,67 +26,67 @@ installMethod: api-platform CLI (api-platform my-project --framework=symfony), o
 licenseModel: open-source
 license: MIT
 currentMajor: "5"
-latestReleaseDate: 2026-10-16
-githubStargazers: 2579
-packagistDownloads: 55190953
+latestReleaseDate: 2026-12-19
+githubStargazers: 2583
+packagistDownloads: 58341403
 contributors: 565
 packagistMonthlyDownloads: 1236368
 dependentRepos: 4312
 dependentPackages: 254
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-26
 sources:
   - field: urls
     url: https://api.github.com/repos/api-platform/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://api.github.com/repos/api-platform/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://api-platform.com/docs/core/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainer
     url: https://github.com/api-platform/core/blob/main/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: category
     url: https://api-platform.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: basedOn
     url: https://api-platform.com/docs/core/getting-started/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: language
     url: https://api.github.com/repos/api-platform/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtime
     url: https://api-platform.com/docs/core/getting-started/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtimeMin
     url: https://api-platform.com/docs/core/getting-started/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: installMethod
     url: https://api-platform.com/docs/core/getting-started/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: headlessApi
     url: https://api-platform.com/docs/core/getting-started/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://api.github.com/repos/api-platform/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: currentMajor
     url: https://repo.packagist.org/p2/api-platform/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: latestReleaseDate
     url: https://api.github.com/repos/api-platform/core/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: githubStargazers
     url: https://api.github.com/repos/api-platform/core
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: contributors
     url: https://api.github.com/repos/api-platform/core/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/api-platform/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/api-platform%2Fcore
     checkedAt: 2026-10-25

@@ -30,30 +30,30 @@ licenseModel: open-core
 license: MIT, proprietary
 currentMajor: "2"
 latestReleaseDate: 2025-06-13
-githubStargazers: 1257
-packagistDownloads: 16686
+githubStargazers: 1254
+packagistDownloads: 17403
 contributors: 16
 packagistMonthlyDownloads: 115
 dependentRepos: 13
 dependentPackages: 12
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-26
 sources:
   - field: name
     url: https://api.github.com/repos/uasoft-indonesia/badaso
     checkedAt: 2026-10-20
   - field: urls
     url: https://github.com/uasoft-indonesia/badaso/blob/2.9.13/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://api.github.com/repos/uasoft-indonesia/badaso
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://badaso-docs.uatech.co.id/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainer
     url: https://badaso-docs.uatech.co.id/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: hqCountry
     url: https://soft.uatech.co.id/
     checkedAt: 2026-10-20
@@ -65,49 +65,49 @@ sources:
     checkedAt: 2026-10-20
   - field: basedOn
     url: https://github.com/uasoft-indonesia/badaso
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: language
     url: https://api.github.com/repos/uasoft-indonesia/badaso
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtime
     url: https://api.github.com/repos/uasoft-indonesia/badaso
     checkedAt: 2026-10-20
   - field: installMethod
     url: https://badaso-docs.uatech.co.id/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: adminUi
     url: https://github.com/uasoft-indonesia/badaso
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: headlessApi
     url: https://github.com/uasoft-indonesia/badaso
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://api.github.com/repos/uasoft-indonesia/badaso
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://github.com/uasoft-indonesia/badaso/blob/2.9.13/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: currentMajor
     url: https://repo.packagist.org/p2/badaso/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: latestReleaseDate
     url: https://api.github.com/repos/uasoft-indonesia/badaso/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: firstRelease
     url: https://api.github.com/repos/uasoft-indonesia/badaso/releases
     checkedAt: 2026-10-20
   - field: githubStargazers
     url: https://api.github.com/repos/uasoft-indonesia/badaso
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: contributors
     url: https://api.github.com/repos/uasoft-indonesia/badaso/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/badaso/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: packagistDownloads
     url: https://packagist.org/packages/badaso/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/badaso%2Fcore
     checkedAt: 2026-10-25

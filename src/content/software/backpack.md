@@ -27,85 +27,85 @@ installMethod: composer
 licenseModel: open-core
 license: MIT, proprietary EULA for the Backpack PRO add-ons
 currentMajor: "7"
-latestReleaseDate: 2026-10-08
-githubStargazers: 3378
-packagistDownloads: 4037697
+latestReleaseDate: 2026-12-16
+githubStargazers: 3377
+packagistDownloads: 4429933
 contributors: 359
 packagistMonthlyDownloads: 154319
 dependentRepos: 989
 dependentPackages: 179
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-26
 sources:
   - field: name
     url: https://backpackforlaravel.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://backpackforlaravel.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://api.github.com/repos/Laravel-Backpack/CRUD
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://backpackforlaravel.com/docs/7.x/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainer
     url: https://backpackforlaravel.com/privacy-policy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: hqCountry
     url: https://backpackforlaravel.com/privacy-policy
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: category
     url: https://backpackforlaravel.com/docs/7.x/getting-started-basics
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: basedOn
     url: https://backpackforlaravel.com/docs/7.x/introduction
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: language
     url: https://api.github.com/repos/Laravel-Backpack/CRUD
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtime
     url: https://api.github.com/repos/Laravel-Backpack/CRUD
     checkedAt: 2026-10-20
   - field: installMethod
     url: https://backpackforlaravel.com/docs/7.x/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: adminUi
     url: https://backpackforlaravel.com/docs/7.x/getting-started-basics
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://api.github.com/repos/Laravel-Backpack/CRUD
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://backpackforlaravel.com/eula
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://backpackforlaravel.com/pricing
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://backpackforlaravel.com/addons
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: currentMajor
     url: https://repo.packagist.org/p2/backpack/crud.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: latestReleaseDate
     url: https://api.github.com/repos/Laravel-Backpack/CRUD/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: firstRelease
     url: https://backpackforlaravel.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: githubStargazers
     url: https://api.github.com/repos/Laravel-Backpack/CRUD
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: contributors
     url: https://api.github.com/repos/Laravel-Backpack/CRUD/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/backpack/crud.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: packagistDownloads
     url: https://packagist.org/packages/backpack/crud.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/backpack%2Fcrud
     checkedAt: 2026-10-25

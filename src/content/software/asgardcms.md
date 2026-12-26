@@ -27,33 +27,33 @@ licenseModel: open-source
 license: MIT
 currentMajor: "3"
 latestReleaseDate: 2018-09-05
-githubStargazers: 788
+githubStargazers: 787
 packagistDownloads: 60812
 contributors: 51
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-26
 sources:
   - field: name
     url: https://github.com/AsgardCms/Platform/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://github.com/AsgardCms/Platform
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainer
     url: https://github.com/AsgardCms/Platform/blob/master/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://github.com/AsgardCms/Documentation/blob/master/v3/getting-started/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: installMethod
     url: https://github.com/AsgardCms/Documentation/blob/master/v3/getting-started/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: databases
     url: https://github.com/AsgardCms/Documentation/blob/master/v3/getting-started/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: contentStore
     url: https://github.com/AsgardCms/Documentation/blob/master/v3/getting-started/installation.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: category
     url: https://github.com/AsgardCms/Platform
     checkedAt: 2026-10-20
@@ -62,31 +62,31 @@ sources:
     checkedAt: 2026-10-20
   - field: basedOn
     url: https://github.com/AsgardCms/Platform/blob/3.6.1/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: language
     url: https://github.com/AsgardCms/Platform
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtime
     url: https://github.com/AsgardCms/Platform/blob/3.6.1/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtimeMin
     url: https://github.com/AsgardCms/Platform/blob/3.6.1/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://github.com/AsgardCms/Platform
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://github.com/AsgardCms/Platform/blob/master/readme.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: currentMajor
     url: https://packagist.org/packages/asgardcms/platform.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: latestReleaseDate
     url: https://github.com/AsgardCms/Platform/releases/tag/3.6.1
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: githubStargazers
     url: https://github.com/AsgardCms/Platform
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: contributors
     url: https://github.com/AsgardCms/Platform
     checkedAt: 2026-10-20

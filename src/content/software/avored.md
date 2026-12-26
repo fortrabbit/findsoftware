@@ -26,63 +26,63 @@ licenseModel: open-source
 license: MIT
 currentMajor: "5"
 latestReleaseDate: 2023-02-02
-githubStargazers: 1543
+githubStargazers: 1537
 packagistDownloads: 17186
 contributors: 42
 packagistMonthlyDownloads: 346
 dependentRepos: 25
 dependentPackages: 15
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-26
 sources:
   - field: name
     url: https://github.com/avored/laravel-ecommerce/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://github.com/avored/laravel-ecommerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://github.com/avored/laravel-ecommerce/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: category
     url: https://github.com/avored/laravel-ecommerce/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: basedOn
     url: https://github.com/avored/laravel-ecommerce/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: language
     url: https://github.com/avored/laravel-ecommerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtime
     url: https://github.com/avored/framework/blob/5.0.6/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtimeMin
     url: https://github.com/avored/framework/blob/5.0.6/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: installMethod
     url: https://github.com/avored/laravel-ecommerce/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: databases
     url: https://github.com/avored/laravel-ecommerce/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: headlessApi
     url: https://github.com/avored/laravel-ecommerce/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: adminUi
     url: https://github.com/avored/laravel-ecommerce/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://github.com/avored/framework/blob/5.0.6/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: currentMajor
     url: https://repo.packagist.org/p2/avored/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/avored/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: githubStargazers
     url: https://github.com/avored/laravel-ecommerce
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: contributors
     url: https://github.com/avored/laravel-ecommerce
     checkedAt: 2026-10-20

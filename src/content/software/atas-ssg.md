@@ -10,7 +10,7 @@ description: PHP static site generator for GitHub Pages that builds Markdown pag
 status: active
 maintainer: Ata Sasmaz
 maintainerType: individual
-language: php
+language: css
 runtime:
   - php
 hosting:
@@ -28,52 +28,52 @@ license: MIT
 githubStargazers: 36
 contributors: 1
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-26
 sources:
   - field: urls
     url: https://api.github.com/repos/atas/ssg
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://github.com/atas/ssg/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainer
     url: https://github.com/atas/ssg/blob/main/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: category
     url: https://api.github.com/repos/atas/ssg
     checkedAt: 2026-10-20
   - field: language
     url: https://api.github.com/repos/atas/ssg
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtime
     url: https://github.com/atas/ssg/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: installMethod
     url: https://github.com/atas/ssg/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: contentStore
     url: https://github.com/atas/ssg/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: renderingModes
     url: https://github.com/atas/ssg/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runsAs
     url: https://github.com/atas/ssg/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runsAs
     url: https://github.com/atas/ssg/blob/main/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://api.github.com/repos/atas/ssg
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: githubStargazers
     url: https://api.github.com/repos/atas/ssg
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: contributors
     url: https://api.github.com/repos/atas/ssg/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
 ai: authored
-npmWeeklyDownloads: null
+packagistDownloads: null
 ---
 
 Ata's SSG is a PHP static site generator for GitHub Pages. Markdown pages and posts are kept as files in the `pages` and `posts` folders of a clone or fork of the repository, and a GitHub Action builds the site and deploys it to GitHub Pages. The [GitHub Pages guide](https://github.com/atas/ssg/blob/main/GITHUB-PAGES.md) covers the Pages configuration. A local development server runs through `make dev-server`, which needs Docker.

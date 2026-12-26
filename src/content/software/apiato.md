@@ -27,69 +27,69 @@ licenseModel: open-source
 license: MIT
 currentMajor: "13"
 latestReleaseDate: 2025-10-25
-githubStargazers: 3103
-packagistDownloads: 387334
+githubStargazers: 3094
+packagistDownloads: 409349
 contributors: 65
 packagistMonthlyDownloads: 8113
 dependentRepos: 40
 dependentPackages: 9
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-26
 sources:
   - field: urls
     url: https://apiato.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://api.github.com/repos/apiato/apiato
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://apiato.io/docs/getting-started/introduction
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainer
     url: https://apiato.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: category
     url: https://github.com/apiato/apiato/blob/13.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: basedOn
     url: https://apiato.io/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: language
     url: https://api.github.com/repos/apiato/apiato
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtime
     url: https://github.com/apiato/apiato/blob/13.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtimeMin
     url: https://github.com/apiato/apiato/blob/13.x/composer.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: installMethod
     url: https://github.com/apiato/apiato/blob/13.x/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: databases
     url: https://apiato.io/docs/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: databases
     url: https://apiato.io/docs/getting-started/installation
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://api.github.com/repos/apiato/apiato
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: currentMajor
     url: https://repo.packagist.org/p2/apiato/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/apiato/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: githubStargazers
     url: https://api.github.com/repos/apiato/apiato
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: contributors
     url: https://api.github.com/repos/apiato/apiato/contributors
     checkedAt: 2026-10-20
   - field: packagistDownloads
     url: https://packagist.org/packages/apiato/core.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/apiato%2Fcore
     checkedAt: 2026-10-25

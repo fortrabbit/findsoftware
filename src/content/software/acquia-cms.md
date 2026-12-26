@@ -23,65 +23,65 @@ licenseModel: open-source
 license: GPL-2.0, GPL-2.0-or-later
 currentMajor: "2"
 latestReleaseDate: 2024-10-29
-githubStargazers: 38
+githubStargazers: 37
 packagistDownloads: 462103
 packagistMonthlyDownloads: 8359
 dependentRepos: 6
 dependentPackages: 3
 addedAt: 2026-10-19
-checkedAt: 2026-10-20
+checkedAt: 2026-12-26
 sources:
   - field: name
     url: https://github.com/acquia/acquia_cms/blob/develop/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://github.com/acquia/acquia_cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://github.com/acquia/acquia_cms/blob/develop/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainer
     url: https://github.com/acquia/acquia_cms/blob/develop/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainerType
     url: https://www.acquia.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: hqCountry
     url: https://www.acquia.com
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: category
     url: https://github.com/acquia/acquia_cms
     checkedAt: 2026-10-20
   - field: basedOn
     url: https://github.com/acquia/acquia_cms/blob/develop/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: language
     url: https://github.com/acquia/acquia_cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtime
     url: https://repo.packagist.org/p2/acquia/acquia_cms.json
     checkedAt: 2026-10-20
   - field: installMethod
     url: https://github.com/acquia/acquia_cms/blob/develop/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://github.com/acquia/acquia_cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://repo.packagist.org/p2/acquia/acquia_cms.json
     checkedAt: 2026-10-20
   - field: license
     url: https://github.com/acquia/acquia_cms/blob/develop/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: currentMajor
     url: https://repo.packagist.org/p2/acquia/acquia_cms.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: latestReleaseDate
     url: https://github.com/acquia/acquia_cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: githubStargazers
     url: https://github.com/acquia/acquia_cms
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: packagistDownloads
     url: https://packagist.org/packages/acquia/acquia_cms.json
     checkedAt: 2026-10-20

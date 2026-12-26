@@ -21,60 +21,60 @@ licenseModel: open-source
 license: MIT
 currentMajor: "25"
 latestReleaseDate: 2024-10-29
-githubStargazers: 271
-packagistDownloads: 1596520
+githubStargazers: 274
+packagistDownloads: 1597200
 contributors: 1
 packagistMonthlyDownloads: 453
 dependentRepos: 6
 dependentPackages: 3
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-26
 sources:
   - field: urls
     url: https://aplus-framework.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://api.github.com/repos/aplus-framework/framework
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: urls
     url: https://aplus-framework.com/packages/app
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: maintainer
     url: https://github.com/aplus-framework/framework/blob/master/LICENSE
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: category
     url: https://aplus-framework.com/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: language
     url: https://api.github.com/repos/aplus-framework/framework
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: runtime
     url: https://repo.packagist.org/p2/aplus/framework.json
     checkedAt: 2026-10-20
   - field: runtimeMin
     url: https://repo.packagist.org/p2/aplus/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: installMethod
     url: https://github.com/aplus-framework/app/blob/master/README.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: license
     url: https://api.github.com/repos/aplus-framework/framework
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: currentMajor
     url: https://repo.packagist.org/p2/aplus/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: latestReleaseDate
     url: https://api.github.com/repos/aplus-framework/framework/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: githubStargazers
     url: https://api.github.com/repos/aplus-framework/framework
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: contributors
     url: https://api.github.com/repos/aplus-framework/framework/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: packagistDownloads
     url: https://packagist.org/packages/aplus/framework.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-26
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/aplus%2Fframework
     checkedAt: 2026-10-25
