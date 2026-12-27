@@ -21,70 +21,70 @@ licenseModel: open-source
 license: Unlicense
 currentMajor: "7"
 latestReleaseDate: 2023-01-31
-githubStargazers: 1471
-packagistDownloads: 3147
+githubStargazers: 1470
+packagistDownloads: 3170
 contributors: 47
 packagistMonthlyDownloads: 29
 dependentRepos: 3
 social:
   forum: https://staticword.press/c/wordpress-static-site-generators/wp2static/
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-27
 sources:
   - field: urls
     url: https://api.github.com/repos/elementor/wp2static
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: maintainer
     url: https://github.com/elementor/wp2static/blob/develop/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: language
     url: https://api.github.com/repos/elementor/wp2static
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runtime
     url: https://github.com/elementor/wp2static/blob/7.2/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runtimeMin
     url: https://github.com/elementor/wp2static/blob/7.2/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: category
     url: https://github.com/elementor/wp2static/blob/develop/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: basedOn
     url: https://github.com/elementor/wp2static/blob/develop/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: renderingModes
     url: https://github.com/elementor/wp2static/blob/develop/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: installMethod
     url: https://github.com/elementor/wp2static/blob/develop/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: installMethod
     url: https://github.com/elementor/wp2static/blob/develop/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: installMethod
     url: https://github.com/elementor/wp2static/blob/develop/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: license
     url: https://api.github.com/repos/elementor/wp2static
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: licenseModel
     url: https://github.com/elementor/wp2static/blob/develop/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: currentMajor
     url: https://api.github.com/repos/elementor/wp2static/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: latestReleaseDate
     url: https://api.github.com/repos/elementor/wp2static/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: githubStargazers
     url: https://api.github.com/repos/elementor/wp2static
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: contributors
     url: https://api.github.com/repos/elementor/wp2static/contributors?anon=true&per_page=1
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: packagistDownloads
     url: https://packagist.org/packages/leonstafford/wp2static.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/leonstafford%2Fwp2static
     checkedAt: 2026-10-25

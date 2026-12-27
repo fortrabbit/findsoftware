@@ -33,81 +33,81 @@ licenseModel: open-source
 license: Apache-2.0
 currentMajor: "2"
 latestReleaseDate: 2023-02-05
-githubStargazers: 693
-packagistDownloads: 40326
+githubStargazers: 691
+packagistDownloads: 42084
 contributors: 17
 packagistMonthlyDownloads: 522
 dependentRepos: 78
 dependentPackages: 10
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-27
 sources:
   - field: name
     url: https://ubiquity.kobject.net
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://ubiquity.kobject.net
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://github.com/phpMv/ubiquity/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: firstRelease
     url: https://github.com/phpMv/ubiquity/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://api.github.com/repos/phpMv/ubiquity
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: license
     url: https://api.github.com/repos/phpMv/ubiquity
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: category
     url: https://ubiquity.kobject.net
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: language
     url: https://ubiquity.kobject.net
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runtime
     url: https://repo.packagist.org/p2/phpmv/ubiquity.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://repo.packagist.org/p2/phpmv/ubiquity.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: currentMajor
     url: https://repo.packagist.org/p2/phpmv/ubiquity.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: latestReleaseDate
     url: https://api.github.com/repos/phpMv/ubiquity/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: maintainer
     url: https://github.com/phpMv/ubiquity/blob/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: installMethod
     url: https://github.com/phpMv/ubiquity/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runsAs
     url: https://github.com/phpMv/ubiquity/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: adminUi
     url: https://github.com/phpMv/ubiquity/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: headlessApi
     url: https://github.com/phpMv/ubiquity/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: databases
     url: https://github.com/phpMv/ubiquity/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: templating
     url: https://github.com/phpMv/ubiquity/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: githubStargazers
     url: https://api.github.com/repos/phpMv/ubiquity
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: contributors
     url: https://api.github.com/repos/phpMv/ubiquity/contributors
     checkedAt: 2026-10-21
   - field: packagistDownloads
     url: https://packagist.org/packages/phpmv/ubiquity.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/phpmv%2Fubiquity
     checkedAt: 2026-10-25

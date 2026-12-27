@@ -26,69 +26,69 @@ licenseModel: open-source
 license: MIT
 currentMajor: "2"
 latestReleaseDate: 2026-02-24
-githubStargazers: 2694
-packagistDownloads: 99830
+githubStargazers: 2722
+packagistDownloads: 105124
 contributors: 28
 packagistMonthlyDownloads: 2514
 dependentRepos: 31
 dependentPackages: 51
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-27
 sources:
   - field: name
     url: https://webman.workerman.net/doc/en/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://webman.workerman.net/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://webman.workerman.net/doc/en/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://api.github.com/repos/walkor/webman
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: license
     url: https://webman.workerman.net/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: category
     url: https://webman.workerman.net/doc/en/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: language
     url: https://webman.workerman.net/doc/en/install.html
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runtime
     url: https://webman.workerman.net/doc/en/install.html
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runtimeMin
     url: https://repo.packagist.org/p2/workerman/webman.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: currentMajor
     url: https://repo.packagist.org/p2/workerman/webman.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: latestReleaseDate
     url: https://api.github.com/repos/walkor/webman/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: basedOn
     url: https://webman.workerman.net/doc/en/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: maintainer
     url: https://github.com/walkor/webman/blob/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: installMethod
     url: https://webman.workerman.net/doc/en/install.html
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runsAs
     url: https://webman.workerman.net/doc/en/install.html
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: githubStargazers
     url: https://api.github.com/repos/walkor/webman
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: contributors
     url: https://api.github.com/repos/walkor/webman/contributors
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: packagistDownloads
     url: https://packagist.org/packages/workerman/webman.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/workerman%2Fwebman
     checkedAt: 2026-10-25

@@ -20,64 +20,64 @@ installMethod: composer require shardj/zf1-future, git clone
 licenseModel: open-source
 license: BSD-3-Clause, Zend Framework license
 currentMajor: "1"
-latestReleaseDate: 2026-08-21
-githubStargazers: 494
-packagistDownloads: 4768033
+latestReleaseDate: 2026-11-29
+githubStargazers: 507
+packagistDownloads: 5378124
 contributors: 214
 packagistMonthlyDownloads: 166274
 dependentRepos: 29
 dependentPackages: 13
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-27
 sources:
   - field: urls
     url: https://api.github.com/repos/Shardj/zf1-future
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://github.com/Shardj/zf1-future/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: maintainer
     url: https://github.com/Shardj/zf1-future/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: category
     url: https://github.com/Shardj/zf1-future/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: language
     url: https://api.github.com/repos/Shardj/zf1-future
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runtime
     url: https://repo.packagist.org/p2/shardj/zf1-future.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://repo.packagist.org/p2/shardj/zf1-future.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: installMethod
     url: https://github.com/Shardj/zf1-future/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: installMethod
     url: https://github.com/Shardj/zf1-future/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: license
     url: https://api.github.com/repos/Shardj/zf1-future
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: license
     url: https://github.com/Shardj/zf1-future/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: currentMajor
     url: https://repo.packagist.org/p2/shardj/zf1-future.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: latestReleaseDate
     url: https://api.github.com/repos/Shardj/zf1-future/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: githubStargazers
     url: https://api.github.com/repos/Shardj/zf1-future
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: contributors
     url: https://api.github.com/repos/Shardj/zf1-future/contributors
     checkedAt: 2026-10-21
   - field: packagistDownloads
     url: https://packagist.org/packages/shardj/zf1-future.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/shardj%2Fzf1-future
     checkedAt: 2026-10-25

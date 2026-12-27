@@ -23,9 +23,9 @@ installMethod: composer require workerman/workerman
 licenseModel: open-source
 license: MIT
 currentMajor: "5"
-latestReleaseDate: 2026-10-09
-githubStargazers: 11543
-packagistDownloads: 3779753
+latestReleaseDate: 2026-11-13
+githubStargazers: 11557
+packagistDownloads: 4260771
 contributors: 129
 packagistMonthlyDownloads: 165436
 dependentRepos: 772
@@ -33,62 +33,62 @@ dependentPackages: 290
 social:
   forum: https://www.workerman.net/questions
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-27
 sources:
   - field: urls
     url: https://www.workerman.net/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://api.github.com/repos/walkor/workerman
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://www.workerman.net/doc/workerman/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: maintainer
     url: https://www.workerman.net/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: maintainerType
     url: https://www.workerman.net/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: category
     url: https://www.workerman.net/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: category
     url: https://repo.packagist.org/p2/workerman/workerman.json
     checkedAt: 2026-10-21
   - field: language
     url: https://api.github.com/repos/walkor/workerman
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runtime
     url: https://repo.packagist.org/p2/workerman/workerman.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://repo.packagist.org/p2/workerman/workerman.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: installMethod
     url: https://www.workerman.net/doc/workerman/install/install.html
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runsAs
     url: https://www.workerman.net/doc/workerman/install/start-and-stop.html
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: license
     url: https://api.github.com/repos/walkor/workerman
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: currentMajor
     url: https://repo.packagist.org/p2/workerman/workerman.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: latestReleaseDate
     url: https://api.github.com/repos/walkor/workerman/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: githubStargazers
     url: https://api.github.com/repos/walkor/workerman
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: contributors
     url: https://api.github.com/repos/walkor/workerman/contributors
     checkedAt: 2026-10-21
   - field: packagistDownloads
     url: https://packagist.org/packages/workerman/workerman.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/workerman%2Fworkerman
     checkedAt: 2026-10-25

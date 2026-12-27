@@ -29,72 +29,72 @@ license: MIT
 currentMajor: "4"
 latestReleaseDate: 2025-05-31
 githubStargazers: 27
-packagistDownloads: 433
+packagistDownloads: 436
 contributors: 1
 dependentRepos: 4
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-27
 sources:
   - field: name
     url: https://about.asika.tw/vaseman/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://about.asika.tw/vaseman/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: urls
     url: https://api.github.com/repos/asika32764/vaseman
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: license
     url: https://github.com/asika32764/vaseman/blob/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: category
     url: https://about.asika.tw/vaseman/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: language
     url: https://about.asika.tw/vaseman/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runtime
     url: https://repo.packagist.org/p2/asika/vaseman.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://repo.packagist.org/p2/asika/vaseman.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: currentMajor
     url: https://repo.packagist.org/p2/asika/vaseman.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/asika/vaseman.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: maintainer
     url: https://github.com/asika32764/vaseman/blob/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: maintainerType
     url: https://github.com/asika32764/vaseman/blob/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: installMethod
     url: https://github.com/asika32764/vaseman/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: renderingModes
     url: https://about.asika.tw/vaseman/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: runsAs
     url: https://about.asika.tw/vaseman/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: contentStore
     url: https://about.asika.tw/vaseman/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: templating
     url: https://about.asika.tw/vaseman/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: githubStargazers
     url: https://api.github.com/repos/asika32764/vaseman
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: contributors
     url: https://api.github.com/repos/asika32764/vaseman/contributors
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: packagistDownloads
     url: https://packagist.org/packages/asika/vaseman.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-27
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/asika%2Fvaseman
     checkedAt: 2026-10-25

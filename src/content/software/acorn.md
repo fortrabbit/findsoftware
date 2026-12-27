@@ -25,70 +25,70 @@ installMethod: composer require
 licenseModel: open-source
 license: MIT
 currentMajor: "6"
-latestReleaseDate: 2026-09-22
-githubStargazers: 1008
-packagistDownloads: 2737269
-contributors: 54
+latestReleaseDate: 2026-11-24
+githubStargazers: 1009
+packagistDownloads: 3106088
+contributors: 57
 packagistMonthlyDownloads: 122389
 dependentRepos: 152
 dependentPackages: 47
 addedAt: 2026-10-20
-checkedAt: 2026-10-20
+checkedAt: 2026-12-27
 sources:
   - field: urls
     url: https://api.github.com/repos/roots/acorn
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: urls
     url: https://api.github.com/repos/roots/acorn
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: urls
     url: https://roots.io/acorn/docs/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: maintainer
     url: https://github.com/roots/acorn/blob/main/LICENSE.md
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: category
     url: https://roots.io/acorn/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: basedOn
     url: https://roots.io/acorn/docs/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: basedOn
     url: https://roots.io/acorn/docs/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: language
     url: https://api.github.com/repos/roots/acorn
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: runtime
     url: https://roots.io/acorn/docs/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: runtimeMin
     url: https://roots.io/acorn/docs/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: installMethod
     url: https://roots.io/acorn/docs/installation/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: templating
     url: https://roots.io/acorn/
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: license
     url: https://api.github.com/repos/roots/acorn
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: currentMajor
     url: https://repo.packagist.org/p2/roots/acorn.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: latestReleaseDate
     url: https://api.github.com/repos/roots/acorn/releases/latest
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: githubStargazers
     url: https://api.github.com/repos/roots/acorn
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: contributors
     url: https://api.github.com/repos/roots/acorn/contributors
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: packagistDownloads
     url: https://packagist.org/packages/roots/acorn.json
-    checkedAt: 2026-10-20
+    checkedAt: 2026-12-27
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/roots%2Facorn
     checkedAt: 2026-10-25
