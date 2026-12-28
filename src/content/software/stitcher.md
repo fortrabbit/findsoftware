@@ -23,65 +23,65 @@ license: MIT
 currentMajor: "1"
 latestReleaseDate: 2024-03-16
 githubStargazers: 147
-packagistDownloads: 336
+packagistDownloads: 337
 contributors: 1
 packagistMonthlyDownloads: 5
 dependentRepos: 4
 dependentPackages: 1
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-28
 sources:
   - field: name
     url: https://github.com/pageon/stitcher-core/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://api.github.com/repos/pageon/stitcher-core
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://github.com/pageon/stitcher-core/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: category
     url: https://github.com/pageon/stitcher-core/blob/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainer
     url: https://github.com/pageon/stitcher-core/blob/master/LICENCE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: firstRelease
     url: https://packagist.org/packages/pageon/stitcher-core.json
     checkedAt: 2026-10-21
   - field: language
     url: https://api.github.com/repos/pageon/stitcher-core
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtime
     url: https://github.com/pageon/stitcher-core/blob/1.0.6/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtimeMin
     url: https://github.com/pageon/stitcher-core/blob/1.0.6/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: templating
     url: https://github.com/pageon/stitcher-core/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: installMethod
     url: https://github.com/pageon/stitcher-core/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://api.github.com/repos/pageon/stitcher-core
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: currentMajor
     url: https://api.github.com/repos/pageon/stitcher-core/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: latestReleaseDate
     url: https://api.github.com/repos/pageon/stitcher-core/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: githubStargazers
     url: https://api.github.com/repos/pageon/stitcher-core
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: contributors
     url: https://api.github.com/repos/pageon/stitcher-core/contributors
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: packagistDownloads
     url: https://packagist.org/packages/pageon/stitcher-core.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/pageon%2Fstitcher-core
     checkedAt: 2026-10-25

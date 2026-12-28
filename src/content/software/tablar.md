@@ -24,71 +24,71 @@ licenseModel: open-source
 license: MIT
 currentMajor: "13"
 latestReleaseDate: 2026-09-05
-githubStargazers: 308
-packagistDownloads: 23914
+githubStargazers: 304
+packagistDownloads: 27391
 packagistMonthlyDownloads: 1183
 dependentRepos: 1
 dependentPackages: 1
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-28
 sources:
   - field: name
     url: https://github.com/takielias/tablar/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://api.github.com/repos/takielias/tablar
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://api.github.com/repos/takielias/tablar
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://github.com/takielias/tablar/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainer
     url: https://github.com/takielias/tablar/blob/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainerType
     url: https://github.com/takielias/tablar/blob/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: language
     url: https://api.github.com/repos/takielias/tablar
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: category
     url: https://github.com/takielias/tablar/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: basedOn
     url: https://github.com/takielias/tablar/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtime
     url: https://repo.packagist.org/p2/takielias/tablar.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://github.com/takielias/tablar/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: installMethod
     url: https://github.com/takielias/tablar/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://github.com/takielias/tablar/blob/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://github.com/takielias/tablar/blob/main/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: currentMajor
     url: https://api.github.com/repos/takielias/tablar/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: latestReleaseDate
     url: https://api.github.com/repos/takielias/tablar/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: githubStargazers
     url: https://api.github.com/repos/takielias/tablar
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: packagistDownloads
     url: https://packagist.org/packages/takielias/tablar.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: packagistDownloads
     url: https://packagist.org/packages/takielias/tablar.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/takielias%2Ftablar
     checkedAt: 2026-10-25

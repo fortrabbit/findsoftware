@@ -22,72 +22,72 @@ licenseModel: open-source
 license: Apache-2.0
 currentMajor: "8"
 latestReleaseDate: 2026-01-16
-githubStargazers: 2810
-packagistDownloads: 3570486
+githubStargazers: 2814
+packagistDownloads: 3792793
 packagistMonthlyDownloads: 77390
 httpArchiveSites: 799
 dependentRepos: 3236
 dependentPackages: 1372
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-28
 sources:
   - field: name
     url: https://github.com/top-think/framework/blob/8.x/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://www.thinkphp.cn/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://api.github.com/repos/top-think/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://github.com/top-think/framework/blob/8.x/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainer
     url: https://www.thinkphp.cn/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainer
     url: https://github.com/top-think/framework/blob/8.x/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainerType
     url: https://github.com/top-think/framework/blob/8.x/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: language
     url: https://api.github.com/repos/top-think/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: category
     url: https://github.com/top-think/framework/blob/8.x/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtime
     url: https://github.com/top-think/framework/blob/8.x/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtimeMin
     url: https://github.com/top-think/framework/blob/8.x/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: installMethod
     url: https://github.com/top-think/framework/blob/8.x/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://github.com/top-think/framework/blob/8.x/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://github.com/top-think/framework/blob/8.x/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: packagistDownloads
     url: https://packagist.org/packages/topthink/framework.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: packagistDownloads
     url: https://packagist.org/packages/topthink/framework.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: currentMajor
     url: https://api.github.com/repos/top-think/framework/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: latestReleaseDate
     url: https://api.github.com/repos/top-think/framework/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: githubStargazers
     url: https://api.github.com/repos/top-think/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

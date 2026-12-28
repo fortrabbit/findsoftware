@@ -26,76 +26,76 @@ installMethod: composer require
 licenseModel: open-source
 license: MIT
 currentMajor: "0"
-latestReleaseDate: 2024-11-09
+latestReleaseDate: 2026-11-18
 githubStargazers: 3
-packagistDownloads: 2981
+packagistDownloads: 3281
 contributors: 1
 packagistMonthlyDownloads: 18
 dependentRepos: 2
 dependentPackages: 1
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-28
 sources:
   - field: name
     url: https://roug.in/staticka/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://roug.in/staticka/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://api.github.com/repos/staticka/staticka
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://github.com/staticka/staticka/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: category
     url: https://github.com/staticka/staticka/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainer
     url: https://github.com/staticka/staticka/blob/master/LICENSE.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainerType
     url: https://github.com/staticka/staticka/blob/master/LICENSE.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: firstRelease
     url: https://api.github.com/repos/staticka/staticka/releases
     checkedAt: 2026-10-21
   - field: language
     url: https://api.github.com/repos/staticka/staticka
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtime
     url: https://github.com/staticka/staticka/blob/v0.4.0/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtimeMin
     url: https://github.com/staticka/staticka/blob/v0.4.0/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: installMethod
     url: https://github.com/staticka/staticka/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: renderingModes
     url: https://github.com/staticka/staticka/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runsAs
     url: https://github.com/staticka/staticka/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://github.com/staticka/staticka/blob/master/LICENSE.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: currentMajor
     url: https://api.github.com/repos/staticka/staticka/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: latestReleaseDate
     url: https://api.github.com/repos/staticka/staticka/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: githubStargazers
     url: https://api.github.com/repos/staticka/staticka
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: contributors
     url: https://api.github.com/repos/staticka/staticka/contributors
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: packagistDownloads
     url: https://packagist.org/packages/staticka/staticka.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/staticka%2Fstaticka
     checkedAt: 2026-10-25

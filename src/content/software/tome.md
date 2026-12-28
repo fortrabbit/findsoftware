@@ -29,59 +29,59 @@ license: GPL-2.0-or-later
 currentMajor: "1"
 latestReleaseDate: 2026-07-09
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-28
 sources:
   - field: name
     url: https://www.drupal.org/project/tome
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://tome.fyi/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://git.drupalcode.org/project/tome/-/raw/8.x-1.x/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://tome.fyi/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainer
     url: https://git.drupalcode.org/project/tome/-/raw/8.x-1.x/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainer
     url: https://git.drupalcode.org/project/tome/-/raw/8.x-1.x/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: category
     url: https://www.drupal.org/project/tome
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: basedOn
     url: https://tome.fyi/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtime
     url: https://tome.fyi/docs/getting-started
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: installMethod
     url: https://www.drupal.org/project/tome
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://git.drupalcode.org/project/tome/-/raw/8.x-1.x/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: contentStore
     url: https://tome.fyi/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runsAs
     url: https://www.drupal.org/project/tome
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runsAs
     url: https://www.drupal.org/project/tome
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: renderingModes
     url: https://www.drupal.org/project/tome
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: currentMajor
     url: https://www.drupal.org/project/tome
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: latestReleaseDate
     url: https://www.drupal.org/project/tome
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
 ai: authored
 ---
 

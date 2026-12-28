@@ -28,76 +28,76 @@ license: MIT
 currentMajor: "1"
 latestReleaseDate: 2018-01-03
 githubStargazers: 32
-packagistDownloads: 631
+packagistDownloads: 666
 packagistMonthlyDownloads: 8
 dependentRepos: 4
 dependentPackages: 4
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-28
 sources:
   - field: name
     url: https://github.com/tapestry-cloud/tapestry/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://tapestry.cloud/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://api.github.com/repos/tapestry-cloud/tapestry
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://github.com/tapestry-cloud/tapestry/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainer
     url: https://tapestry.cloud/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainerType
     url: https://github.com/tapestry-cloud/tapestry/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: language
     url: https://api.github.com/repos/tapestry-cloud/tapestry
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: category
     url: https://github.com/tapestry-cloud/tapestry/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: renderingModes
     url: https://github.com/tapestry-cloud/tapestry/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: templating
     url: https://github.com/tapestry-cloud/tapestry/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtime
     url: https://repo.packagist.org/p2/tapestry-cloud/tapestry.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://tapestry.cloud/documentation/installation/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: installMethod
     url: https://github.com/tapestry-cloud/tapestry/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runsAs
     url: https://tapestry.cloud/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://github.com/tapestry-cloud/tapestry/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://github.com/tapestry-cloud/tapestry/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: currentMajor
     url: https://api.github.com/repos/tapestry-cloud/tapestry/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: latestReleaseDate
     url: https://api.github.com/repos/tapestry-cloud/tapestry/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: githubStargazers
     url: https://api.github.com/repos/tapestry-cloud/tapestry
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: packagistDownloads
     url: https://packagist.org/packages/tapestry-cloud/tapestry.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: packagistDownloads
     url: https://packagist.org/packages/tapestry-cloud/tapestry.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/tapestry-cloud%2Ftapestry
     checkedAt: 2026-10-25

@@ -17,7 +17,7 @@ runtime:
   - php
 hosting:
   - static
-runtimeMin: php 8.1
+runtimeMin: php 8.2
 basedOn:
   - symfony
 templating: twig
@@ -29,81 +29,81 @@ installMethod: composer require
 licenseModel: open-source
 license: MIT
 currentMajor: "0"
-latestReleaseDate: 2024-04-04
-githubStargazers: 140
-packagistDownloads: 21206
-contributors: 7
+latestReleaseDate: 2026-10-22
+githubStargazers: 139
+packagistDownloads: 22408
+contributors: 8
 packagistMonthlyDownloads: 483
 dependentRepos: 6
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-28
 sources:
   - field: name
     url: https://stenopephp.github.io/Stenope/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://stenopephp.github.io/Stenope/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://api.github.com/repos/StenopePHP/Stenope
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: urls
     url: https://stenopephp.github.io/Stenope/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: category
     url: https://github.com/StenopePHP/Stenope/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: basedOn
     url: https://stenopephp.github.io/Stenope/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainer
     url: https://github.com/StenopePHP/Stenope/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainerType
     url: https://github.com/StenopePHP/Stenope/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: firstRelease
     url: https://api.github.com/repos/StenopePHP/Stenope/releases
     checkedAt: 2026-10-21
   - field: language
     url: https://api.github.com/repos/StenopePHP/Stenope
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtime
     url: https://github.com/StenopePHP/Stenope/blob/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtimeMin
     url: https://github.com/StenopePHP/Stenope/blob/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: templating
     url: https://github.com/StenopePHP/Stenope/blob/master/doc/twig.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: installMethod
     url: https://github.com/StenopePHP/Stenope/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: renderingModes
     url: https://github.com/StenopePHP/Stenope/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runsAs
     url: https://github.com/StenopePHP/Stenope/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://github.com/StenopePHP/Stenope/blob/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: currentMajor
     url: https://api.github.com/repos/StenopePHP/Stenope/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: latestReleaseDate
     url: https://api.github.com/repos/StenopePHP/Stenope/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: githubStargazers
     url: https://api.github.com/repos/StenopePHP/Stenope
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: contributors
     url: https://api.github.com/repos/StenopePHP/Stenope/contributors
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: packagistDownloads
     url: https://packagist.org/packages/stenope/stenope.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/stenope%2Fstenope
     checkedAt: 2026-10-25

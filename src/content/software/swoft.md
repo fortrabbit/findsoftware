@@ -26,8 +26,8 @@ licenseModel: open-source
 license: Apache-2.0
 currentMajor: "2"
 latestReleaseDate: 2021-05-08
-githubStargazers: 5532
-packagistDownloads: 188516
+githubStargazers: 5522
+packagistDownloads: 192609
 contributors: 38
 packagistMonthlyDownloads: 1461
 dependentRepos: 134
@@ -36,62 +36,62 @@ social:
   forum: https://github.com/swoft-cloud/forum/issues
   subreddit: https://www.reddit.com/r/swoft/
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-28
 sources:
   - field: urls
     url: https://api.github.com/repos/swoft-cloud/swoft
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: maintainer
     url: https://api.github.com/repos/swoft-cloud/swoft
     checkedAt: 2026-10-21
   - field: category
     url: https://github.com/swoft-cloud/swoft/blob/v2.0.11/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: basedOn
     url: https://github.com/swoft-cloud/swoft/blob/v2.0.11/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: language
     url: https://api.github.com/repos/swoft-cloud/swoft
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtime
     url: https://github.com/swoft-cloud/swoft/blob/v2.0.11/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runtimeMin
     url: https://github.com/swoft-cloud/swoft/blob/v2.0.11/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: databases
     url: https://github.com/swoft-cloud/swoft/blob/v2.0.11/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: i18n
     url: https://github.com/swoft-cloud/swoft/blob/v2.0.11/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: installMethod
     url: https://github.com/swoft-cloud/swoft/blob/v2.0.11/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: runsAs
     url: https://github.com/swoft-cloud/swoft/blob/v2.0.11/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: license
     url: https://api.github.com/repos/swoft-cloud/swoft
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: licenseModel
     url: https://github.com/swoft-cloud/swoft/blob/v2.0.11/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: currentMajor
     url: https://api.github.com/repos/swoft-cloud/swoft/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: latestReleaseDate
     url: https://api.github.com/repos/swoft-cloud/swoft/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: githubStargazers
     url: https://api.github.com/repos/swoft-cloud/swoft
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: contributors
     url: https://api.github.com/repos/swoft-cloud/swoft/contributors?anon=true&per_page=100
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: packagistDownloads
     url: https://packagist.org/packages/swoft/framework.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-28
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/swoft%2Fframework
     checkedAt: 2026-10-25
