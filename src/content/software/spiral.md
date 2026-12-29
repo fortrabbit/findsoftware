@@ -16,7 +16,7 @@ runtime:
   - php
 hosting:
   - php
-runtimeMin: php 8.1
+runtimeMin: php 8.2
 databases:
   - mysql
   - mariadb
@@ -31,9 +31,9 @@ installMethod: composer create-project spiral/app
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2026-08-05
-githubStargazers: 2067
-packagistDownloads: 2612768
+latestReleaseDate: 2026-11-30
+githubStargazers: 2064
+packagistDownloads: 3188781
 contributors: 52
 packagistMonthlyDownloads: 99331
 dependentRepos: 119
@@ -42,68 +42,68 @@ social:
   x: https://twitter.com/spiralphp
   discord: https://discord.gg/V6EK4he
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-29
 sources:
   - field: urls
     url: https://spiral.dev/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://spiral.dev/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://api.github.com/repos/spiral/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: maintainer
     url: https://spiralscout.com/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: category
     url: https://spiral.dev/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: language
     url: https://api.github.com/repos/spiral/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtime
     url: https://repo.packagist.org/p2/spiral/framework.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://repo.packagist.org/p2/spiral/framework.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtimeMin
     url: https://spiral.dev/docs/start-installation/current/en
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: installMethod
     url: https://spiral.dev/docs/start-installation/current/en
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runsAs
     url: https://spiral.dev/docs/framework-lifecycle/current/en
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runsAs
     url: https://spiral.dev/docs/framework-lifecycle/current/en
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: databases
     url: https://spiral.dev/docs/basics-orm/current/en
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: templating
     url: https://spiral.dev/docs/start-installation/current/en
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: license
     url: https://api.github.com/repos/spiral/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: licenseModel
     url: https://github.com/spiral/framework/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: currentMajor
     url: https://api.github.com/repos/spiral/framework/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: latestReleaseDate
     url: https://api.github.com/repos/spiral/framework/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: packagistDownloads
     url: https://packagist.org/packages/spiral/framework.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: githubStargazers
     url: https://api.github.com/repos/spiral/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: contributors
     url: https://api.github.com/repos/spiral/framework/contributors
     checkedAt: 2026-10-21

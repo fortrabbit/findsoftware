@@ -27,73 +27,73 @@ installMethod: composer require
 licenseModel: open-source
 license: MIT
 currentMajor: "4"
-latestReleaseDate: 2026-06-03
-githubStargazers: 2125
-packagistDownloads: 20195452
+latestReleaseDate: 2026-11-29
+githubStargazers: 2118
+packagistDownloads: 20690361
 contributors: 826
 packagistMonthlyDownloads: 198232
 dependentRepos: 2269
 dependentPackages: 326
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-29
 sources:
   - field: urls
     url: https://docs.sonata-project.org/en/master/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://docs.sonata-project.org/projects/SonataAdminBundle/en/4.x/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://api.github.com/repos/sonata-project/SonataAdminBundle
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: maintainer
     url: https://github.com/sonata-project/SonataAdminBundle/blob/4.x/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: language
     url: https://api.github.com/repos/sonata-project/SonataAdminBundle
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtime
     url: https://repo.packagist.org/p2/sonata-project/admin-bundle.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://repo.packagist.org/p2/sonata-project/admin-bundle.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: basedOn
     url: https://github.com/sonata-project/SonataAdminBundle/blob/4.x/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: category
     url: https://github.com/sonata-project/SonataAdminBundle/blob/4.x/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: installMethod
     url: https://docs.sonata-project.org/projects/SonataAdminBundle/en/4.x/getting_started/installation/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: adminUi
     url: https://docs.sonata-project.org/projects/SonataAdminBundle/en/4.x/getting_started/installation/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: databases
     url: https://docs.sonata-project.org/projects/SonataAdminBundle/en/4.x/getting_started/installation/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: databases
     url: https://docs.sonata-project.org/projects/SonataAdminBundle/en/4.x/getting_started/installation/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: license
     url: https://api.github.com/repos/sonata-project/SonataAdminBundle
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: licenseModel
     url: https://github.com/sonata-project/SonataAdminBundle/blob/4.x/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: currentMajor
     url: https://api.github.com/repos/sonata-project/SonataAdminBundle/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: latestReleaseDate
     url: https://api.github.com/repos/sonata-project/SonataAdminBundle/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: packagistDownloads
     url: https://packagist.org/packages/sonata-project/admin-bundle.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: githubStargazers
     url: https://api.github.com/repos/sonata-project/SonataAdminBundle
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: contributors
     url: https://api.github.com/repos/sonata-project/SonataAdminBundle/contributors
     checkedAt: 2026-10-21

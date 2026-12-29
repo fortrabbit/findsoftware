@@ -34,83 +34,83 @@ license: MIT
 currentMajor: "2"
 latestReleaseDate: 2026-09-01
 githubStargazers: 12
-packagistDownloads: 128
+packagistDownloads: 129
 contributors: 1
 packagistMonthlyDownloads: 7
 dependentRepos: 4
 dependentPackages: 10
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-29
 sources:
   - field: urls
     url: https://api.github.com/repos/eklausme/saaze
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://github.com/eklausme/saaze/blob/v2.6/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: maintainer
     url: https://github.com/eklausme/saaze/blob/v2.6/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: category
     url: https://github.com/eklausme/saaze/blob/v2.6/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: category
     url: https://eklausmeier.goip.de/blog/2021/10-31-simplified-saaze
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: language
     url: https://api.github.com/repos/eklausme/saaze
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtime
     url: https://github.com/eklausme/saaze/blob/v2.6/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtimeMin
     url: https://github.com/eklausme/saaze/blob/v2.6/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: installMethod
     url: https://eklausmeier.goip.de/blog/2021/10-31-simplified-saaze
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runsAs
     url: https://eklausmeier.goip.de/blog/2021/10-31-simplified-saaze
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runsAs
     url: https://eklausmeier.goip.de/blog/2021/10-31-simplified-saaze
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: renderingModes
     url: https://eklausmeier.goip.de/blog/2021/10-31-simplified-saaze
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: contentStore
     url: https://github.com/eklausme/saaze/blob/v2.6/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: templating
     url: https://github.com/eklausme/saaze/blob/v2.6/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: adminUi
     url: https://github.com/eklausme/saaze/blob/v2.6/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: license
     url: https://github.com/eklausme/saaze/blob/v2.6/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: license
     url: https://github.com/eklausme/saaze/blob/v2.6/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: currentMajor
     url: https://repo.packagist.org/p2/eklausme/saaze.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: latestReleaseDate
     url: https://api.github.com/repos/eklausme/saaze/releases/tags/v2.6
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: githubStargazers
     url: https://api.github.com/repos/eklausme/saaze
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: contributors
     url: https://api.github.com/repos/eklausme/saaze/contributors?anon=true
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: packagistDownloads
     url: https://packagist.org/packages/eklausme/saaze.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: packagistDownloads
     url: https://packagist.org/packages/eklausme/saaze.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/eklausme%2Fsaaze
     checkedAt: 2026-10-25

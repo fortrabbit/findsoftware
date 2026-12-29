@@ -32,59 +32,59 @@ currentMajor: "1"
 latestReleaseDate: 2026-10-16
 wordpressActiveInstalls: 3000
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-29
 sources:
   - field: urls
     url: https://staatic.com/wordpress
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://staatic.com/documentation/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://wordpress.org/plugins/staatic/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://wordpress.org/plugins/staatic/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: maintainer
     url: https://staatic.com/terms
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: maintainerType
     url: https://staatic.com/terms
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: hqCountry
     url: https://staatic.com/terms
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: basedOn
     url: https://staatic.com/wordpress
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: category
     url: https://wordpress.org/plugins/staatic/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtime
     url: https://plugins.svn.wordpress.org/staatic/trunk/readme.txt
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtimeMin
     url: https://plugins.svn.wordpress.org/staatic/trunk/readme.txt
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: installMethod
     url: https://wordpress.org/plugins/staatic/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runsAs
     url: https://wordpress.org/plugins/staatic/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: adminUi
     url: https://wordpress.org/plugins/staatic/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: license
     url: https://plugins.svn.wordpress.org/staatic/trunk/readme.txt
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://staatic.com/pricing/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: currentMajor
     url: https://plugins.svn.wordpress.org/staatic/trunk/readme.txt
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: latestReleaseDate
     url: https://api.wordpress.org/plugins/info/1.0/staatic.json
     checkedAt: 2026-10-21

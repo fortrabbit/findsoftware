@@ -30,76 +30,76 @@ license: BSD-2-Clause
 currentMajor: "0"
 latestReleaseDate: 2021-05-20
 githubStargazers: 4
-packagistDownloads: 147
+packagistDownloads: 152
 contributors: 1
 dependentRepos: 2
 dependentPackages: 1
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-29
 sources:
   - field: urls
     url: https://lyften.com/projects/skosh/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://api.github.com/repos/Torann/skosh
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://lyften.com/projects/skosh/doc/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: maintainer
     url: https://github.com/Torann/skosh/blob/0.3.0/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: category
     url: https://lyften.com/projects/skosh/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: language
     url: https://api.github.com/repos/Torann/skosh
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtime
     url: https://github.com/Torann/skosh-generator/blob/0.3.1/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtimeMin
     url: https://github.com/Torann/skosh-generator/blob/0.3.1/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: installMethod
     url: https://lyften.com/projects/skosh/doc/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: templating
     url: https://lyften.com/projects/skosh/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: contentStore
     url: https://github.com/Torann/skosh/blob/0.3.0/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: renderingModes
     url: https://lyften.com/projects/skosh/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runsAs
     url: https://lyften.com/projects/skosh/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: license
     url: https://github.com/Torann/skosh/blob/0.3.0/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: license
     url: https://github.com/Torann/skosh-generator/blob/0.3.1/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: currentMajor
     url: https://repo.packagist.org/p2/torann/skosh-generator.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: latestReleaseDate
     url: https://api.github.com/repos/Torann/skosh-generator/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: githubStargazers
     url: https://api.github.com/repos/Torann/skosh
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: contributors
     url: https://api.github.com/repos/Torann/skosh/contributors?anon=true
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: packagistDownloads
     url: https://packagist.org/packages/torann/skosh-generator.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: packagistDownloads
     url: https://packagist.org/packages/torann/skosh-generator.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/torann%2Fskosh-generator
     checkedAt: 2026-10-25

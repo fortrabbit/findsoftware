@@ -23,69 +23,69 @@ runtimeMin: node 22
 installMethod: npm
 licenseModel: open-source
 license: MIT
-latestReleaseDate: 2026-10-20
-githubStargazers: 2153
-npmWeeklyDownloads: 42489
-contributors: 139
+latestReleaseDate: 2026-12-18
+githubStargazers: 2201
+npmWeeklyDownloads: 115107
+contributors: 143
 dependentRepos: 394
 dependentPackages: 37
 social:
   x: https://x.com/shopifydevs
   forum: https://community.shopify.dev/c/hydrogen-and-storefront-apis/9
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-29
 sources:
   - field: urls
     url: https://hydrogen.shopify.dev
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://github.com/Shopify/hydrogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: urls
     url: https://shopify.dev/docs/custom-storefronts/hydrogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: firstRelease
     url: https://registry.npmjs.org/@shopify/hydrogen
     checkedAt: 2026-10-21
   - field: maintainer
     url: https://github.com/Shopify/hydrogen/blob/main/LICENSE.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: hqCountry
     url: https://www.shopify.com/legal/terms
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: language
     url: https://github.com/Shopify/hydrogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: category
     url: https://hydrogen.shopify.dev
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: category
     url: https://shopify.dev/docs/custom-storefronts/hydrogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtime
     url: https://shopify.dev/docs/storefronts/hydrogen/deploy
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: runtimeMin
     url: https://shopify.dev/docs/storefronts/hydrogen/getting-started/add-to-existing-project
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: installMethod
     url: https://hydrogen.shopify.dev
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: license
     url: https://registry.npmjs.org/@shopify/hydrogen/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: latestReleaseDate
     url: https://api.github.com/repos/Shopify/hydrogen/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: githubStargazers
     url: https://github.com/Shopify/hydrogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: contributors
     url: https://github.com/Shopify/hydrogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@shopify/hydrogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-29
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40shopify%2Fhydrogen
     checkedAt: 2026-10-25
