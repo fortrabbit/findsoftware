@@ -14,7 +14,7 @@ maintainerType: individual
 language: php
 runtime:
   - php
-runtimeMin: php 8.1
+runtimeMin: php 8.2
 templating: twig
 runsAs:
   - local
@@ -25,87 +25,87 @@ licenseModel: open-source
 license: MIT
 currentMajor: "3"
 latestReleaseDate: 2026-05-13
-githubStargazers: 4349
-packagistDownloads: 3172755
+githubStargazers: 4348
+packagistDownloads: 3223636
 contributors: 209
 packagistMonthlyDownloads: 14041
 dependentRepos: 16161
 dependentPackages: 1362
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-30
 sources:
   - field: urls
     url: https://www.phpdoc.org
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://api.github.com/repos/phpDocumentor/phpDocumentor
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: maintainer
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: maintainerType
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: category
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: renderingModes
     url: https://docs.phpdoc.org/guide/getting-started/generating-documentation.html
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: templating
     url: https://docs.phpdoc.org/guide/features/theming/index.html
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: language
     url: https://api.github.com/repos/phpDocumentor/phpDocumentor
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runtime
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runtimeMin
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: installMethod
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: installMethod
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: installMethod
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: installMethod
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runsAs
     url: https://www.phpdoc.org
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: license
     url: https://api.github.com/repos/phpDocumentor/phpDocumentor
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: licenseModel
     url: https://github.com/phpDocumentor/phpDocumentor/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: currentMajor
     url: https://api.github.com/repos/phpDocumentor/phpDocumentor/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: latestReleaseDate
     url: https://api.github.com/repos/phpDocumentor/phpDocumentor/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: githubStargazers
     url: https://api.github.com/repos/phpDocumentor/phpDocumentor
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: contributors
     url: https://api.github.com/repos/phpDocumentor/phpDocumentor/contributors
     checkedAt: 2026-10-21
   - field: packagistDownloads
     url: https://packagist.org/packages/phpdocumentor/phpdocumentor.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: packagistDownloads
     url: https://packagist.org/packages/phpdocumentor/phpdocumentor.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/phpdocumentor%2Fphpdocumentor
     checkedAt: 2026-10-25

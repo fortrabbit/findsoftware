@@ -27,50 +27,50 @@ license: GPL-3.0-only
 githubStargazers: 1
 contributors: 1
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-30
 sources:
   - field: name
     url: https://github.com/ReactiveMatter/passage/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://github.com/ReactiveMatter/passage
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://github.com/ReactiveMatter/passage/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: maintainer
     url: https://reactivematter.github.io/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: category
     url: https://github.com/ReactiveMatter/passage/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: language
     url: https://github.com/ReactiveMatter/passage
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runtime
     url: https://github.com/ReactiveMatter/passage/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: renderingModes
     url: https://github.com/ReactiveMatter/passage/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: contentStore
     url: https://github.com/ReactiveMatter/passage/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: templating
     url: https://github.com/ReactiveMatter/passage/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runsAs
     url: https://github.com/ReactiveMatter/passage/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: githubStargazers
     url: https://api.github.com/repos/ReactiveMatter/passage
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: contributors
     url: https://api.github.com/repos/ReactiveMatter/passage/contributors
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: license
     url: https://github.com/ReactiveMatter/passage/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
 ai: authored
 npmWeeklyDownloads: null
 ---

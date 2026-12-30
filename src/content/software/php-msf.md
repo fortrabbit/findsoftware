@@ -27,35 +27,35 @@ licenseModel: open-source
 license: GPL-2.0
 currentMajor: "3"
 latestReleaseDate: 2018-06-13
-githubStargazers: 1722
-packagistDownloads: 4239
+githubStargazers: 1714
+packagistDownloads: 4412
 contributors: 20
 packagistMonthlyDownloads: 48
 dependentRepos: 1
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-30
 sources:
   - field: urls
     url: https://api.github.com/repos/pinguo/php-msf
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://github.com/pinguo/php-msf/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: maintainer
     url: https://github.com/pinguo
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: hqCountry
     url: https://github.com/pinguo
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: databases
     url: https://github.com/pinguo/php-msf/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: category
     url: https://github.com/pinguo/php-msf/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: language
     url: https://github.com/pinguo/php-msf/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runtime
     url: https://github.com/pinguo/php-msf/blob/3.0.6/composer.json
     checkedAt: 2026-10-21
@@ -64,37 +64,37 @@ sources:
     checkedAt: 2026-10-21
   - field: installMethod
     url: https://github.com/pinguo/php-msf/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runsAs
     url: https://github.com/pinguo/php-msf/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runsAs
     url: https://github.com/pinguo/php-msf/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: license
     url: https://api.github.com/repos/pinguo/php-msf
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: licenseModel
     url: https://github.com/pinguo/php-msf/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: currentMajor
     url: https://api.github.com/repos/pinguo/php-msf/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: latestReleaseDate
     url: https://api.github.com/repos/pinguo/php-msf/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: githubStargazers
     url: https://api.github.com/repos/pinguo/php-msf
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: contributors
     url: https://api.github.com/repos/pinguo/php-msf/contributors
     checkedAt: 2026-10-21
   - field: packagistDownloads
     url: https://packagist.org/packages/pinguo/php-msf.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: packagistDownloads
     url: https://packagist.org/packages/pinguo/php-msf.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/pinguo%2Fphp-msf
     checkedAt: 2026-10-25

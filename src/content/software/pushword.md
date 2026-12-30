@@ -43,109 +43,109 @@ installMethod: composer
 licenseModel: open-source
 license: MIT
 currentMajor: "1"
-latestReleaseDate: 2026-10-20
+latestReleaseDate: 2026-12-29
 githubStargazers: 30
-packagistDownloads: 22989
+packagistDownloads: 30936
 contributors: 2
 packagistMonthlyDownloads: 3196
 dependentRepos: 14
 dependentPackages: 13
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-30
 sources:
   - field: urls
     url: https://pushword.piedweb.com
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://api.github.com/repos/Pushword/Pushword
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://github.com/Pushword/Pushword/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: maintainer
     url: https://piedweb.com/legal-notice
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: maintainer
     url: https://piedweb.com/legal-notice
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: hqCountry
     url: https://piedweb.com/legal-notice
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: category
     url: https://github.com/Pushword/Pushword/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: basedOn
     url: https://github.com/Pushword/Pushword/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: language
     url: https://pushword.piedweb.com
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runtime
     url: https://pushword.piedweb.com/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runtimeMin
     url: https://pushword.piedweb.com/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: installMethod
     url: https://pushword.piedweb.com/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: databases
     url: https://pushword.piedweb.com/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: databases
     url: https://pushword.piedweb.com/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: contentStore
     url: https://github.com/Pushword/Pushword/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: templating
     url: https://github.com/Pushword/Pushword/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: adminUi
     url: https://github.com/Pushword/Pushword/blob/main/README.md
     checkedAt: 2026-10-21
   - field: headlessApi
     url: https://github.com/Pushword/Pushword/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: i18n
     url: https://github.com/Pushword/Pushword/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: renderingModes
     url: https://pushword.piedweb.com/extension/static-generator
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: renderingModes
     url: https://pushword.piedweb.com
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runsAs
     url: https://pushword.piedweb.com
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://github.com/Pushword/Pushword/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: license
     url: https://api.github.com/repos/Pushword/Pushword
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: licenseModel
     url: https://pushword.piedweb.com
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: currentMajor
     url: https://api.github.com/repos/Pushword/Pushword/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: latestReleaseDate
     url: https://api.github.com/repos/Pushword/Pushword/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: githubStargazers
     url: https://api.github.com/repos/Pushword/Pushword
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: contributors
     url: https://api.github.com/repos/Pushword/Pushword/contributors
     checkedAt: 2026-10-21
   - field: packagistDownloads
     url: https://packagist.org/packages/pushword/core.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: packagistDownloads
     url: https://packagist.org/packages/pushword/core.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/pushword%2Fcore
     checkedAt: 2026-10-25

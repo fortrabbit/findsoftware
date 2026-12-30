@@ -24,10 +24,10 @@ installMethod: pie install phalcon/cphalcon, pecl install phalcon (deprecated)
 licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "5"
-latestReleaseDate: 2026-10-15
-githubStargazers: 10820
-packagistDownloads: 253490
-contributors: 272
+latestReleaseDate: 2026-12-25
+githubStargazers: 10821
+packagistDownloads: 262815
+contributors: 275
 packagistMonthlyDownloads: 2976
 dependentRepos: 9
 dependentPackages: 3
@@ -35,74 +35,74 @@ social:
   discord: https://phalcon.io/discord
   youtube: https://phalcon.io/youtube
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-30
 sources:
   - field: name
     url: https://github.com/phalcon/cphalcon/blob/master/README.md
     checkedAt: 2026-10-21
   - field: urls
     url: https://phalcon.io
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://github.com/phalcon/cphalcon
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://docs.phalcon.io/latest/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: maintainer
     url: https://phalcon.io
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: maintainerType
     url: https://phalcon.io/contribute
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: category
     url: https://github.com/phalcon/cphalcon/blob/master/README.md
     checkedAt: 2026-10-21
   - field: runtime
     url: https://docs.phalcon.io/latest/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runtimeMin
     url: https://repo.packagist.org/p2/phalcon/cphalcon.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runtimeMin
     url: https://docs.phalcon.io/latest/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: databases
     url: https://docs.phalcon.io/latest/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: databases
     url: https://docs.phalcon.io/latest/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: installMethod
     url: https://docs.phalcon.io/latest/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: installMethod
     url: https://docs.phalcon.io/latest/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: license
     url: https://github.com/phalcon/cphalcon
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: license
     url: https://github.com/phalcon/cphalcon/blob/master/README.md
     checkedAt: 2026-10-21
   - field: currentMajor
     url: https://repo.packagist.org/p2/phalcon/cphalcon.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: latestReleaseDate
     url: https://api.github.com/repos/phalcon/cphalcon/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: githubStargazers
     url: https://api.github.com/repos/phalcon/cphalcon
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: contributors
     url: https://api.github.com/repos/phalcon/cphalcon/contributors
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: packagistDownloads
     url: https://packagist.org/packages/phalcon/cphalcon.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: packagistDownloads
     url: https://packagist.org/packages/phalcon/cphalcon.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/phalcon%2Fcphalcon
     checkedAt: 2026-10-25

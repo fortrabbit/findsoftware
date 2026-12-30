@@ -22,66 +22,66 @@ licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "3"
 latestReleaseDate: 2018-02-16
-githubStargazers: 1016
-packagistDownloads: 21717
+githubStargazers: 1018
+packagistDownloads: 21812
 contributors: 4
 packagistMonthlyDownloads: 39
 dependentRepos: 8
 dependentPackages: 4
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-30
 sources:
   - field: urls
     url: https://github.com/PHPixie/Project/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://api.github.com/repos/PHPixie/Project
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: urls
     url: https://phpixie.com/quickstart.html
     checkedAt: 2026-10-21
   - field: maintainer
     url: https://github.com/PHPixie/Project/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: category
     url: https://github.com/PHPixie/Project/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: language
     url: https://github.com/PHPixie/Project/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: runtime
     url: https://github.com/PHPixie/Project/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: databases
     url: https://github.com/PHPixie/Project/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: installMethod
     url: https://phpixie.com/quickstart.html
     checkedAt: 2026-10-21
   - field: license
     url: https://api.github.com/repos/PHPixie/Project
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: licenseModel
     url: https://github.com/PHPixie/Project/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: currentMajor
     url: https://api.github.com/repos/PHPixie/Project/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: latestReleaseDate
     url: https://api.github.com/repos/PHPixie/Project/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: githubStargazers
     url: https://api.github.com/repos/PHPixie/Project
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: contributors
     url: https://api.github.com/repos/PHPixie/Project/contributors
     checkedAt: 2026-10-21
   - field: packagistDownloads
     url: https://packagist.org/packages/phpixie/framework.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: packagistDownloads
     url: https://packagist.org/packages/phpixie/framework.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-30
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/phpixie%2Fframework
     checkedAt: 2026-10-25
