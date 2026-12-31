@@ -30,74 +30,74 @@ licenseModel: open-source
 license: MIT
 currentMajor: "4"
 latestReleaseDate: 2025-12-04
-githubStargazers: 13941
-npmWeeklyDownloads: 141547
+githubStargazers: 13950
+npmWeeklyDownloads: 262573
 httpArchiveSites: 86
 dependentRepos: 2302
 dependentPackages: 81
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-31
 sources:
   - field: urls
     url: https://nextra.site
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://api.github.com/repos/shuding/nextra
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://nextra.site/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: maintainer
     url: https://nextra.site
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: category
     url: https://nextra.site
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: category
     url: https://nextra.site
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: firstRelease
     url: https://registry.npmjs.org/nextra
     checkedAt: 2026-10-21
   - field: language
     url: https://api.github.com/repos/shuding/nextra
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtime
     url: https://registry.npmjs.org/nextra/latest
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://registry.npmjs.org/nextra/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: installMethod
     url: https://nextra.site/docs/docs-theme/start
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: renderingModes
     url: https://nextra.site/docs/guide/static-exports
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: renderingModes
     url: https://nextra.site
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runsAs
     url: https://nextra.site/docs/guide/static-exports
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://api.github.com/repos/shuding/nextra
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: licenseModel
     url: https://github.com/shuding/nextra/blob/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: currentMajor
     url: https://registry.npmjs.org/nextra/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: latestReleaseDate
     url: https://registry.npmjs.org/nextra
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: githubStargazers
     url: https://api.github.com/repos/shuding/nextra
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/nextra
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

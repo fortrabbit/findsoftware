@@ -15,57 +15,57 @@ runtime:
   - php
 hosting:
   - php
-runtimeMin: php 8.2
+runtimeMin: php 8.3
 templating: latte
 installMethod: composer create-project nette/web-project
 licenseModel: open-source
 license: BSD-3-Clause, GPL-2.0-only, GPL-3.0-only
 currentMajor: "3"
-latestReleaseDate: 2026-06-24
-githubStargazers: 452
-packagistDownloads: 16634539
+latestReleaseDate: 2026-11-05
+githubStargazers: 454
+packagistDownloads: 17614340
 packagistMonthlyDownloads: 339846
 dependentRepos: 2335
 dependentPackages: 978
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-31
 sources:
   - field: name
     url: https://nette.org/en/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://nette.org/en/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://github.com/nette/application
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://github.com/nette/web-project
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://doc.nette.org/en/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: maintainer
     url: https://nette.org/en/license
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: category
     url: https://nette.org/en/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: language
     url: https://github.com/nette/application
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtime
     url: https://repo.packagist.org/p2/nette/application.json
     checkedAt: 2026-10-21
   - field: runtimeMin
-    url: https://doc.nette.org/en/requirements
-    checkedAt: 2026-10-21
+    url: https://nette.org/en/maintenance
+    checkedAt: 2026-12-31
   - field: templating
     url: https://doc.nette.org/en/application/how-it-works
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: installMethod
     url: https://doc.nette.org/en/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://repo.packagist.org/p2/nette/application.json
     checkedAt: 2026-10-21
@@ -77,22 +77,22 @@ sources:
     checkedAt: 2026-10-21
   - field: licenseModel
     url: https://raw.githubusercontent.com/nette/application/master/license.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: currentMajor
     url: https://repo.packagist.org/p2/nette/application.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: latestReleaseDate
     url: https://github.com/nette/application/releases
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: packagistDownloads
     url: https://packagist.org/packages/nette/application.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: githubStargazers
     url: https://github.com/nette/application
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: githubStargazers
     url: https://github.com/nette/web-project
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/nette%2Fapplication
     checkedAt: 2026-10-25

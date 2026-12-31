@@ -8,7 +8,7 @@ urls:
 category:
   - e-commerce
 description: Java open source headless e-commerce software with a REST API, a Docker image and an administration tool.
-status: active
+status: stub
 maintainer: Shopizer
 maintainerType: individual
 firstRelease: 2015

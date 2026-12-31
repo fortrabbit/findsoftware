@@ -26,68 +26,68 @@ licenseModel: open-source
 license: Apache-2.0
 currentMajor: "3"
 latestReleaseDate: 2026-01-21
-githubStargazers: 873
-packagistDownloads: 10128
+githubStargazers: 872
+packagistDownloads: 10514
 packagistMonthlyDownloads: 179
 dependentRepos: 71
 dependentPackages: 2
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-31
 sources:
   - field: name
     url: https://github.com/lizhichao/one/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://github.com/lizhichao/one
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://github.com/lizhichao/one/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: maintainer
     url: https://raw.githubusercontent.com/lizhichao/one/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: category
     url: https://github.com/lizhichao/one/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: language
     url: https://github.com/lizhichao/one
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtime
     url: https://repo.packagist.org/p2/lizhichao/one.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://repo.packagist.org/p2/lizhichao/one.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: installMethod
     url: https://github.com/lizhichao/one/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: databases
     url: https://github.com/lizhichao/one/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runsAs
     url: https://github.com/lizhichao/one/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runsAs
     url: https://raw.githubusercontent.com/lizhichao/one/master/composer.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://github.com/lizhichao/one
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: licenseModel
     url: https://github.com/lizhichao/one
     checkedAt: 2026-10-21
   - field: currentMajor
     url: https://repo.packagist.org/p2/lizhichao/one.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: latestReleaseDate
     url: https://repo.packagist.org/p2/lizhichao/one.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: packagistDownloads
     url: https://packagist.org/packages/lizhichao/one.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: githubStargazers
     url: https://github.com/lizhichao/one
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/lizhichao%2Fone
     checkedAt: 2026-10-25

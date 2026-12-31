@@ -23,8 +23,8 @@ licenseModel: open-source
 license: MIT
 currentMajor: "1"
 latestReleaseDate: 2023-01-24
-githubStargazers: 716
-packagistDownloads: 29097
+githubStargazers: 715
+packagistDownloads: 29314
 contributors: 11
 packagistMonthlyDownloads: 58
 dependentRepos: 16
@@ -32,68 +32,68 @@ dependentPackages: 2
 social:
   x: https://twitter.com/opulencephp
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-31
 sources:
   - field: name
     url: https://www.opulencephp.com
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://www.opulencephp.com
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://github.com/opulencephp/Opulence
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://www.opulencephp.com/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: maintainer
     url: https://github.com/opulencephp/Opulence/blob/1.2/LICENSE.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: maintainerType
     url: https://www.opulencephp.com
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: category
     url: https://github.com/opulencephp/Opulence
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: language
     url: https://github.com/opulencephp/Opulence
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtime
     url: https://www.opulencephp.com/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtimeMin
     url: https://www.opulencephp.com/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: templating
     url: https://www.opulencephp.com
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: installMethod
     url: https://www.opulencephp.com/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://api.github.com/repos/opulencephp/Opulence
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://github.com/opulencephp/Opulence
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: currentMajor
     url: https://api.github.com/repos/opulencephp/Opulence/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: latestReleaseDate
     url: https://api.github.com/repos/opulencephp/Opulence/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: githubStargazers
     url: https://api.github.com/repos/opulencephp/Opulence
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: contributors
     url: https://api.github.com/repos/opulencephp/Opulence/contributors
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: packagistDownloads
     url: https://packagist.org/packages/opulence/opulence.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: packagistDownloads
     url: https://packagist.org/packages/opulence/opulence.json
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/opulence%2Fopulence
     checkedAt: 2026-10-25

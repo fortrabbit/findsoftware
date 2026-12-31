@@ -31,9 +31,9 @@ installMethod: npm create (create-next-app)
 licenseModel: open-source
 license: MIT
 currentMajor: "16"
-latestReleaseDate: 2026-10-15
-githubStargazers: 143110
-npmWeeklyDownloads: 41069423
+latestReleaseDate: 2026-12-17
+githubStargazers: 144197
+npmWeeklyDownloads: 95426274
 httpArchiveSites: 404724
 dependentRepos: 345645
 dependentPackages: 8463
@@ -43,68 +43,68 @@ social:
   forum: https://github.com/vercel/next.js/discussions
   subreddit: https://www.reddit.com/r/nextjs
 addedAt: 2026-10-18
-checkedAt: 2026-10-21
+checkedAt: 2026-12-31
 sources:
   - field: urls
     url: https://nextjs.org
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://api.github.com/repos/vercel/next.js
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://nextjs.org/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: maintainer
     url: https://github.com/vercel/next.js/blob/canary/license.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: category
     url: https://nextjs.org/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: basedOn
     url: https://nextjs.org/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: language
     url: https://api.github.com/repos/vercel/next.js
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtime
     url: https://nextjs.org/docs/app/getting-started/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtimeMin
     url: https://nextjs.org/docs/app/getting-started/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: installMethod
     url: https://nextjs.org/docs/app/getting-started/installation
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: renderingModes
     url: https://nextjs.org/docs/app/guides/static-exports
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: renderingModes
     url: https://nextjs.org/docs/app/getting-started/deploying
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runsAs
     url: https://nextjs.org/docs/app/getting-started/deploying
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runsAs
     url: https://nextjs.org/docs/app/getting-started/deploying
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://api.github.com/repos/vercel/next.js
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: licenseModel
     url: https://github.com/vercel/next.js/blob/canary/license.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: currentMajor
     url: https://registry.npmjs.org/next/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: latestReleaseDate
     url: https://api.github.com/repos/vercel/next.js/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: githubStargazers
     url: https://api.github.com/repos/vercel/next.js
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/next
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

@@ -26,65 +26,65 @@ licenseModel: open-source
 license: ISC
 currentMajor: "1"
 latestReleaseDate: 2026-03-02
-githubStargazers: 3669
-npmWeeklyDownloads: 6655
+githubStargazers: 3719
+npmWeeklyDownloads: 14365
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-31
 sources:
   - field: urls
     url: https://api.github.com/repos/observablehq/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://api.github.com/repos/observablehq/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://github.com/observablehq/framework/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: maintainer
     url: https://github.com/observablehq/framework/blob/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: category
     url: https://github.com/observablehq/framework/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: language
     url: https://api.github.com/repos/observablehq/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtime
     url: https://github.com/observablehq/framework/blob/main/docs/getting-started.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtimeMin
     url: https://github.com/observablehq/framework/blob/main/docs/getting-started.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: installMethod
     url: https://github.com/observablehq/framework/blob/main/docs/getting-started.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: renderingModes
     url: https://github.com/observablehq/framework/blob/main/docs/getting-started.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runsAs
     url: https://github.com/observablehq/framework/blob/main/docs/deploying.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://github.com/observablehq/framework/blob/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://api.github.com/repos/observablehq/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: licenseModel
     url: https://github.com/observablehq/framework/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: currentMajor
     url: https://registry.npmjs.org/@observablehq/framework/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: latestReleaseDate
     url: https://api.github.com/repos/observablehq/framework/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: githubStargazers
     url: https://api.github.com/repos/observablehq/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@observablehq/framework
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
 ai: authored
 packagistDownloads: null
 ---

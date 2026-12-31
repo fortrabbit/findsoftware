@@ -22,59 +22,59 @@ licenseModel: open-source
 license: MIT
 currentMajor: "2"
 latestReleaseDate: 2025-10-10
-githubStargazers: 8813
-npmWeeklyDownloads: 146
+githubStargazers: 8797
+npmWeeklyDownloads: 143
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-31
 sources:
   - field: urls
     url: https://nuejs.org
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://api.github.com/repos/nuejs/nue
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://nuejs.org/docs/getting-started
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: maintainer
     url: https://github.com/nuejs/nue/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: category
     url: https://nuejs.org
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: category
     url: https://nuejs.org
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: language
     url: https://api.github.com/repos/nuejs/nue
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtime
     url: https://nuejs.org/docs/getting-started
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtimeMin
     url: https://nuejs.org/docs/getting-started
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: installMethod
     url: https://nuejs.org/docs/getting-started
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://github.com/nuejs/nue/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: licenseModel
     url: https://github.com/nuejs/nue/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: currentMajor
     url: https://registry.npmjs.org/nuekit/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: latestReleaseDate
     url: https://registry.npmjs.org/nuekit
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: githubStargazers
     url: https://api.github.com/repos/nuejs/nue
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/nuekit
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
 ai: authored
 packagistDownloads: null
 ---

@@ -30,82 +30,82 @@ license: MIT
 currentMajor: "0"
 latestReleaseDate: 2025-01-21
 githubStargazers: 204
-npmWeeklyDownloads: 1
+npmWeeklyDownloads: 61
 contributors: 7
 dependentRepos: 26
 dependentPackages: 4
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2026-12-31
 sources:
   - field: urls
     url: https://api.github.com/repos/doug2k1/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://api.github.com/repos/doug2k1/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: urls
     url: https://doug2k1.github.io/nanogen/docs/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: firstRelease
     url: https://registry.npmjs.org/nanogen
     checkedAt: 2026-10-21
   - field: maintainer
     url: https://github.com/doug2k1/nanogen/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: category
     url: https://github.com/doug2k1/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: language
     url: https://api.github.com/repos/doug2k1/nanogen/languages
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtime
     url: https://github.com/doug2k1/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtimeMin
     url: https://github.com/doug2k1/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runtimeMin
     url: https://registry.npmjs.org/nanogen/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: installMethod
     url: https://github.com/doug2k1/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: installMethod
     url: https://github.com/doug2k1/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runsAs
     url: https://doug2k1.github.io/nanogen/docs/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: runsAs
     url: https://doug2k1.github.io/nanogen/docs/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: renderingModes
     url: https://doug2k1.github.io/nanogen/docs/
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: templating
     url: https://github.com/doug2k1/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://api.github.com/repos/doug2k1/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: license
     url: https://github.com/doug2k1/nanogen/blob/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: currentMajor
     url: https://registry.npmjs.org/nanogen/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: latestReleaseDate
     url: https://api.github.com/repos/doug2k1/nanogen/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: githubStargazers
     url: https://api.github.com/repos/doug2k1/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: contributors
     url: https://api.github.com/repos/doug2k1/nanogen/contributors?per_page=1&anon=true
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/nanogen
-    checkedAt: 2026-10-21
+    checkedAt: 2026-12-31
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/nanogen
     checkedAt: 2026-10-25
