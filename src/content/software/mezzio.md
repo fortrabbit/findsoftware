@@ -16,76 +16,76 @@ runtime:
   - php
 hosting:
   - php
-runtimeMin: php 8.2
+runtimeMin: php 8.3
 templating: plates, twig, laminas-view
 installMethod: composer create-project
 licenseModel: open-source
 license: BSD-3-Clause
 currentMajor: "3"
-latestReleaseDate: 2026-06-10
-githubStargazers: 397
-packagistDownloads: 4285638
+latestReleaseDate: 2026-11-10
+githubStargazers: 401
+packagistDownloads: 4610107
 contributors: 116
 packagistMonthlyDownloads: 119185
 dependentRepos: 315
 dependentPackages: 90
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-01
 sources:
   - field: name
     url: https://docs.mezzio.dev/mezzio/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://mezzio.dev
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://github.com/mezzio/mezzio
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://docs.mezzio.dev/mezzio/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: maintainer
     url: https://github.com/mezzio/mezzio/blob/3.29.x/LICENSE.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: category
     url: https://github.com/mezzio/mezzio/blob/3.29.x/composer.json
     checkedAt: 2026-10-21
   - field: templating
     url: https://docs.mezzio.dev/mezzio/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: installMethod
     url: https://docs.mezzio.dev/mezzio/v3/getting-started/quick-start/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: language
     url: https://api.github.com/repos/mezzio/mezzio
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtime
     url: https://repo.packagist.org/p2/mezzio/mezzio.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://repo.packagist.org/p2/mezzio/mezzio.json
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: license
     url: https://api.github.com/repos/mezzio/mezzio
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: license
     url: https://docs.mezzio.dev/mezzio/v3/getting-started/quick-start/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: currentMajor
     url: https://repo.packagist.org/p2/mezzio/mezzio.json
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: latestReleaseDate
     url: https://api.github.com/repos/mezzio/mezzio/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: githubStargazers
     url: https://api.github.com/repos/mezzio/mezzio
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: contributors
     url: https://api.github.com/repos/mezzio/mezzio/contributors
     checkedAt: 2026-10-21
   - field: packagistDownloads
     url: https://packagist.org/packages/mezzio/mezzio.json
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/mezzio%2Fmezzio
     checkedAt: 2026-10-25

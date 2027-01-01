@@ -20,43 +20,43 @@ licenseModel: open-source
 license: LGPL-2.1-or-later
 currentMajor: "9"
 latestReleaseDate: 2026-07-02
-packagistDownloads: 3373
+packagistDownloads: 3538
 packagistMonthlyDownloads: 22
 dependentRepos: 10
 dependentPackages: 2
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-01
 sources:
   - field: urls
     url: https://github.com/flack/openpsa
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: maintainer
     url: https://github.com/flack/openpsa
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: language
     url: https://api.github.com/repos/flack/openpsa
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtime
     url: https://repo.packagist.org/p2/openpsa/midcom.json
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://repo.packagist.org/p2/openpsa/midcom.json
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: installMethod
     url: https://github.com/flack/openpsa
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: license
     url: https://github.com/flack/openpsa/blob/master/composer.json
     checkedAt: 2026-10-21
   - field: currentMajor
     url: https://repo.packagist.org/p2/openpsa/midcom.json
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: latestReleaseDate
     url: https://api.github.com/repos/flack/openpsa/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: packagistDownloads
     url: https://packagist.org/packages/openpsa/midcom.json
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/packagist.org/packages/openpsa%2Fmidcom
     checkedAt: 2026-10-25

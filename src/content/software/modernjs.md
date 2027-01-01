@@ -27,75 +27,75 @@ installMethod: npx @modern-js/create@latest
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2026-10-19
-githubStargazers: 5047
-npmWeeklyDownloads: 7797
-contributors: 143
+latestReleaseDate: 2026-12-31
+githubStargazers: 5056
+npmWeeklyDownloads: 44611
+contributors: 150
 dependentRepos: 23
 dependentPackages: 23
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-01
 sources:
   - field: urls
     url: https://api.github.com/repos/web-infra-dev/modern.js
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://api.github.com/repos/web-infra-dev/modern.js
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://modernjs.dev/guides/get-started/introduction
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: firstRelease
     url: https://registry.npmjs.org/@modern-js/app-tools
     checkedAt: 2026-10-21
   - field: maintainer
     url: https://raw.githubusercontent.com/web-infra-dev/modern.js/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: category
     url: https://modernjs.dev/guides/get-started/introduction
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: language
     url: https://api.github.com/repos/web-infra-dev/modern.js/languages
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtime
     url: https://modernjs.dev/guides/get-started/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtimeMin
     url: https://registry.npmjs.org/@modern-js/app-tools/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: installMethod
     url: https://modernjs.dev/guides/get-started/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: renderingModes
     url: https://modernjs.dev/guides/get-started/introduction
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: renderingModes
     url: https://modernjs.dev/guides/basic-features/render/ssr
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: renderingModes
     url: https://modernjs.dev/guides/basic-features/render/ssg
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: basedOn
     url: https://modernjs.dev/guides/get-started/introduction
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: license
     url: https://raw.githubusercontent.com/web-infra-dev/modern.js/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: currentMajor
     url: https://registry.npmjs.org/@modern-js/app-tools/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: latestReleaseDate
     url: https://api.github.com/repos/web-infra-dev/modern.js/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: githubStargazers
     url: https://api.github.com/repos/web-infra-dev/modern.js
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: contributors
     url: https://api.github.com/repos/web-infra-dev/modern.js/contributors?per_page=1&anon=true
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@modern-js/app-tools
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40modern-js%2Fapp-tools
     checkedAt: 2026-10-25

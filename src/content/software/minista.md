@@ -29,75 +29,75 @@ installMethod: npm create minista@latest
 licenseModel: open-source
 license: MIT
 currentMajor: "5"
-latestReleaseDate: 2026-10-14
-githubStargazers: 210
-npmWeeklyDownloads: 334
+latestReleaseDate: 2026-11-28
+githubStargazers: 209
+npmWeeklyDownloads: 876
 contributors: 8
 dependentRepos: 9
 dependentPackages: 2
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-01
 sources:
   - field: urls
     url: https://api.github.com/repos/qrac/minista
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://api.github.com/repos/qrac/minista
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://minista.dev/docs/guide/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: firstRelease
     url: https://registry.npmjs.org/minista
     checkedAt: 2026-10-21
   - field: maintainer
     url: https://raw.githubusercontent.com/qrac/minista/main/packages/minista/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: category
     url: https://minista.dev/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: language
     url: https://api.github.com/repos/qrac/minista/languages
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtime
     url: https://minista.dev/docs/guide/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtimeMin
     url: https://registry.npmjs.org/minista/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: installMethod
     url: https://minista.dev/docs/guide/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: renderingModes
     url: https://minista.dev/docs/guide/build-deploy
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runsAs
     url: https://minista.dev/docs/guide/build-deploy
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: templating
     url: https://minista.dev/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: basedOn
     url: https://github.com/qrac/minista/blob/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: license
     url: https://github.com/qrac/minista/blob/main/packages/minista/LICENSE
     checkedAt: 2026-10-21
   - field: currentMajor
     url: https://registry.npmjs.org/minista/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: latestReleaseDate
     url: https://api.github.com/repos/qrac/minista/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: githubStargazers
     url: https://api.github.com/repos/qrac/minista
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: contributors
     url: https://api.github.com/repos/qrac/minista/contributors?per_page=1&anon=true
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/minista
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/minista
     checkedAt: 2026-10-25

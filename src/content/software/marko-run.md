@@ -26,63 +26,63 @@ installMethod: npm install @marko/run
 licenseModel: open-source
 license: MIT
 currentMajor: "0"
-latestReleaseDate: 2026-10-20
-githubStargazers: 175
-npmWeeklyDownloads: 1317
-contributors: 13
+latestReleaseDate: 2026-12-30
+githubStargazers: 177
+npmWeeklyDownloads: 2705
+contributors: 14
 dependentRepos: 1
 dependentPackages: 3
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-01
 sources:
   - field: urls
     url: https://api.github.com/repos/marko-js/run
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://github.com/marko-js/run/blob/main/packages/run/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: category
     url: https://registry.npmjs.org/@marko/run/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: basedOn
     url: https://registry.npmjs.org/@marko/run/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: language
     url: https://api.github.com/repos/marko-js/run
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtime
     url: https://github.com/marko-js/run/blob/main/packages/run/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: installMethod
     url: https://github.com/marko-js/run/blob/main/packages/run/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: renderingModes
     url: https://github.com/marko-js/run/blob/main/packages/run/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: renderingModes
     url: https://github.com/marko-js/run/blob/main/packages/run/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: license
     url: https://raw.githubusercontent.com/marko-js/run/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: currentMajor
     url: https://registry.npmjs.org/@marko/run/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: latestReleaseDate
     url: https://api.github.com/repos/marko-js/run/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: maintainer
     url: https://raw.githubusercontent.com/marko-js/run/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: githubStargazers
     url: https://api.github.com/repos/marko-js/run
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: contributors
     url: https://api.github.com/repos/marko-js/run/contributors?per_page=100&anon=true
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@marko/run
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40marko%2Frun
     checkedAt: 2026-10-25

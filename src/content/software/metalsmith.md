@@ -26,74 +26,74 @@ licenseModel: open-source
 license: MIT
 currentMajor: "2"
 latestReleaseDate: 2026-02-03
-githubStargazers: 7817
-npmWeeklyDownloads: 12755
+githubStargazers: 7823
+npmWeeklyDownloads: 24913
 contributors: 57
 dependentRepos: 4759
 dependentPackages: 2153
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-01
 sources:
   - field: urls
     url: https://api.github.com/repos/metalsmith/metalsmith
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://api.github.com/repos/metalsmith/metalsmith
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://metalsmith.io/docs/getting-started
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: category
     url: https://metalsmith.io/about
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: language
     url: https://api.github.com/repos/metalsmith/metalsmith
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtime
     url: https://metalsmith.io/docs/getting-started
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtimeMin
     url: https://registry.npmjs.org/metalsmith/latest
     checkedAt: 2026-10-21
   - field: installMethod
     url: https://metalsmith.io/docs/getting-started
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: contentStore
     url: https://metalsmith.io/docs/getting-started
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: renderingModes
     url: https://metalsmith.io/docs/getting-started
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: license
     url: https://raw.githubusercontent.com/metalsmith/metalsmith/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: currentMajor
     url: https://registry.npmjs.org/metalsmith/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: latestReleaseDate
     url: https://api.github.com/repos/metalsmith/metalsmith/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: firstRelease
     url: https://registry.npmjs.org/metalsmith
     checkedAt: 2026-10-21
   - field: maintainer
     url: https://metalsmith.io/about
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: hqCountry
     url: https://metalsmith.io/about
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: githubStargazers
     url: https://api.github.com/repos/metalsmith/metalsmith
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: contributors
     url: https://api.github.com/repos/metalsmith/metalsmith/contributors?per_page=100&anon=true
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/metalsmith
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://metalsmith.io/plugins
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/metalsmith
     checkedAt: 2026-10-25

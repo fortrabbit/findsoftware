@@ -20,57 +20,57 @@ licenseModel: open-source
 license: Apache-2.0
 currentMajor: "3"
 latestReleaseDate: 2023-05-08
-githubStargazers: 1926
-packagistDownloads: 1238
+githubStargazers: 1919
+packagistDownloads: 1405
 packagistMonthlyDownloads: 56
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-01
 sources:
   - field: name
     url: https://github.com/mix-php/mix/blob/master/README_EN.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://github.com/mix-php/mix
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://github.com/mix-php/mix/blob/master/README_EN.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: maintainer
     url: https://api.github.com/users/mix-php
     checkedAt: 2026-10-21
   - field: category
     url: https://github.com/mix-php/mix/blob/master/README_EN.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: language
     url: https://github.com/mix-php/mix
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtime
     url: https://github.com/mix-php/mix/blob/master/README_EN.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtimeMin
     url: https://repo.packagist.org/p2/mix/mix.json
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: installMethod
     url: https://github.com/mix-php/mix/blob/master/README_EN.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: license
     url: https://github.com/mix-php/mix
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: licenseModel
     url: https://github.com/mix-php/mix
     checkedAt: 2026-10-21
   - field: currentMajor
     url: https://repo.packagist.org/p2/mix/mix.json
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: latestReleaseDate
     url: https://github.com/mix-php/mix/releases
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: packagistDownloads
     url: https://packagist.org/packages/mix/mix.json
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: githubStargazers
     url: https://github.com/mix-php/mix
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: packagistMonthlyDownloads
     url: https://packagist.org/packages/mix/mix/stats.json
     checkedAt: 2026-10-25

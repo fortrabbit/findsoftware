@@ -25,9 +25,9 @@ installMethod: npx meteor
 licenseModel: open-source
 license: MIT
 currentMajor: "3"
-latestReleaseDate: 2026-09-08
-githubStargazers: 44793
-npmWeeklyDownloads: 1644
+latestReleaseDate: 2026-12-18
+githubStargazers: 44775
+npmWeeklyDownloads: 4273
 httpArchiveSites: 824
 dependentRepos: 13
 dependentPackages: 4
@@ -36,56 +36,56 @@ social:
   discord: https://discord.gg/hZkTCaVjmT
   forum: https://forums.meteor.com/
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-01
 sources:
   - field: urls
     url: https://github.com/meteor/meteor
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://api.github.com/repos/meteor/meteor
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://github.com/meteor/meteor
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: category
     url: https://api.github.com/repos/meteor/meteor
     checkedAt: 2026-10-21
   - field: language
     url: https://api.github.com/repos/meteor/meteor
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runtime
     url: https://docs.meteor.com/about/install.html
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: installMethod
     url: https://docs.meteor.com/about/install.html
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: license
     url: https://raw.githubusercontent.com/meteor/meteor/devel/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: currentMajor
     url: https://registry.npmjs.org/meteor/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: latestReleaseDate
     url: https://api.github.com/repos/meteor/meteor/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: maintainer
     url: https://raw.githubusercontent.com/meteor/meteor/devel/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: githubStargazers
     url: https://api.github.com/repos/meteor/meteor
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/meteor
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: urls
     url: https://github.com/meteor/meteor
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: databases
     url: https://docs.meteor.com/tutorials/deployment/deployment.html
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: runsAs
     url: https://docs.meteor.com/tutorials/deployment/deployment.html
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-01
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25
