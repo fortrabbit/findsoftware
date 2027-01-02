@@ -18,69 +18,69 @@ runtime:
   - node
 hosting:
   - node
-runtimeMin: node 20
+runtimeMin: node 22
 basedOn:
   - express
 installMethod: npm create loopback
 licenseModel: open-source
 license: MIT
-currentMajor: "7"
-latestReleaseDate: 2026-08-18
-githubStargazers: 5101
-npmWeeklyDownloads: 21870
+currentMajor: "8"
+latestReleaseDate: 2026-12-16
+githubStargazers: 5098
+npmWeeklyDownloads: 45134
 dependentRepos: 1919
 dependentPackages: 392
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-02
 sources:
   - field: urls
     url: https://loopback.io
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://api.github.com/repos/loopbackio/loopback-next
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://raw.githubusercontent.com/loopbackio/loopback-next/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: category
     url: https://loopback.io
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: basedOn
     url: https://loopback.io/doc/en/lb4/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: language
     url: https://api.github.com/repos/loopbackio/loopback-next
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runtime
     url: https://registry.npmjs.org/@loopback/core
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://registry.npmjs.org/@loopback/core
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: installMethod
     url: https://raw.githubusercontent.com/loopbackio/loopback-next/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: license
     url: https://raw.githubusercontent.com/loopbackio/loopback-next/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: maintainer
     url: https://raw.githubusercontent.com/loopbackio/loopback-next/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: firstRelease
     url: https://raw.githubusercontent.com/loopbackio/loopback-next/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: currentMajor
     url: https://registry.npmjs.org/@loopback/core
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: latestReleaseDate
     url: https://registry.npmjs.org/@loopback/core
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: githubStargazers
     url: https://api.github.com/repos/loopbackio/loopback-next
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/@loopback/core
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/%40loopback%2Fcore
     checkedAt: 2026-10-25

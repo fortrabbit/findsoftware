@@ -20,25 +20,25 @@ licenseModel: open-source
 license: MIT
 currentMajor: "3"
 latestReleaseDate: 2026-10-20
-githubStargazers: 2278
+githubStargazers: 2327
 httpArchiveSites: 6
 social:
   discord: https://discord.gg/YbTmpACHWB
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-02
 sources:
   - field: urls
     url: https://lume.land
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://api.github.com/repos/lumeland/lume
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: category
     url: https://lume.land
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: language
     url: https://api.github.com/repos/lumeland/lume
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runtime
     url: https://lume.land
     checkedAt: 2026-10-21
@@ -47,22 +47,22 @@ sources:
     checkedAt: 2026-10-21
   - field: license
     url: https://raw.githubusercontent.com/lumeland/lume/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: templating
     url: https://lume.land
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: maintainer
     url: https://raw.githubusercontent.com/lumeland/lume/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: currentMajor
     url: https://api.github.com/repos/lumeland/lume/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: latestReleaseDate
     url: https://api.github.com/repos/lumeland/lume/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: githubStargazers
     url: https://api.github.com/repos/lumeland/lume
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: httpArchiveSites
     url: https://cdn.httparchive.org/v1/technologies
     checkedAt: 2026-10-25

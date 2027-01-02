@@ -23,47 +23,47 @@ installMethod: composer require laravel/nova from the private Satis repository
 licenseModel: commercial
 currentMajor: "5"
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-02
 sources:
   - field: name
     url: https://nova.laravel.com
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://nova.laravel.com
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://nova.laravel.com/docs/v5/installation.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: maintainer
     url: https://nova.laravel.com
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: category
     url: https://nova.laravel.com
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: adminUi
     url: https://nova.laravel.com
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: basedOn
     url: https://nova.laravel.com/docs/v5/installation.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runtime
     url: https://nova.laravel.com/docs/v5/releases.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runtimeMin
     url: https://nova.laravel.com/docs/v5/releases.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: installMethod
     url: https://nova.laravel.com/docs/v5/installation.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: licenseModel
     url: https://nova.laravel.com/docs/v5/installation.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: currentMajor
     url: https://nova.laravel.com/docs/v5/releases.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://nova.laravel.com
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
 ai: authored
 ---
 

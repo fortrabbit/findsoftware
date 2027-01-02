@@ -33,90 +33,90 @@ installMethod: npm
 licenseModel: open-source
 license: MIT
 currentMajor: "0"
-latestReleaseDate: 2026-07-06
-githubStargazers: 4996
-npmWeeklyDownloads: 270
+latestReleaseDate: 2026-10-25
+githubStargazers: 4995
+npmWeeklyDownloads: 1236
 contributors: 30
 dependentRepos: 1109
 dependentPackages: 82
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-02
 sources:
   - field: urls
     url: https://harp.sh
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://github.com/sintaxi/harp
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://harp.sh/docs/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: firstRelease
     url: https://registry.npmjs.org/harp
     checkedAt: 2026-10-21
   - field: maintainer
     url: https://github.com/sintaxi/harp/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: language
     url: https://github.com/sintaxi/harp
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: category
     url: https://github.com/sintaxi/harp/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: category
     url: https://harp.sh/docs/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runtime
     url: https://harp.sh/docs/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runtimeMin
     url: https://registry.npmjs.org/harp/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: installMethod
     url: https://harp.sh/docs/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: contentStore
     url: https://harp.sh/docs/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: templating
     url: https://harp.sh/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: templating
     url: https://harp.sh/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: renderingModes
     url: https://harp.sh/docs/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: renderingModes
     url: https://harp.sh/docs/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runsAs
     url: https://harp.sh/docs/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runsAs
     url: https://harp.sh/docs/quick-start
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runsAs
     url: https://harp.sh/docs
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: license
     url: https://github.com/sintaxi/harp/blob/master/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: currentMajor
     url: https://registry.npmjs.org/harp/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: latestReleaseDate
     url: https://registry.npmjs.org/harp
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: githubStargazers
     url: https://github.com/sintaxi/harp
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: contributors
     url: https://github.com/sintaxi/harp
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/harp
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/harp
     checkedAt: 2026-10-25

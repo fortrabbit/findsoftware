@@ -24,55 +24,55 @@ licenseModel: open-source
 license: MIT
 currentMajor: "7"
 latestReleaseDate: 2026-08-27
-githubStargazers: 158
-npmWeeklyDownloads: 399
+githubStargazers: 163
+npmWeeklyDownloads: 684
 dependentRepos: 8
 dependentPackages: 1
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-02
 sources:
   - field: urls
     url: https://api.github.com/repos/MarkBind/markbind
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://api.github.com/repos/MarkBind/markbind
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://markbind.org/userGuide/index.html
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: category
     url: https://markbind.org/
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runtime
     url: https://markbind.org/userGuide/gettingStarted.html
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: installMethod
     url: https://markbind.org/userGuide/gettingStarted.html
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: renderingModes
     url: https://markbind.org/userGuide/deployingTheSite.html
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runsAs
     url: https://markbind.org/userGuide/deployingTheSite.html
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: license
     url: https://raw.githubusercontent.com/MarkBind/markbind/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: currentMajor
     url: https://registry.npmjs.org/markbind-cli/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: latestReleaseDate
     url: https://api.github.com/repos/MarkBind/markbind/releases/latest
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: maintainer
     url: https://raw.githubusercontent.com/MarkBind/markbind/master/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: githubStargazers
     url: https://api.github.com/repos/MarkBind/markbind
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/markbind-cli
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/markbind-cli
     checkedAt: 2026-10-25

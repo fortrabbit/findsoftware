@@ -29,69 +29,69 @@ licenseModel: open-source
 license: MIT
 currentMajor: "0"
 latestReleaseDate: 2026-03-27
-githubStargazers: 1163
-npmWeeklyDownloads: 270
+githubStargazers: 1161
+npmWeeklyDownloads: 619
 dependentRepos: 34
 dependentPackages: 10
 social:
   x: https://twitter.com/ilesjs
 addedAt: 2026-10-21
-checkedAt: 2026-10-21
+checkedAt: 2027-01-02
 sources:
   - field: urls
     url: https://iles.pages.dev
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://api.github.com/repos/ElMassimo/iles
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: urls
     url: https://iles-docs.netlify.app/guide/introduction
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: category
     url: https://iles-docs.netlify.app/guide/introduction
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: basedOn
     url: https://iles-docs.netlify.app/guide/introduction
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: basedOn
     url: https://iles-docs.netlify.app/guide/frameworks
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: language
     url: https://api.github.com/repos/ElMassimo/iles
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runtime
     url: https://registry.npmjs.org/iles
     checkedAt: 2026-10-21
   - field: runtimeMin
     url: https://registry.npmjs.org/iles
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: installMethod
     url: https://raw.githubusercontent.com/ElMassimo/iles/main/README.md
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: renderingModes
     url: https://iles-docs.netlify.app/guide/introduction
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: runsAs
     url: https://iles-docs.netlify.app/guide/deployment
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: license
     url: https://api.github.com/repos/ElMassimo/iles
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: maintainer
     url: https://raw.githubusercontent.com/ElMassimo/iles/main/LICENSE
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: currentMajor
     url: https://registry.npmjs.org/iles
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: latestReleaseDate
     url: https://registry.npmjs.org/iles
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: githubStargazers
     url: https://api.github.com/repos/ElMassimo/iles
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: npmWeeklyDownloads
     url: https://api.npmjs.org/downloads/point/last-week/iles
-    checkedAt: 2026-10-21
+    checkedAt: 2027-01-02
   - field: dependentRepos
     url: https://packages.ecosyste.ms/api/v1/registries/npmjs.org/packages/iles
     checkedAt: 2026-10-25
